@@ -290,7 +290,8 @@ struct iPadContentView: View {
     
     private func count(for item: SidebarItem) -> Int {
         switch item {
-        case .all: return allKits.count
+        // ✅ ALL＝所持キット(ウィッシュ除く)。iPhoneの統計(totalOwned)と数え方を統一
+        case .all: return allKits.filter { $0.statusValue != 0 }.count
         // case .settings: return 0 // Removed
         default: return allKits.filter { $0.statusValue == item.statusValue }.count
         }
@@ -370,7 +371,8 @@ struct iPadKitGridView: View {
     var filteredKits: [Kit] {
         let baseKits: [Kit]
         if category == .all {
-             baseKits = allKits
+             // ✅ ALL＝所持キット(ウィッシュ除く)。ウィッシュはサイドバーの専用項目から見る
+             baseKits = allKits.filter { $0.statusValue != 0 }
         } else if let status = category.statusValue {
              baseKits = allKits.filter { $0.statusValue == status }
         } else {

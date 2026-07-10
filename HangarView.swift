@@ -261,7 +261,14 @@ struct HangarView: View {
     
     var filteredKits: [Kit] {
         allKits.filter { kit in
-            let statusMatch = (selectedFilter == nil) || (kit.statusValue == selectedFilter)
+            // ✅ ALL(フィルタなし)＝所持キットのみ(ウィッシュ除く)。iPad・統計と数え方を統一
+            //    ウィッシュはステータスチップ「ウィッシュ」で表示する
+            let statusMatch: Bool
+            if let filter = selectedFilter {
+                statusMatch = (kit.statusValue == filter)
+            } else {
+                statusMatch = (kit.statusValue != 0)
+            }
             let seriesMatch = (filterSeries == nil) || (kit.series == filterSeries)
             let makerMatch = (filterMaker == nil) || (kit.maker == filterMaker)
             let gradeMatch = (filterGrade == nil) || (kit.grade == filterGrade)

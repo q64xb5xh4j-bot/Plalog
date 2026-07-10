@@ -93,7 +93,7 @@ struct ImageEditorView: View {
                     .onAppear {
                         viewSize = geo.size
                     }
-                    .onChange(of: geo.size) { newSize in
+                    .onChange(of: geo.size) { _, newSize in
                         viewSize = newSize
                     }
                 }
@@ -143,7 +143,7 @@ struct ImageEditorView: View {
         // Fallback size if viewSize is invalid (Root Cause Fix: Never allow 0 size)
         var renderSize = viewSize
         if renderSize.width <= 0 {
-            renderSize = UIScreen.main.bounds.size
+            renderSize = ScreenHelper.bounds.size
         }
         
         let targetWidth = renderSize.width - 40
@@ -155,7 +155,7 @@ struct ImageEditorView: View {
         
         // Use UIGraphicsImageRenderer with Screen Scale for quality
         let format = UIGraphicsImageRendererFormat()
-        format.scale = UIScreen.main.scale
+        format.scale = ScreenHelper.scale
         let renderer = UIGraphicsImageRenderer(size: targetSize, format: format)
         
         return renderer.image { context in

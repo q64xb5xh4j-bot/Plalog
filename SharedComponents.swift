@@ -114,7 +114,7 @@ class PhotoAlbumHelper {
     
     func getLocalIdentifier(from cloudIdentifierString: String) async -> String? {
         let library = PHPhotoLibrary.shared()
-        guard let cloudIdentifier = try? PHCloudIdentifier(stringValue: cloudIdentifierString) else { return nil }
+        let cloudIdentifier = PHCloudIdentifier(stringValue: cloudIdentifierString)
         
         return await withCheckedContinuation { continuation in
             let mappings = library.localIdentifierMappings(for: [cloudIdentifier])
@@ -858,10 +858,14 @@ struct ItemManagementView: View {
                                         Text(kit.createdDate.formatted(date: .numeric, time: .omitted)).font(.system(size: 8)).foregroundStyle(.gray)
                                     }
                                     Spacer()
-                                    Button("PURGE") { 
-                                        DeletionManager.shared.recordDeletion(uuid: kit.uuid)
+                                    Button("PURGE") {
+                                        // ⚠️ 同一UUIDの重複が残る場合は削除記録しない（残した方まで同期で消える事故防止）
+                                        let hasTwin = kits.contains { $0.uuid == kit.uuid && $0.persistentModelID != kit.persistentModelID }
+                                        if !hasTwin {
+                                            DeletionManager.shared.recordDeletion(uuid: kit.uuid)
+                                        }
                                         modelContext.delete(kit)
-                                        checkForDuplicates() 
+                                        checkForDuplicates()
                                     }.font(.caption2.bold()).foregroundStyle(.red)
                                 }.padding(8).background(Color.white.opacity(0.05)).cornerRadius(4)
                             }
@@ -896,9 +900,14 @@ struct ItemManagementView: View {
             
             guard let keeper = sorted.first else { continue }
             let losers = sorted.dropFirst()
-            
+
             for loser in losers {
-                DeletionManager.shared.recordDeletion(uuid: loser.uuid)
+                // ⚠️ 2026-07-11事故の起点だった箇所:
+                // 重複コピーは残す側(keeper)と同じuuidを持つため、無条件に削除記録すると
+                // 次回の同期でkeeperまで削除される。uuidが異なる場合のみ記録する。
+                if loser.uuid != keeper.uuid {
+                    DeletionManager.shared.recordDeletion(uuid: loser.uuid)
+                }
                 modelContext.delete(loser)
             }
             solvedCount += 1
@@ -937,7 +946,7 @@ struct ShareSheet: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> UIActivityViewController {
         let controller = UIActivityViewController(activityItems: activityItems, applicationActivities: nil)
         // iPad crash fix
-        controller.popoverPresentationController?.sourceRect = CGRect(x: UIScreen.main.bounds.width/2, y: UIScreen.main.bounds.height/2, width: 0, height: 0)
+        controller.popoverPresentationController?.sourceRect = CGRect(x: ScreenHelper.bounds.width/2, y: ScreenHelper.bounds.height/2, width: 0, height: 0)
         controller.popoverPresentationController?.sourceView = UIView()
         controller.popoverPresentationController?.permittedArrowDirections = []
         return controller
@@ -1145,6 +1154,23 @@ enum KitStatus: Int, CaseIterable, Identifiable {
 
 // MARK: - Official Badge
 
+
+// MARK: - Screen Helper (UIScreen.main 非推奨対応)
+// iOS 26でUIScreen.mainが非推奨になったため、前面のWindowSceneからスクリーン情報を取得する。
+// GeometryReader等が使えない場面のフォールバック用。
+@MainActor
+enum ScreenHelper {
+    static var screen: UIScreen? {
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        return (scenes.first { $0.activationState == .foregroundActive } ?? scenes.first)?.screen
+    }
+    static var bounds: CGRect {
+        screen?.bounds ?? CGRect(x: 0, y: 0, width: 393, height: 852)
+    }
+    static var scale: CGFloat {
+        screen?.scale ?? 3.0
+    }
+}
 
 // MARK: - Kit Sort Order (一覧の並び替え)
 // iPhone(HangarView)とiPad(iPadContentView)で共通の並び替え定義。

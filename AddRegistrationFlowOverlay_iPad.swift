@@ -181,7 +181,7 @@ struct RegistrationFlow_iPad: View {
             await MainActor.run {
                 // 3. Create Candidate (Raw OCR or JAN Result) (Used for direct registration)
                 // Note: We don't override formImageURLString here, it is set globally.
-                var candidate = Candidate(title: cTitle, maker: cMaker, scale: cScale, series: cSeries, grade: cGrade, jan: finalJAN, imageURLString: formImageURLString, discoveryStatus: status)
+                let candidate = Candidate(title: cTitle, maker: cMaker, scale: cScale, series: cSeries, grade: cGrade, jan: finalJAN, imageURLString: formImageURLString, discoveryStatus: status)
                 
                 ocrSuggestions = allSuggestions
                 print("DEBUG: Final ocrSuggestions count: \(ocrSuggestions.count)")

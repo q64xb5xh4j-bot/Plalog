@@ -438,9 +438,6 @@ extension KitDetailOverlay_iPad {
     private func kitImageSection(kit: Kit, isExpanded: Bool) -> some View {
         VStack(spacing: 12) {
             ZStack {
-                let hasUserPhoto = (kit.completedImageURLString != nil && !kit.completedImageURLString!.isEmpty) || (kit.completedImageData != nil)
-                let isUserChoiceMyPhoto = (kit.displayModeValue == 1)
-                
                 // Determine target to show
                 // If Mode=1 (MyPhoto) -> Show Completed if available, else placeholder?
                 // Logic V39: If Mode=1, try Completed. Else Box.

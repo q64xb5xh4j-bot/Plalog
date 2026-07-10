@@ -58,8 +58,8 @@ struct SlideshowPlayerView: View {
             GeometryReader { geo in
                 ZStack {
                      // Use fallback if geo is empty (iPhone startup fix)
-                     let width = geo.size.width > 0 ? geo.size.width : UIScreen.main.bounds.width
-                     let height = geo.size.height > 0 ? geo.size.height : UIScreen.main.bounds.height
+                     let width = geo.size.width > 0 ? geo.size.width : ScreenHelper.bounds.width
+                     let height = geo.size.height > 0 ? geo.size.height : ScreenHelper.bounds.height
                      
                      ForEach(ambientKits) { item in
                          AmbientFallingUnit(

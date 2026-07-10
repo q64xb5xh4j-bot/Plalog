@@ -108,31 +108,35 @@ class ScannerViewController: UIViewController, AVCaptureMetadataOutputObjectsDel
     }
     
     // ✅ プレビューレイヤーの向きをデバイスの向きに合わせる
+    // iOS 17でvideoOrientationが非推奨になったため、videoRotationAngle(度数)で指定する。
+    // 対応表: portrait=90°, landscapeRight=0°, landscapeLeft=180°, portraitUpsideDown=270°
     private func updatePreviewLayerOrientation() {
-        guard let connection = previewLayer?.connection, connection.isVideoOrientationSupported else { return }
-        
-        let currentOrientation = UIDevice.current.orientation
-        
-        switch currentOrientation {
+        guard let connection = previewLayer?.connection else { return }
+
+        let angle: CGFloat
+        switch UIDevice.current.orientation {
         case .portrait:
-            connection.videoOrientation = .portrait
+            angle = 90
         case .landscapeRight:
-            connection.videoOrientation = .landscapeLeft // カメラセンサーの関係で逆になる場合が多い
+            angle = 180 // カメラセンサーの関係で逆になる場合が多い (旧: .landscapeLeft)
         case .landscapeLeft:
-            connection.videoOrientation = .landscapeRight
+            angle = 0   // (旧: .landscapeRight)
         case .portraitUpsideDown:
-            connection.videoOrientation = .portraitUpsideDown
+            angle = 270
         default:
-            // FlatやFaceUpなどの場合は現在の設定を維持するか、UIの向きから判定する
-            if let windowScene = view.window?.windowScene {
-                switch windowScene.interfaceOrientation {
-                case .portrait: connection.videoOrientation = .portrait
-                case .landscapeRight: connection.videoOrientation = .landscapeRight
-                case .landscapeLeft: connection.videoOrientation = .landscapeLeft
-                case .portraitUpsideDown: connection.videoOrientation = .portraitUpsideDown
-                default: break
-                }
+            // FlatやFaceUpなどの場合はUIの向きから判定する
+            guard let windowScene = view.window?.windowScene else { return }
+            switch windowScene.effectiveGeometry.interfaceOrientation {
+            case .portrait: angle = 90
+            case .landscapeRight: angle = 0
+            case .landscapeLeft: angle = 180
+            case .portraitUpsideDown: angle = 270
+            default: return
             }
+        }
+
+        if connection.isVideoRotationAngleSupported(angle) {
+            connection.videoRotationAngle = angle
         }
     }
     

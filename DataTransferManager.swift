@@ -221,11 +221,10 @@ class DataTransferManager {
             let kits = try modelContext.fetch(descriptor)
             var successCount = 0
             var failCount = 0
-            var skippedCount = 0
-            
+
             for kit in kits {
                 var updated = false
-                
+
                 // Helper to migrate one path
                 func migrate(path: String?) async -> String? {
                     guard let p = path, !p.isEmpty, !p.hasPrefix("http"), !p.hasPrefix("asset://") else { return nil }

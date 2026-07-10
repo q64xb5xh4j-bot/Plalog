@@ -214,7 +214,7 @@ struct RegistrationFlow_iPhone: View {
             await MainActor.run {
                 // 3. Create Candidate (Raw OCR or JAN Result) (Used for direct registration)
                 // Note: We don't override formImageURLString here, it is set globally.
-                var candidate = Candidate(title: cTitle, maker: cMaker, scale: cScale, series: cSeries, grade: cGrade, jan: finalJAN, imageURLString: formImageURLString, discoveryStatus: status)
+                let candidate = Candidate(title: cTitle, maker: cMaker, scale: cScale, series: cSeries, grade: cGrade, jan: finalJAN, imageURLString: formImageURLString, discoveryStatus: status)
                 
                 ocrSuggestions = allSuggestions
                 print("DEBUG: Final ocrSuggestions count: \(ocrSuggestions.count)")
@@ -1400,7 +1400,7 @@ extension RegistrationFlow_iPhone {
         if urlString.hasPrefix("asset://") {
             let assetID = String(urlString.dropFirst(8))
             return await fetchAssetData(localIdentifier: assetID)
-        } else if let url = URL(string: urlString), urlString.hasPrefix("file://") || urlString.count < 100 { // Assume local file
+        } else if URL(string: urlString) != nil, urlString.hasPrefix("file://") || urlString.count < 100 { // Assume local file
              if let resolved = ImageLinker.resolve(urlString: urlString) {
                  return try? Data(contentsOf: resolved)
              }

@@ -47,7 +47,7 @@ class CSVDataManager: ObservableObject {
     init() {
         // Initial load in background
         Task {
-            await reloadAll()
+            reloadAll() // 同期メソッド(内部でTaskを起動)なのでawait不要
             // Check for catalog updates in background (non-blocking)
             await checkForCatalogUpdates()
         }
@@ -102,7 +102,8 @@ class CSVDataManager: ObservableObject {
     
     // カタログデータの読み込み (Simple 6-column format)
     // GitHubReleaseManager のキャッシュを全カタログで優先し、Bundle にフォールバック
-    private static func loadCatalog(filename: String) -> [CSVKitData]? {
+    // nonisolated: バックグラウンド(Task.detached)から呼ぶファイルI/Oのため、MainActor分離を外す
+    nonisolated private static func loadCatalog(filename: String) -> [CSVKitData]? {
         var csvContent: String?
 
         #if DEBUG
@@ -135,7 +136,7 @@ class CSVDataManager: ObservableObject {
     }
 
     // New method: parse CSV content directly (used by GitHubReleaseManager and Bundle)
-    private static func parseCSVContent(_ content: String, format: CSVFormat) -> [CSVKitData] {
+    nonisolated private static func parseCSVContent(_ content: String, format: CSVFormat) -> [CSVKitData] {
         var results: [CSVKitData] = []
         do {
             let rows = content.components(separatedBy: "\n")

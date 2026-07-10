@@ -286,7 +286,7 @@ struct BootSequenceView: View {
         Task {
             // 1. ログ出力
             let logsToShow = bootLogs.shuffled().prefix(4)
-            for (index, log) in logsToShow.enumerated() {
+            for log in logsToShow {
                 try? await Task.sleep(nanoseconds: UInt64(Double.random(in: 0.05...0.1) * 1_000_000_000))
                 await MainActor.run {
                     addLog(log); Haptics.tick()

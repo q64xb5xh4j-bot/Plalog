@@ -143,8 +143,7 @@ struct ContentView: View {
             // コンテンツ配置用の「安全な枠」としてgeo.sizeを使用する
             
             let bottomSafeArea = geo.safeAreaInsets.bottom
-            let topSafeArea = geo.safeAreaInsets.top
-            
+
             ZStack {
                 // Layer 0: Background
                 ZStack {

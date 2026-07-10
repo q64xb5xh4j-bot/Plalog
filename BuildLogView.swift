@@ -56,7 +56,7 @@ struct BuildLogView: View {
                         LazyVStack(spacing: 0) {
                             ForEach(sortedLogs) { log in
                                 TimelineRow(log: log, onDelete: {
-                                    if var logs = kit.buildLogs, let index = logs.firstIndex(of: log) {
+                                    if let logs = kit.buildLogs, let index = logs.firstIndex(of: log) {
                                         kit.buildLogs?.remove(at: index) 
                                         // Also delete image file? Yes.
                                         if let p = log.imagePath {
@@ -139,7 +139,7 @@ struct BuildLogView: View {
     }
     
     private func saveNewLog() {
-        var savedPath: String? = nil
+        let savedPath: String? = nil // CloudKit移行後はファイル保存せずimageDataに直接格納する
         var savedData: Data? = nil
         
         if let img = newLogImage, let data = img.jpegData(compressionQuality: 0.8) {

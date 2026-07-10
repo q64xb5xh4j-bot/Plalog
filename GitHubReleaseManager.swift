@@ -1,6 +1,7 @@
 import Foundation
 
-struct GitHubRelease: Codable {
+// nonisolated: バックグラウンドのURLSessionタスクからデコードするため、MainActor分離を外す
+nonisolated struct GitHubRelease: Codable {
     let tagName: String
     let assets: [ReleaseAsset]
 
@@ -10,7 +11,7 @@ struct GitHubRelease: Codable {
     }
 }
 
-struct ReleaseAsset: Codable {
+nonisolated struct ReleaseAsset: Codable {
     let name: String
     let downloadUrl: String
 

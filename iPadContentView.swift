@@ -367,6 +367,10 @@ struct iPadKitGridView: View {
     @State private var filterMaker: String? = nil
     @State private var filterGrade: String? = nil
 
+    // ✅ Sort (iPhone側と共通のキーで保存)
+    @AppStorage("kitSortOption") private var sortOptionRaw: String = KitSortOption.newestAdded.rawValue
+    private var sortOption: KitSortOption { KitSortOption(rawValue: sortOptionRaw) ?? .newestAdded }
+
     // ✅ Filter Logic
     var filteredKits: [Kit] {
         let baseKits: [Kit]
@@ -378,13 +382,13 @@ struct iPadKitGridView: View {
         } else {
              baseKits = []
         }
-        
-        return baseKits.filter { kit in
+
+        return sortOption.sorted(baseKits.filter { kit in
             let seriesMatch = (filterSeries == nil) || (kit.series == filterSeries)
             let makerMatch = (filterMaker == nil) || (kit.maker == filterMaker)
             let gradeMatch = (filterGrade == nil) || (kit.grade == filterGrade)
             return seriesMatch && makerMatch && gradeMatch
-        }
+        })
     }
     
     var availableSeries: [String] { Set(allKits.map { $0.series }).sorted() }
@@ -457,9 +461,34 @@ struct iPadKitGridView: View {
                                 .opacity(0.5)
                         )
                     }
-                    
+
+                    // ✅ Sort Menu (並び替え)
+                    Menu {
+                        Picker("SORT", selection: $sortOptionRaw) {
+                            ForEach(KitSortOption.allCases) { opt in
+                                Label(opt.label, systemImage: opt.iconName).tag(opt.rawValue)
+                            }
+                        }
+                    } label: {
+                        HStack(spacing: 6) {
+                            Image(systemName: "arrow.up.arrow.down")
+                            Text(sortOption.label)
+                        }
+                        .font(.system(size: 12, weight: .bold, design: .monospaced))
+                        .foregroundStyle(themeManager.currentTheme.mainColor)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .background { themeManager.currentTheme.mainColor.opacity(0.1) }
+                        .cornerRadius(8)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 8)
+                                .stroke(themeManager.currentTheme.mainColor, lineWidth: 1)
+                                .opacity(0.5)
+                        )
+                    }
+
                     Spacer()
-                    
+
                     // Add Unit Button (Visible on iPad Header)
                     Button {
                         if isLimitReached {

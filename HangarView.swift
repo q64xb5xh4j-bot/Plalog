@@ -13,6 +13,10 @@ struct HangarView: View {
     @State private var filterSeries: String? = nil
     @State private var filterMaker: String? = nil
     @State private var filterGrade: String? = nil
+
+    // Sort (iPad側と共通のキーで保存)
+    @AppStorage("kitSortOption") private var sortOptionRaw: String = KitSortOption.newestAdded.rawValue
+    private var sortOption: KitSortOption { KitSortOption(rawValue: sortOptionRaw) ?? .newestAdded }
     
     @State private var selectedKit: Kit? = nil
     @State private var showAddSheet: Bool = false
@@ -78,7 +82,31 @@ struct HangarView: View {
                         }
                         
                         Spacer()
-                        
+
+                        // [NEW] Sort Menu (並び替え)
+                        Menu {
+                            Picker("SORT", selection: $sortOptionRaw) {
+                                ForEach(KitSortOption.allCases) { opt in
+                                    Label(opt.label, systemImage: opt.iconName).tag(opt.rawValue)
+                                }
+                            }
+                        } label: {
+                            HStack(spacing: 6) {
+                                Image(systemName: "arrow.up.arrow.down")
+                            }
+                            .font(.system(size: 14, weight: .bold, design: .monospaced))
+                            .foregroundStyle(themeManager.currentTheme.mainColor)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 4)
+                            .background { themeManager.currentTheme.mainColor.opacity(0.1) }
+                            .cornerRadius(8)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 8)
+                                    .stroke(themeManager.currentTheme.mainColor, lineWidth: 1)
+                                    .opacity(0.5)
+                            )
+                        }
+
                         // [REFINE] Localized Filter Button
                         Menu {
                             Button("CLEAR ALL FILTERS") { clearFilters() }
@@ -260,7 +288,7 @@ struct HangarView: View {
     // MARK: - Computed Properties
     
     var filteredKits: [Kit] {
-        allKits.filter { kit in
+        sortOption.sorted(allKits.filter { kit in
             // ✅ ALL(フィルタなし)＝所持キットのみ(ウィッシュ除く)。iPad・統計と数え方を統一
             //    ウィッシュはステータスチップ「ウィッシュ」で表示する
             let statusMatch: Bool
@@ -273,7 +301,7 @@ struct HangarView: View {
             let makerMatch = (filterMaker == nil) || (kit.maker == filterMaker)
             let gradeMatch = (filterGrade == nil) || (kit.grade == filterGrade)
             return statusMatch && seriesMatch && makerMatch && gradeMatch
-        }
+        })
     }
     
     var hasActiveFilters: Bool {

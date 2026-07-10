@@ -1146,6 +1146,46 @@ enum KitStatus: Int, CaseIterable, Identifiable {
 // MARK: - Official Badge
 
 
+// MARK: - Kit Sort Order (一覧の並び替え)
+// iPhone(HangarView)とiPad(iPadContentView)で共通の並び替え定義。
+// 選択は @AppStorage("kitSortOption") に保存される。
+enum KitSortOption: String, CaseIterable, Identifiable {
+    case newestAdded      // 登録が新しい順 (デフォルト・従来動作)
+    case oldestAdded      // 登録が古い順
+    case recentlyUpdated  // 更新が新しい順
+    case titleAscending   // 名前順
+
+    var id: String { rawValue }
+
+    var label: String {
+        let ja = (LanguageManager.shared.currentLanguage == .ja)
+        switch self {
+        case .newestAdded: return ja ? "登録が新しい順" : "Newest First"
+        case .oldestAdded: return ja ? "登録が古い順" : "Oldest First"
+        case .recentlyUpdated: return ja ? "更新が新しい順" : "Recently Updated"
+        case .titleAscending: return ja ? "名前順" : "Name (A-Z)"
+        }
+    }
+
+    var iconName: String {
+        switch self {
+        case .newestAdded: return "clock.badge.checkmark"
+        case .oldestAdded: return "clock.arrow.circlepath"
+        case .recentlyUpdated: return "pencil.line"
+        case .titleAscending: return "textformat"
+        }
+    }
+
+    func sorted(_ kits: [Kit]) -> [Kit] {
+        switch self {
+        case .newestAdded: return kits.sorted { $0.createdDate > $1.createdDate }
+        case .oldestAdded: return kits.sorted { $0.createdDate < $1.createdDate }
+        case .recentlyUpdated: return kits.sorted { $0.updatedDate > $1.updatedDate }
+        case .titleAscending: return kits.sorted { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
+        }
+    }
+}
+
 // MARK: - Deletion Logic (Zombie Fix)
 // MARK: - Deletion Logic (Zombie Fix + Optimization)
 class DeletionManager {

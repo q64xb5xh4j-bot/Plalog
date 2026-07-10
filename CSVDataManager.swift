@@ -80,7 +80,9 @@ class CSVDataManager: ObservableObject {
         await MainActor.run {
             self.loadedKits = newKits
             self.isLoading = false
+            #if DEBUG
             print("CSVDataManager: Total loaded items: \(self.loadedKits.count)")
+            #endif
         }
     }
     
@@ -101,13 +103,26 @@ class CSVDataManager: ObservableObject {
     // カタログデータの読み込み (Simple 6-column format)
     // GitHubReleaseManager のキャッシュを全カタログで優先し、Bundle にフォールバック
     private static func loadCatalog(filename: String) -> [CSVKitData]? {
-        // 1. GitHub Release キャッシュを優先（全メーカー共通）
-        var csvContent: String? = GitHubReleaseManager.shared.loadCatalog(filename: filename)
+        var csvContent: String?
+
+        #if DEBUG
+        // 開発環境ではローカル(Bundle)の未コミット最新CSVを優先して読み込む
+        if let path = Bundle.main.path(forResource: filename, ofType: "csv") {
+            csvContent = try? String(contentsOfFile: path, encoding: .utf8)
+        }
+        #endif
+
+        // 1. GitHub Release キャッシュを優先（本番環境またはローカルにファイルがない場合）
+        if csvContent == nil {
+            csvContent = GitHubReleaseManager.shared.loadCatalog(filename: filename)
+        }
 
         // 2. Bundle にフォールバック
         if csvContent == nil {
-            guard let path = Bundle.main.path(forResource: filename, ofType: "csv") else { return nil }
-            csvContent = try? String(contentsOfFile: path, encoding: .utf8)
+            let resourceName = filename.hasSuffix(".csv") ? String(filename.dropLast(4)) : filename
+            if let path = Bundle.main.path(forResource: resourceName, ofType: "csv") {
+                csvContent = try? String(contentsOfFile: path, encoding: .utf8)
+            }
         }
 
         guard let content = csvContent else { return nil }
@@ -210,7 +225,9 @@ class CSVDataManager: ObservableObject {
                 }
             }
         } catch {
+            #if DEBUG
             print("Error parsing CSV content: \(error)")
+            #endif
         }
         return results
     }
@@ -529,7 +546,9 @@ class CSVDataManager: ObservableObject {
                 self.isLoading = false
             }
             await performLoad()
+            #if DEBUG
             print("CSVDataManager: 🔄 Reloaded after GitHub catalog update")
+            #endif
         }
     }
 }

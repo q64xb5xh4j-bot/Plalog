@@ -15,10 +15,13 @@ struct PlalogApp: App {
     @State private var isBooting: Bool = true
     
     // データモデルのコンテナ設定
+    // ⚠️ CloudKit同期について: cloudKitDatabaseを指定しない場合デフォルトの.automaticとなり、
+    //    entitlementsにコンテナ(iCloud.icloud.jp.plalog.Plalog)があるためCloudKit同期が自動で有効になる。
+    //    これは意図的な仕様（iPhone/iPad間の自動同期）。P2P同期(DIRECT SYNC)はこれと競合するため封印中。
     var sharedModelContainer: ModelContainer = {
         // Main schema for Kit (existing data)
         let mainConfig = ModelConfiguration("main", schema: Schema([Kit.self]), isStoredInMemoryOnly: false)
-        
+
         // Discovery cache schema (new, separate store)
         let discoveryConfig = ModelConfiguration("discovery", schema: Schema([DiscoveryCache.self]), isStoredInMemoryOnly: false)
 
@@ -71,19 +74,25 @@ struct PlalogApp: App {
                     let defaults = UserDefaults.standard
                     if !defaults.bool(forKey: "isImageMigrationCompleted_V2") {
                         let migrationResult = await DataTransferManager.shared.migrateImagesToCloudKit(modelContext: context)
+                        #if DEBUG
                         print("[Migration] \(migrationResult)")
+                        #endif
                         
                         // Mark as completed if successful (or if we decide to run it only once)
                         // For now, let's assume if it runs without crashing, we mark it.
                         // Ideally checking result string for "完了" but simple flag is safer for performance.
                         defaults.set(true, forKey: "isImageMigrationCompleted_V2")
                     } else {
+                        #if DEBUG
                         print("[Migration] Skipped (Already Completed)")
+                        #endif
                     }
                     
                     // 2. ✅ Discovery Cache Sync (SwiftData)
                     let syncCount = await DiscoveryManager.shared.syncFromCloudKit(modelContext: context)
+                    #if DEBUG
                     print("[DiscoverySync] Synced \(syncCount) items to local cache")
+                    #endif
                 }
             }
         }

@@ -96,7 +96,7 @@ struct SlideshowPlayerView: View {
                     withAnimation { showControls.toggle() }
                 }
             } else {
-                Text("NO DATA")
+                Text("表示できるキットがありません")
                     .font(.largeTitle)
                     .foregroundStyle(.gray)
             }

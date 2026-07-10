@@ -546,21 +546,25 @@ struct PilotStatsOverlay: View {
         // Add option to Reset to Auto if manual
         .contextMenu {
             if !pilotStyleRaw.isEmpty {
-                Button("Reset Style to Auto") {
+                Button("スタイルを自動にリセット") {
                     pilotStyleRaw = ""
                 }
             }
         }
-        
-        
-        .alert("Edit Pilot Name", isPresented: $showNameEditAlert) {
-            TextField("Enter Name", text: $tempName)
-            Button("Cancel", role: .cancel) {}
-            Button("Save") {
+
+
+        .alert("パイロット名を編集", isPresented: $showNameEditAlert) {
+            TextField("名前を入力", text: $tempName)
+            Button("キャンセル", role: .cancel) {}
+            Button("保存") {
+                #if DEBUG
                 print("🖱️ [PilotStats] Save Button Tapped. Input: '\(tempName)'")
+                #endif
                 let trimmed = tempName.trimmingCharacters(in: .whitespacesAndNewlines)
                 guard !trimmed.isEmpty else { 
+                    #if DEBUG
                     print("⚠️ [PilotStats] Name is empty. Resetting to COMMANDER.")
+                    #endif
                     pilotName = "COMMANDER"; 
                     return 
                 }
@@ -568,11 +572,15 @@ struct PilotStatsOverlay: View {
                 
                 // If name hasn't changed, just return
                 if newName == pilotName { 
+                    #if DEBUG
                     print("ℹ️ [PilotStats] Name unchanged (\(newName)). Ignoring.")
+                    #endif
                     return 
                 }
                 
+                #if DEBUG
                 print("🔄 [PilotStats] Starting async reservation for: \(newName)")
+                #endif
                 
                 // Async Validation
                 Task {

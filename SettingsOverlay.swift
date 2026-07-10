@@ -61,10 +61,10 @@ struct SettingsOverlay: View {
     private let orbSize: CGFloat = 70
     
     private var missingBoxArtCount: Int {
-        allKits.filter { $0.imageURLString == nil || $0.imageURLString!.isEmpty }.count
+        allKits.filter { $0.imageURLString?.isEmpty != false }.count
     }
     private var missingPhotoCount: Int {
-        allKits.filter { $0.statusValue == 4 && ($0.completedImageURLString == nil || $0.completedImageURLString!.isEmpty) }.count
+        allKits.filter { $0.statusValue == 4 && ($0.completedImageURLString?.isEmpty != false) }.count
     }
     
     private var itemManagementSubLabel: String {
@@ -188,7 +188,11 @@ struct SettingsOverlay: View {
                     Divider().background(Color.white.opacity(0.2))
                     databaseStoreSection // ✅ NEW
                     Divider().background(Color.white.opacity(0.2))
+                    #if DEBUG
                     godModeSection
+                    Divider().background(Color.white.opacity(0.2))
+                    #endif
+                    storeSection
                     Divider().background(Color.white.opacity(0.2))
                     systemInfoSection
                 }
@@ -412,16 +416,16 @@ extension SettingsOverlay {
                 // ✅ Manual Image Migration Trigger
                 SettingsRow(
                     icon: "photo.badge.arrow.down",
-                    label: "MIGRATE IMAGES",
-                    subLabel: "Convert local images to CloudKit",
+                    label: "画像をCloudKitへ移行",
+                    subLabel: "ローカル画像をCloudKitに転送します",
                     isLocked: false,
                     action: {
                         LocalHaptics.select()
-                        maintenanceMessage = "Migration Started..."
+                        maintenanceMessage = "移行を開始しています..."
                         showMaintenanceAlert = true
                         Task {
                             let result = await DataTransferManager.shared.migrateImagesToCloudKit(modelContext: modelContext)
-                            await MainActor.run { 
+                            await MainActor.run {
                                 maintenanceMessage = result
                                 showMaintenanceAlert = true
                             }
@@ -494,6 +498,7 @@ extension SettingsOverlay {
         }
     }
     
+    #if DEBUG
     private var godModeSection: some View {
         VStack(alignment: .leading, spacing: 12) {
             sectionHeader(langManager.t(.settings_godmode))
@@ -510,7 +515,10 @@ extension SettingsOverlay {
                 }
                 .tint(themeManager.currentTheme.mainColor)
                 .disabled(!areKeysReady)
-                
+                .onChange(of: isGodModeEnabled) {
+                    Task { await StoreKitManager.shared.updateCustomerProductStatus() }
+                }
+
                 if areKeysReady {
                     Text("SYSTEM ACTIVATED")
                         .font(.caption)
@@ -599,7 +607,8 @@ extension SettingsOverlay {
         }
         .padding(.horizontal)
     }
-    
+    #endif
+
     // Database Logic Helper
     private func toggleDatabase(key: String, enabled: Bool) {
         // Haptic
@@ -617,7 +626,24 @@ extension SettingsOverlay {
     private var databaseStoreSection: some View {
         VStack(alignment: .leading, spacing: 12) {
             sectionHeader(langManager.t(.settings_dbstore))
-            
+
+            if !storeManager.isCommander {
+                HStack(spacing: 8) {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 11))
+                        .foregroundStyle(.orange)
+                    Text("コマンダープラン（¥500）で利用可能")
+                        .font(.system(size: 12, weight: .bold, design: .monospaced))
+                        .foregroundStyle(.orange)
+                }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 8)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Color.orange.opacity(0.08))
+                .cornerRadius(8)
+                .overlay(RoundedRectangle(cornerRadius: 8).stroke(Color.orange.opacity(0.3), lineWidth: 1))
+            }
+
             // TAMIYA
             DatabaseRow(
                 id: "com.hiro.pralog.db.tamiya",
@@ -700,9 +726,10 @@ extension SettingsOverlay {
         let desc: String
         let icon: String
         let color: Color
-        
+
         @AppStorage var isEnabled: Bool
-        
+        @ObservedObject private var storeManager = StoreKitManager.shared
+
         init(id: String, title: String, desc: String, icon: String, color: Color) {
             self.id = id
             self.title = title
@@ -711,32 +738,44 @@ extension SettingsOverlay {
             self.color = color
             self._isEnabled = AppStorage(wrappedValue: false, id)
         }
-        
+
+        private var isLocked: Bool { !storeManager.isCommander }
+
         var body: some View {
-            Toggle(isOn: $isEnabled) {
-                HStack(spacing: 12) {
-                    ZStack {
-                        Circle().fill(color.opacity(0.1))
-                        Image(systemName: icon).foregroundStyle(color)
-                    }.frame(width: 40, height: 40)
-                    
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(title).font(.system(size: 14, weight: .bold))
-                        Text(desc).font(.caption).foregroundStyle(.secondary)
-                    }
+            HStack(spacing: 12) {
+                ZStack {
+                    Circle().fill(color.opacity(isLocked ? 0.05 : 0.1))
+                    Image(systemName: icon).foregroundStyle(isLocked ? .gray : color)
+                }.frame(width: 40, height: 40)
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title)
+                        .font(.system(size: 14, weight: .bold))
+                        .foregroundStyle(isLocked ? .secondary : .primary)
+                    Text(desc).font(.caption).foregroundStyle(.secondary)
+                }
+
+                Spacer()
+
+                if isLocked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 14))
+                        .foregroundStyle(.secondary)
+                } else {
+                    Toggle("", isOn: $isEnabled)
+                        .tint(ThemeManager.shared.currentTheme.mainColor)
+                        .labelsHidden()
+                        .onChange(of: isEnabled) { _, newValue in
+                            if newValue { LocalHaptics.success() } else { LocalHaptics.select() }
+                            DispatchQueue.global(qos: .userInitiated).async {
+                                CSVDataManager.shared.reloadAll()
+                            }
+                        }
                 }
             }
-            .tint(ThemeManager.shared.currentTheme.mainColor)
             .padding(12)
-            .background(Color(UIColor.secondarySystemBackground))
+            .background(Color(UIColor.secondarySystemBackground).opacity(isLocked ? 0.5 : 1.0))
             .cornerRadius(12)
-            .onChange(of: isEnabled) { _, newValue in
-                // Trigger Reload
-                if newValue { LocalHaptics.success() } else { LocalHaptics.select() }
-                DispatchQueue.global(qos: .userInitiated).async {
-                    CSVDataManager.shared.reloadAll()
-                }
-            }
         }
     }
 
@@ -745,29 +784,73 @@ extension SettingsOverlay {
     private var systemInfoSection: some View {
         VStack(alignment: .leading, spacing: 12) {
             sectionHeader("SYSTEM INFO")
-            HStack {
-                Text("Plan").foregroundStyle(.gray)
-                Spacer()
-                if storeManager.isCommander {
-                    Text("Commander Pack").foregroundStyle(.yellow).fontWeight(.bold)
-                } else if storeManager.isPremium {
-                    Text("Standard Plan").foregroundStyle(.green).fontWeight(.bold)
-                } else {
-                    Text(allKits.count > 10 ? "Free (Limit Exceeded)" : "Free (Trial)")
-                        .foregroundStyle(allKits.count > 10 ? .orange : Color(UIColor.label))
-                }
+            HStack(spacing: 20) {
+                Link("プライバシーポリシー", destination: URL(string: "https://absorbed-larkspur-419.notion.site/PLALOG-2e6e83e323d68083aa55ec6a4a97415f")!)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                Link("サポート", destination: URL(string: "https://absorbed-larkspur-419.notion.site/PLALOG-2e6e83e323d680e6a04dd663b71ece0b")!)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
             }
-            .font(.system(size: 14, design: .monospaced))
-            
+            .frame(maxWidth: .infinity, alignment: .center)
+            .padding(.top, 8)
+
             Text("Plalog v1.0.0")
                 .font(.caption)
                 .foregroundStyle(.gray.opacity(0.5))
                 .frame(maxWidth: .infinity, alignment: .center)
-                .padding(.top, 20)
+                .padding(.top, 4)
         }
         .padding(.horizontal)
     }
     
+    private var storeSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            sectionHeader("STORE")
+            HStack {
+                Text("現在のプラン").foregroundStyle(.gray)
+                Spacer()
+                if storeManager.isCommander {
+                    Text("コマンダーパック").foregroundStyle(.yellow).fontWeight(.bold)
+                } else if storeManager.isPremium {
+                    Text("スタンダードプラン").foregroundStyle(.green).fontWeight(.bold)
+                } else {
+                    Text("無料プラン").foregroundStyle(.secondary)
+                }
+            }
+            .font(.system(size: 14, design: .monospaced))
+
+            if !storeManager.isCommander {
+                Button(action: {
+                    LocalHaptics.select()
+                    withAnimation { showPurchaseOverlay = true }
+                }) {
+                    HStack {
+                        Image(systemName: "bag.fill")
+                        Text("プランをアップグレード")
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                    }
+                    .font(.system(size: 14, design: .monospaced))
+                    .foregroundStyle(themeManager.currentTheme.mainColor)
+                }
+                .buttonStyle(.plain)
+            }
+
+            Button(action: {
+                LocalHaptics.tap()
+                Task { await storeManager.restore() }
+            }) {
+                Text("購入を復元する (RESTORE)")
+                    .font(.system(size: 12, design: .monospaced))
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, alignment: .center)
+            }
+            .buttonStyle(.plain)
+        }
+        .padding(.horizontal)
+    }
+
     private func checkCommanderAccess(action: () -> Void) {
         if storeManager.isCommander {
             LocalHaptics.tap()
@@ -779,7 +862,7 @@ extension SettingsOverlay {
             }
         }
     }
-    
+
     private func sectionHeader(_ title: String) -> some View {
         Text(title)
             .font(.system(size: 12, weight: .bold, design: .monospaced))

@@ -22,6 +22,10 @@ struct iPadContentView: View {
     // Boot Sequence State
     @State private var isBootSequenceFinished: Bool = false
     @State private var showBootSequence: Bool = true
+    @AppStorage("hasShownWelcome") private var hasShownWelcome: Bool = false
+    @State private var showWelcome: Bool = false
+    @State private var showPurchaseOverlay: Bool = false
+    @ObservedObject private var storeManager = StoreKitManager.shared
     @State private var showPilotStatsInfo: Bool = false // ✅ Pilot ID State
     @State private var pilotAvatar: UIImage? = nil // Avatar Image
     
@@ -204,12 +208,9 @@ struct iPadContentView: View {
                             .listStyle(.sidebar)
                             .scrollContentBackground(.hidden)
                             
-                            // Add Button Area (Removed from Bottom - Moved to Header in Detail View)
-                            VStack(alignment: .leading) {
-                                Divider().background(themeManager.currentTheme.mainColor.opacity(0.5))
-                                Spacer() // Placeholder or Info
+                            if !storeManager.isPremium {
+                                freePlanBanner
                             }
-                            .frame(height: 1) // Minimized
                         }
                     }
                     .navigationSplitViewColumnWidth(min: 280, ideal: 300, max: 350)
@@ -244,10 +245,26 @@ struct iPadContentView: View {
                 BootSequenceView {
                     withAnimation {
                         isBootSequenceFinished = true
-                        showBootSequence = false // Hide overlay
+                        showBootSequence = false
+                        if !hasShownWelcome {
+                            showWelcome = true
+                            hasShownWelcome = true
+                        }
                     }
                 }
                 .zIndex(999)
+            }
+
+            if showWelcome {
+                WelcomeOverlay(isPresented: $showWelcome)
+                    .zIndex(998)
+                    .transition(.opacity)
+            }
+
+            if showPurchaseOverlay {
+                PurchaseOverlay(isPresented: $showPurchaseOverlay)
+                    .zIndex(997)
+                    .transition(.opacity)
             }
         }
         .onAppear {
@@ -279,6 +296,40 @@ struct iPadContentView: View {
         }
     }
     
+    private var freePlanBanner: some View {
+        let remaining = max(0, 10 - allKits.count)
+        return VStack(spacing: 0) {
+            Divider().background(themeManager.currentTheme.mainColor.opacity(0.3))
+            Button(action: {
+                LocalHaptics.select()
+                withAnimation { showPurchaseOverlay = true }
+            }) {
+                VStack(spacing: 4) {
+                    if remaining > 0 {
+                        Text("残り \(remaining) 件登録できます")
+                            .font(.system(size: 11, weight: .bold, design: .monospaced))
+                            .foregroundStyle(.white.opacity(0.8))
+                    } else {
+                        Text("登録上限に達しました")
+                            .font(.system(size: 11, weight: .bold, design: .monospaced))
+                            .foregroundStyle(.orange)
+                    }
+                    HStack(spacing: 4) {
+                        Image(systemName: "arrow.up.circle.fill")
+                        Text("プランをアップグレード")
+                            .font(.system(size: 12, weight: .bold, design: .monospaced))
+                    }
+                    .foregroundStyle(themeManager.currentTheme.mainColor)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 10)
+                .padding(.horizontal, 16)
+                .background(themeManager.currentTheme.mainColor.opacity(0.08))
+            }
+            .buttonStyle(.plain)
+        }
+    }
+
     private func loadPilotAvatar() {
         guard let docURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         let url = docURL.appendingPathComponent("pilot_avatar.png")
@@ -297,7 +348,15 @@ struct iPadKitGridView: View {
     @Binding var showAddSheet: Bool // ✅ Added Binding
     @ObservedObject private var themeManager = ThemeManager.shared
     @ObservedObject private var langManager = LanguageManager.shared
-    
+    @ObservedObject private var storeManager = StoreKitManager.shared
+
+    @State private var showPurchaseOverlay = false
+
+    private var isLimitReached: Bool {
+        if storeManager.isPremium { return false }
+        return allKits.count >= 10
+    }
+
     // Share State
     @State private var showShareSheet: Bool = false
     @State private var shareImage: UIImage? = nil
@@ -401,9 +460,14 @@ struct iPadKitGridView: View {
                     
                     // Add Unit Button (Visible on iPad Header)
                     Button {
-                         showAddSheet = true
-                         let impact = UIImpactFeedbackGenerator(style: .medium)
-                         impact.impactOccurred()
+                        if isLimitReached {
+                            Haptics.select()
+                            withAnimation { showPurchaseOverlay = true }
+                        } else {
+                            showAddSheet = true
+                            let impact = UIImpactFeedbackGenerator(style: .medium)
+                            impact.impactOccurred()
+                        }
                     } label: {
                         HStack(spacing: 6) {
                             Image(systemName: "plus")
@@ -481,8 +545,9 @@ struct iPadKitGridView: View {
                 ShareSheet(activityItems: [image])
             }
         }
+        .overlay { if showPurchaseOverlay { PurchaseOverlay(isPresented: $showPurchaseOverlay) } }
     }
-    
+
     @ViewBuilder
     private func filterTag(label: String, action: @escaping () -> Void) -> some View {
         HStack(spacing: 4) {
@@ -562,9 +627,9 @@ struct iPadSettingsView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var allKits: [Kit]
     
-    // GOD MODE: Google API Settings
-    @AppStorage("googleApiKey") private var googleApiKey: String = ""
-    @AppStorage("googleSearchEngineId") private var googleSearchEngineId: String = ""
+    // GOD MODE: Google API Settings (Keychain管理)
+    @State private var googleApiKey: String = ""
+    @State private var googleSearchEngineId: String = ""
     @AppStorage("isGodModeEnabled") private var isGodModeEnabled: Bool = false
     
     @State private var showItemManagement = false
@@ -588,13 +653,14 @@ struct iPadSettingsView: View {
     @State private var showPurgeConfirm1 = false
     @State private var showPurgeConfirm2 = false
     
-    private let privacyURL = URL(string: "https://example.com")!
+    private let privacyURL = URL(string: "https://absorbed-larkspur-419.notion.site/PLALOG-2e6e83e323d68083aa55ec6a4a97415f")!
+    private let supportURL = URL(string: "https://absorbed-larkspur-419.notion.site/PLALOG-2e6e83e323d680e6a04dd663b71ece0b")!
     
     private var missingBoxArtCount: Int {
-        allKits.filter { $0.imageURLString == nil || $0.imageURLString!.isEmpty }.count
+        allKits.filter { $0.imageURLString?.isEmpty != false }.count
     }
     private var missingPhotoCount: Int {
-        allKits.filter { $0.statusValue == 4 && ($0.completedImageURLString == nil || $0.completedImageURLString!.isEmpty) }.count
+        allKits.filter { $0.statusValue == 4 && ($0.completedImageURLString?.isEmpty != false) }.count
     }
     
     // キーが両方とも入力されているか判定
@@ -613,7 +679,10 @@ struct iPadSettingsView: View {
             libraryManagementSection
             cloudStorageSection
             syncBackupSection
+            #if DEBUG
             godModeSection
+            #endif
+            storeSection
             systemInfoSection
         }
         .listStyle(.insetGrouped)
@@ -676,13 +745,28 @@ struct iPadSettingsView: View {
             }
         }
         .sheet(isPresented: $showP2PSync) { P2PSyncView(isPresented: $showP2PSync) }
+        .onAppear {
+            googleApiKey = KeychainHelper.shared.read(service: "com.hiro.pralog", account: "googleApiKey") ?? ""
+            googleSearchEngineId = KeychainHelper.shared.read(service: "com.hiro.pralog", account: "googleSearchEngineId") ?? ""
+        }
+        .onChange(of: googleApiKey) {
+            KeychainHelper.shared.save(googleApiKey, service: "com.hiro.pralog", account: "googleApiKey")
+        }
+        .onChange(of: googleSearchEngineId) {
+            KeychainHelper.shared.save(googleSearchEngineId, service: "com.hiro.pralog", account: "googleSearchEngineId")
+        }
     }
-    
-    
-    
+
+
+
     // MARK: - Database Store Section (Copied from SettingsOverlay)
     private var databaseStoreSection: some View {
         Section(langManager.t(.settings_dbstore)) {
+            if !storeManager.isCommander {
+                Label("コマンダープラン（¥500）で利用可能", systemImage: "lock.fill")
+                    .font(.system(size: 12, weight: .bold, design: .monospaced))
+                    .foregroundStyle(.orange)
+            }
             // TAMIYA
             DatabaseRow(id: "com.hiro.pralog.db.tamiya", title: "MILITARY (TAMIYA)", desc: langManager.t(.db_military_desc), icon: "shield.fill", color: Color(red: 0.8, green: 0.2, blue: 0.2))
             // AOSHIMA
@@ -709,9 +793,10 @@ struct iPadSettingsView: View {
         let desc: String
         let icon: String
         let color: Color
-        
+
         @AppStorage var isEnabled: Bool
-        
+        @ObservedObject private var storeManager = StoreKitManager.shared
+
         init(id: String, title: String, desc: String, icon: String, color: Color) {
             self.id = id
             self.title = title
@@ -720,27 +805,39 @@ struct iPadSettingsView: View {
             self.color = color
             self._isEnabled = AppStorage(wrappedValue: false, id)
         }
-        
+
+        private var isLocked: Bool { !storeManager.isCommander }
+
         var body: some View {
-            Toggle(isOn: $isEnabled) {
-                HStack(spacing: 12) {
-                    ZStack {
-                        Circle().fill(color.opacity(0.1))
-                        Image(systemName: icon).foregroundStyle(color)
-                    }.frame(width: 32, height: 32)
-                    
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(title).font(.system(size: 14, weight: .bold))
-                        Text(desc).font(.caption).foregroundStyle(.secondary)
-                    }
+            HStack(spacing: 12) {
+                ZStack {
+                    Circle().fill(color.opacity(isLocked ? 0.05 : 0.1))
+                    Image(systemName: icon).foregroundStyle(isLocked ? .gray : color)
+                }.frame(width: 32, height: 32)
+
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title)
+                        .font(.system(size: 14, weight: .bold))
+                        .foregroundStyle(isLocked ? .secondary : .primary)
+                    Text(desc).font(.caption).foregroundStyle(.secondary)
                 }
-            }
-            .tint(ThemeManager.shared.currentTheme.mainColor)
-            .onChange(of: isEnabled) { _, newValue in
-                // Trigger Reload
-                if newValue { LocalHaptics.success() } else { LocalHaptics.select() }
-                DispatchQueue.global(qos: .userInitiated).async {
-                    CSVDataManager.shared.reloadAll()
+
+                Spacer()
+
+                if isLocked {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 14))
+                        .foregroundStyle(.secondary)
+                } else {
+                    Toggle("", isOn: $isEnabled)
+                        .tint(ThemeManager.shared.currentTheme.mainColor)
+                        .labelsHidden()
+                        .onChange(of: isEnabled) { _, newValue in
+                            if newValue { LocalHaptics.success() } else { LocalHaptics.select() }
+                            DispatchQueue.global(qos: .userInitiated).async {
+                                CSVDataManager.shared.reloadAll()
+                            }
+                        }
                 }
             }
         }
@@ -923,6 +1020,7 @@ struct iPadSettingsView: View {
     }
     
     // ✅ GOD MODE SECTION: デザイン強化 & 金色ACTIVATED演出
+    #if DEBUG
     private var godModeSection: some View {
         Section(langManager.t(.settings_godmode)) {
             VStack(alignment: .leading, spacing: 16) {
@@ -1015,20 +1113,50 @@ struct iPadSettingsView: View {
             .padding(.vertical, 8)
         }
     }
-    
+    #endif
+
     private var systemInfoSection: some View {
         Section("SYSTEM INFO") {
-            HStack {
-                Text("Plan"); Spacer()
-                if storeManager.isCommander { Text("Commander Pack").foregroundStyle(.yellow).fontWeight(.bold) }
-                else if storeManager.isPremium { Text("Standard Plan").foregroundStyle(.green).fontWeight(.bold) }
-                else { Text(allKits.count > 10 ? "Free (Limit Exceeded)" : "Free (Trial)").foregroundStyle(allKits.count > 10 ? .orange : .secondary) }
-            }
-            HStack { Text("Version"); Spacer(); Text("Plalog v1.0.0").foregroundStyle(.secondary) }
-            Link("Privacy Policy", destination: privacyURL)
+            HStack { Text("バージョン"); Spacer(); Text("Plalog v1.0.0").foregroundStyle(.secondary) }
+            Link("プライバシーポリシー", destination: privacyURL)
+            Link("サポート", destination: supportURL)
         }
     }
     
+    private var storeSection: some View {
+        Section("STORE") {
+            HStack {
+                Text("現在のプラン")
+                Spacer()
+                if storeManager.isCommander {
+                    Text("コマンダーパック").foregroundStyle(.yellow).fontWeight(.bold)
+                } else if storeManager.isPremium {
+                    Text("スタンダードプラン").foregroundStyle(.green).fontWeight(.bold)
+                } else {
+                    Text("無料プラン").foregroundStyle(.secondary)
+                }
+            }
+            if !storeManager.isCommander {
+                Button(action: {
+                    LocalHaptics.select()
+                    withAnimation { showPurchaseOverlay = true }
+                }) {
+                    HStack {
+                        Label("プランをアップグレード", systemImage: "bag.fill")
+                        Spacer()
+                        Image(systemName: "chevron.right").foregroundStyle(.secondary)
+                    }
+                }
+            }
+            Button(action: {
+                LocalHaptics.tap()
+                Task { await storeManager.restore() }
+            }) {
+                Text("購入を復元する (RESTORE)").foregroundStyle(.secondary)
+            }
+        }
+    }
+
     private func checkCommanderAccess(action: () -> Void) {
         if storeManager.isCommander { action() }
         else { withAnimation { showPurchaseOverlay = true } }

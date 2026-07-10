@@ -5,10 +5,16 @@ import AudioToolbox
 import UIKit // Needed for UINotificationFeedbackGenerator
 
 struct P2PSyncView: View {
+    // ⚠️ 2026-07-11の大量データ消失事故を受けてP2P同期を一時封印中。
+    // 現在はCloudKit自動同期がデバイス間同期を担っており、P2Pと併走すると
+    // 重複レコード生成や削除伝播事故の温床になる。
+    // 再有効化する場合は、CloudKitとの共存設計を見直してから false → true に戻すこと。
+    static let isFeatureEnabled = false
+
     @Binding var isPresented: Bool
     @StateObject private var p2pManager = P2PManager.shared
     @ObservedObject private var themeManager = ThemeManager.shared
-    
+
     @Environment(\.modelContext) private var modelContext
     @Query private var allKits: [Kit]
     
@@ -20,9 +26,49 @@ struct P2PSyncView: View {
     }
 
     var body: some View {
+        if !Self.isFeatureEnabled {
+            disabledView
+        } else {
+            syncBody
+        }
+    }
+
+    // 封印中の案内画面
+    private var disabledView: some View {
         ZStack {
             Color.black.opacity(0.9).ignoresSafeArea()
-            
+            VStack(spacing: 20) {
+                Image(systemName: "icloud")
+                    .font(.system(size: 48))
+                    .foregroundStyle(themeManager.currentTheme.mainColor)
+                Text("データはiCloudで自動的に同期されます")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(.white)
+                    .multilineTextAlignment(.center)
+                Text("DIRECT SYNC（近距離同期）は現在利用できません。\n同じApple IDでサインインしていれば、\niPhoneとiPadのデータは自動で揃います。")
+                    .font(.system(size: 13))
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+                Button {
+                    withAnimation { isPresented = false }
+                } label: {
+                    Text("閉じる")
+                        .font(.headline)
+                        .foregroundColor(.white)
+                        .frame(maxWidth: 200)
+                        .padding()
+                        .background(themeManager.currentTheme.mainColor)
+                        .cornerRadius(12)
+                }
+            }
+            .padding(32)
+        }
+    }
+
+    private var syncBody: some View {
+        ZStack {
+            Color.black.opacity(0.9).ignoresSafeArea()
+
             VStack(spacing: 24) {
                 // Header
                 HStack {

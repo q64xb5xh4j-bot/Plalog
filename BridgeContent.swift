@@ -54,7 +54,7 @@ struct BridgeContent: View {
                                 } label: {
                                     HStack(spacing: 6) {
                                         Image(systemName: "chevron.backward")
-                                        Text("BACK TO HANGAR")
+                                        Text("ハンガーへ戻る")
                                     }
                                     .font(.system(size: 10, weight: .bold, design: .monospaced))
                                     .foregroundStyle(themeManager.currentTheme.mainColor.opacity(0.8))

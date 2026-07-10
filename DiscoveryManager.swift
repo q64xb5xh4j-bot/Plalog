@@ -39,15 +39,21 @@ class DiscoveryManager: ObservableObject {
     func checkDiscovery(jan: String) async -> DiscoveryRecord? {
         // Debug: Check Account Status
         if let status = try? await container.accountStatus() {
+            #if DEBUG
             print("🕵️ [DiscoveryManager] iCloud Account Status: \(status.rawValue)")
+            #endif
         }
 
         let recordID = CKRecord.ID(recordName: jan)
+        #if DEBUG
         print("🕵️ [DiscoveryManager] Checking existence for JAN: \(jan)")
+        #endif
         
         do {
             let record = try await publicDB.record(for: recordID)
+            #if DEBUG
             print("✅ [DiscoveryManager] Found existing record: \(record.recordID.recordName)")
+            #endif
             return DiscoveryRecord(
                 id: jan,
                 title: (record["title"] as? String) ?? "Unknown",
@@ -64,12 +70,18 @@ class DiscoveryManager: ObservableObject {
         } catch {
             if let ckError = error as? CKError {
                 if ckError.code == .unknownItem {
+                     #if DEBUG
                      print("🆕 [DiscoveryManager] Item not found (New Discovery): \(jan)")
+                     #endif
                      return nil
                 }
+                #if DEBUG
                 print("❌ [DiscoveryManager] CKError during check: \(ckError.code.rawValue) - \(ckError.localizedDescription)")
+                #endif
             } else {
+                #if DEBUG
                 print("❌ [DiscoveryManager] Unknown Error during check: \(error)")
+                #endif
             }
             return nil
         }
@@ -80,7 +92,9 @@ class DiscoveryManager: ObservableObject {
         let cleanTitle = title.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !cleanTitle.isEmpty else { return nil }
         
+        #if DEBUG
         print("🔍 [DiscoveryManager] Checking discovery by title: \(cleanTitle)")
+        #endif
         
         // Fetch recent records and filter client-side (same strategy as searchDiscoveries)
         let predicate = NSPredicate(value: true)
@@ -97,7 +111,9 @@ class DiscoveryManager: ObservableObject {
                 
                 // Exact match or close match
                 if recordTitle.lowercased() == cleanTitle.lowercased() {
+                    #if DEBUG
                     print("✅ [DiscoveryManager] Found exact title match: \(recordTitle)")
+                    #endif
                     return DiscoveryRecord(
                         id: (record["janCode"] as? String) ?? record.recordID.recordName,
                         title: recordTitle,
@@ -114,11 +130,15 @@ class DiscoveryManager: ObservableObject {
                 }
             }
             
+            #if DEBUG
             print("📭 [DiscoveryManager] No match found for title: \(cleanTitle)")
+            #endif
             return nil
             
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Title check failed: \(error)")
+            #endif
             return nil
         }
     }
@@ -132,7 +152,9 @@ class DiscoveryManager: ObservableObject {
             let descriptor = FetchDescriptor<DiscoveryCache>()
             return try modelContext.fetch(descriptor)
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Fetch all failed: \(error)")
+            #endif
             return []
         }
     }
@@ -154,7 +176,9 @@ class DiscoveryManager: ObservableObject {
             }
             
             if !matches.isEmpty {
+                 #if DEBUG
                  print("✅ [DiscoveryManager] Local cache hit: found \(matches.count) items for '\(cleanTitle)'")
+                 #endif
                  if findAll {
                      return matches
                  } else {
@@ -169,14 +193,20 @@ class DiscoveryManager: ObservableObject {
                  }
             }
             
+            #if DEBUG
             print("📭 [DiscoveryManager] Local cache miss for: \(cleanTitle)")
+            #endif
             // DEBUG: Print what WE DO HAVE
             for item in allCaches {
+                #if DEBUG
                 print("   💾 Cache content: '\(item.title)' (JAN: \(item.janCode))")
+                #endif
             }
             return []
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Local search failed: \(error)")
+            #endif
             return []
         }
     }
@@ -199,21 +229,29 @@ class DiscoveryManager: ObservableObject {
             let results = try modelContext.fetch(descriptor)
             
             if let hit = results.first {
+                #if DEBUG
                 print("✅ [DiscoveryManager] Local JAN cache hit: \(cleanJan) -> '\(hit.title)'")
+                #endif
                 return hit
             } else {
+                #if DEBUG
                 print("📭 [DiscoveryManager] Local JAN cache miss for: \(cleanJan)")
+                #endif
                 return nil
             }
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Local JAN search failed: \(error)")
+            #endif
             return nil
         }
     }
     
     // MARK: - Sync from CloudKit to Local Cache (Pagination Support)
     func syncFromCloudKit(modelContext: ModelContext) async -> Int {
+        #if DEBUG
         print("🔄 [DiscoveryManager] Starting CloudKit sync (Full Fetch)...")
+        #endif
         
         let predicate = NSPredicate(value: true)
         let query = CKQuery(recordType: "DiscoveryItem", predicate: predicate)
@@ -239,19 +277,27 @@ class DiscoveryManager: ObservableObject {
                 cursor = nextCursor
                 if cursor == nil {
                     isFetching = false
+                    #if DEBUG
                     print("✅ [DiscoveryManager] Reached end of CloudKit results.")
+                    #endif
                 } else {
+                    #if DEBUG
                     print("➡️ [DiscoveryManager] Fetching next page... (Total so far: \(syncCount))")
+                    #endif
                 }
                 
             } catch {
+                #if DEBUG
                 print("❌ [DiscoveryManager] CloudKit sync failed at count \(syncCount): \(error)")
+                #endif
                 return syncCount // Return what we have so far
             }
         }
         
         try? modelContext.save()
+        #if DEBUG
         print("✅ [DiscoveryManager] Full Sync Completed! Total items: \(syncCount)")
+        #endif
         return syncCount
     }
     
@@ -311,7 +357,9 @@ class DiscoveryManager: ObservableObject {
         let cleanKeyword = keyword.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !cleanKeyword.isEmpty else { return [] }
         
+        #if DEBUG
         print("🔍 [DiscoveryManager] Fetching recent items for client-side filtering (Keyword: \(cleanKeyword))")
+        #endif
         
         // Fallback Strategy:
         // CloudKit text search/sort often fails without specific indexing.
@@ -353,21 +401,29 @@ class DiscoveryManager: ObservableObject {
                 }
             }
             
+            #if DEBUG
             print("✅ [DiscoveryManager] Found \(matches.count) matches via client-side filter.")
+            #endif
             return matches
             
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Search failed: \(error)")
+            #endif
             return []
         }
     }
     
     // MARK: - Register New Discovery
     func registerDiscovery(jan: String, title: String, maker: String, scale: String, series: String, grade: String, imageData: Data?) async throws {
+         #if DEBUG
          print("🚀 [DiscoveryManager] Attempting to register: \(jan)")
+         #endif
         
         guard !jan.isEmpty else {
+            #if DEBUG
             print("⚠️ [DiscoveryManager] JAN is empty, skipping discovery registration.")
+            #endif
             return
         }
         
@@ -393,18 +449,26 @@ class DiscoveryManager: ObservableObject {
         
         do {
             try await publicDB.save(record)
+            #if DEBUG
             print("✅ [DiscoveryManager] Successfully registered: \(jan)")
+            #endif
         } catch {
             if let ckError = error as? CKError {
                 if ckError.code == .serverRecordChanged {
+                    #if DEBUG
                     print("⚠️ [DiscoveryManager] Already exists (Conflict): \(jan)")
+                    #endif
                     // Likely someone else registered it. Try to update?
                     // For now, silent ignore or we can try calling updateDiscovery?
                     return
                 }
+                #if DEBUG
                 print("❌ [DiscoveryManager] Save Failed: \(ckError.code.rawValue) - \(ckError.localizedDescription)")
+                #endif
             } else {
+                #if DEBUG
                 print("❌ [DiscoveryManager] Save Failed (Unknown): \(error)")
+                #endif
             }
             throw error
         }
@@ -412,7 +476,9 @@ class DiscoveryManager: ObservableObject {
     
     // MARK: - Update Discovery (Correction)
     func updateDiscovery(jan: String, title: String, maker: String, scale: String, grade: String) async throws {
+        #if DEBUG
         print("🛠️ [DiscoveryManager] Updating discovery for: \(jan)")
+        #endif
         let recordID = CKRecord.ID(recordName: jan)
         
         do {
@@ -420,7 +486,9 @@ class DiscoveryManager: ObservableObject {
             
             // ✅ Lock Check: Prevent editing if verified
             if let isLocked = record["isLocked"] as? Int, isLocked == 1 {
+                #if DEBUG
                 print("🔒 [DiscoveryManager] Validated Record is Locked. Edit rejected.")
+                #endif
                 throw CKError(.serverRecordChanged) // Or custom error
             }
 
@@ -465,21 +533,29 @@ class DiscoveryManager: ObservableObject {
                 record["lastEditedDate"] = Date()
                 
                 try await publicDB.save(record)
+                #if DEBUG
                 print("✅ [DiscoveryManager] Successfully corrected: \(jan) by \(editor)")
+                #endif
             } else {
 
+                #if DEBUG
                 print("⚠️ [DiscoveryManager] No changes needed for: \(jan)")
+                #endif
             }
             
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Update failed: \(error.localizedDescription)")
+            #endif
             throw error
         }
     }
     
     // MARK: - Auto-Fill Blanks (Non-Destructive Update)
     func fillBlanks(jan: String, title: String?, maker: String?, scale: String?, series: String?, grade: String?) async {
+        #if DEBUG
         print("🧩 [DiscoveryManager] Attempting to auto-fill blanks for: \(jan)")
+        #endif
         let recordID = CKRecord.ID(recordName: jan)
         
         do {
@@ -509,39 +585,78 @@ class DiscoveryManager: ObservableObject {
                 // Don't update lastEditedDate for simple blank fills to keep original discovery date dominant? 
                 // Actually, updating date is fine.
                 try await publicDB.save(record)
+                #if DEBUG
                 print("✅ [DiscoveryManager] Auto-filled blanks for: \(jan)")
+                #endif
             }
         } catch {
+            #if DEBUG
             print("⚠️ [DiscoveryManager] Fill blanks failed (ignoring): \(error)")
+            #endif
         }
     }
     
     // MARK: - Voting & Verification (Locking System)
+
+    /// 投票済みJANコードセット（UserDefaults で端末ごとに保持）
+    private var votedJANs: Set<String> {
+        get {
+            let arr = UserDefaults.standard.stringArray(forKey: "votedDiscoveryJANs") ?? []
+            return Set(arr)
+        }
+        set {
+            UserDefaults.standard.set(Array(newValue), forKey: "votedDiscoveryJANs")
+        }
+    }
+
     func voteDiscovery(jan: String) async throws -> Bool {
-        print("👍 [DiscoveryManager] Upvoting: \(jan)")
+        // 重複投票チェック
+        guard !votedJANs.contains(jan) else {
+            #if DEBUG
+            print("⚠️ [DiscoveryManager] Already voted for: \(jan). Skipping.")
+            #endif
+            let recordID = CKRecord.ID(recordName: jan)
+            if let record = try? await publicDB.record(for: recordID) {
+                return (record["isLocked"] as? Int) == 1
+            }
+            return false
+        }
+
         let recordID = CKRecord.ID(recordName: jan)
-        
+
         do {
             let record = try await publicDB.record(for: recordID)
-            
+
             // Increment Vote
             let currentVotes = (record["voteCount"] as? Int) ?? 0
             let newVotes = currentVotes + 1
             record["voteCount"] = newVotes
-            
-            // Check Locking Threshold (e.g., 3 votes)
+
+            // Check Locking Threshold (3 votes)
             if newVotes >= 3 {
                 record["isLocked"] = 1
                 record["verifiedDate"] = Date()
+                #if DEBUG
                 print("🔒 [DiscoveryManager] Record reached verification threshold! LOCKED.")
+                #endif
             }
-            
+
             try await publicDB.save(record)
+
+            // 投票済みとして記録
+            var voted = votedJANs
+            voted.insert(jan)
+            votedJANs = voted
+
+            #if DEBUG
             print("✅ [DiscoveryManager] Voted. Count: \(newVotes)")
+            #endif
             return (record["isLocked"] as? Int) == 1
-            
+
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Vote failed: \(error)")
+            #endif
             throw error
         }
     }
@@ -549,7 +664,9 @@ class DiscoveryManager: ObservableObject {
     // MARK: - Reputation Check (Vandalism Protection)
     func checkEditPermission() async -> Bool {
         let name = UserDefaults.standard.string(forKey: "pilotName") ?? "COMMANDER"
+        #if DEBUG
         print("🕵️ [DiscoveryManager] Checking reputation for: \(name)")
+        #endif
         
         let predicate = NSPredicate(format: "discovererName == %@", name)
         let query = CKQuery(recordType: "DiscoveryItem", predicate: predicate)
@@ -559,12 +676,16 @@ class DiscoveryManager: ObservableObject {
             // Optimization: Fetch only 3 items to verify status
             let (matchResults, _) = try await publicDB.records(matching: query, inZoneWith: nil, desiredKeys: ["discovererName"], resultsLimit: 3)
             let count = matchResults.count
+            #if DEBUG
             print("🕵️ [DiscoveryManager] Found \(count) discoveries by user.")
+            #endif
             
             // Threshold: Must have discovered at least 1 item (or 3 as requested) to edit others
             return count >= 1 // Start lenient: 1 discovery allows editing. Increase to 3 if needed.
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Permission check failed: \(error)")
+            #endif
             return false
         }
     }
@@ -581,7 +702,9 @@ class DiscoveryManager: ObservableObject {
         
         do {
             try await publicDB.save(record)
+            #if DEBUG
             print("✅ [DiscoveryManager] Username reserved: \(normalized)")
+            #endif
             return true
         } catch {
             if let ckError = error as? CKError {
@@ -590,14 +713,18 @@ class DiscoveryManager: ObservableObject {
                     // To check ownership, we need to fetch the existing record and check 'creatorUserRecordID'
                     // For now, let's assume if it exists, it's TAKEN (unless we implement full auth check).
                     // Simple "First Come First Served".
+                    #if DEBUG
                     print("⚠️ [DiscoveryManager] Username taken: \(normalized)")
+                    #endif
                     
                     // Optional: If I own it, return true.
                     // But checking ownership requires a fetch.
                     return await verifyOwnership(of: recordID)
                 }
             }
+            #if DEBUG
             print("❌ [DiscoveryManager] Username reservation failed: \(error)")
+            #endif
             return false
         }
     }
@@ -609,11 +736,15 @@ class DiscoveryManager: ObservableObject {
             if let creator = record.creatorUserRecordID,
                let myID = try? await container.userRecordID(),
                creator.recordName == myID.recordName {
+                #if DEBUG
                 print("✅ [DiscoveryManager] User already owns this name.")
+                #endif
                 return true
             }
         } catch {
+            #if DEBUG
             print("❌ [DiscoveryManager] Ownership check failed: \(error)")
+            #endif
         }
         return false
     }

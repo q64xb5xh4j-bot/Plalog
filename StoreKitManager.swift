@@ -34,9 +34,9 @@ final class StoreKitManager: ObservableObject {
     @Published var products: [Product] = []
     
     // Base Products
-    private let productID_Standard = "com.pralog.standard"
-    private let productID_Commander = "com.pralog.commander"
-    private let productID_Upgrade = "com.pralog.upgrade"
+    private let productID_Standard = "com.plalog.standard"
+    private let productID_Commander = "com.plalog.commander"
+    private let productID_Upgrade = "com.plalog.upgrade"
     
     // Database Products
     private let productID_DB_Tamiya = "com.hiro.pralog.db.tamiya"
@@ -126,10 +126,17 @@ final class StoreKitManager: ObservableObject {
     
     // 購入履歴を確認して権限フラグを更新
     func updateCustomerProductStatus() async {
+        // GOD MODE: 開発者向け全機能解放
+        if UserDefaults.standard.bool(forKey: "isGodModeEnabled") {
+            self.isPremium = true
+            self.isCommander = true
+            return
+        }
+
         var newIsPremium = false
         var newIsCommander = false
         var newPurchasedDBs: Set<String> = []
-        
+
         // 購入済み権利(Entitlements)を走査
         for await result in Transaction.currentEntitlements {
             if let transaction = try? checkVerified(result) {

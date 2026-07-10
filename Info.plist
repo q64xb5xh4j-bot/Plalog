@@ -11,9 +11,5 @@
 	<array>
 		<string>remote-notification</string>
 	</array>
-	<key>NSCameraUsageDescription</key>
-	<string>Box Artの撮影やバーコードスキャンのためにカメラを使用します。</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Box Artの保存や読み込みのためにフォトライブラリを使用します。</string>
 </dict>
 </plist>

@@ -9,8 +9,10 @@ struct iPadWishListView: View {
     @ObservedObject private var themeManager = ThemeManager.shared
     @ObservedObject private var langManager = LanguageManager.shared
     
-    @AppStorage("googleApiKey") private var googleApiKey: String = ""
     @AppStorage("isGodModeEnabled") private var isGodModeEnabled: Bool = false
+    private var googleApiKey: String {
+        KeychainHelper.shared.read(service: "com.hiro.pralog", account: "googleApiKey") ?? ""
+    }
     
     // Search State
     @State private var query: String = ""

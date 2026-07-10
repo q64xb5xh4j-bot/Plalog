@@ -208,8 +208,8 @@ struct MissingImagesView: View {
     
     var displayedKits: [Kit] {
         kits.filter { kit in
-            let isBoxMissing = (kit.imageURLString == nil || kit.imageURLString!.isEmpty)
-            let isPhotoMissing = (kit.statusValue == 4 && (kit.completedImageURLString == nil || kit.completedImageURLString!.isEmpty))
+            let isBoxMissing = (kit.imageURLString?.isEmpty != false)
+            let isPhotoMissing = (kit.statusValue == 4 && (kit.completedImageURLString?.isEmpty != false))
             let isComplete = (kit.statusValue == 4)
             
             switch selectedTab {
@@ -349,10 +349,10 @@ struct MissingImagesView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(kit.title).font(.system(size: 14, weight: .medium)).lineLimit(1)
                 HStack(spacing: 6) {
-                    if kit.imageURLString == nil || kit.imageURLString!.isEmpty {
+                    if kit.imageURLString?.isEmpty != false {
                         badge(text: "BOX", color: .orange)
                     }
-                    if kit.statusValue == 4 && (kit.completedImageURLString == nil || kit.completedImageURLString!.isEmpty) {
+                    if kit.statusValue == 4 && (kit.completedImageURLString?.isEmpty != false) {
                         badge(text: "COMPLETE", color: .cyan)
                     }
                     HStack(spacing: 4) {
@@ -374,15 +374,15 @@ struct MissingImagesView: View {
     
     private func handleTap(_ kit: Kit) {
         LocalHaptics.tap()
-        if kit.imageURLString == nil || kit.imageURLString!.isEmpty { targetKitForSearch = kit }
-        else if kit.statusValue == 4 && (kit.completedImageURLString == nil || kit.completedImageURLString!.isEmpty) {
+        if kit.imageURLString?.isEmpty != false { targetKitForSearch = kit }
+        else if kit.statusValue == 4 && (kit.completedImageURLString?.isEmpty != false) {
             targetKitForPhoto = kit; showActionSheet = true
         }
     }
     
     private func checkAndShowPhotoFlow(for kit: Kit) {
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-            if kit.statusValue == 4 && (kit.completedImageURLString == nil || kit.completedImageURLString!.isEmpty) {
+            if kit.statusValue == 4 && (kit.completedImageURLString?.isEmpty != false) {
                 self.targetKitForPhoto = kit
                 self.showActionSheet = true
             }
@@ -790,7 +790,7 @@ struct ItemManagementView: View {
     }
     
     private func handleItemTap(_ kit: Kit) {
-        if kit.statusValue == 4 && (kit.completedImageURLString == nil || kit.completedImageURLString!.isEmpty) {
+        if kit.statusValue == 4 && (kit.completedImageURLString?.isEmpty != false) {
             LocalHaptics.tap()
             self.targetKitForPhoto = kit
             self.showActionSheet = true
@@ -1152,13 +1152,23 @@ class DeletionManager {
     static let shared = DeletionManager()
     private let legacyKey = "deleted_kit_uuids" // Old format
     private let limitKey = "deleted_kit_history_v2" // New format: [String: TimeInterval]
+    private let resetFlagKey = "deletion_history_reset_20260711" // 2026-07-11の同期事故対応: 汚染履歴の一括クリア
     private let retentionPeriod: TimeInterval = 90 * 24 * 60 * 60 // 90 Days
-    
+
     private init() {
+        // 2026-07-11の同期事故対応:
+        // 重複整理で記録されたUUIDが「残した方」も指してしまい、同期時に大量削除を引き起こした。
+        // 汚染された履歴を全端末で一度だけクリアする。
+        if !UserDefaults.standard.bool(forKey: resetFlagKey) {
+            UserDefaults.standard.removeObject(forKey: limitKey)
+            UserDefaults.standard.removeObject(forKey: legacyKey)
+            UserDefaults.standard.set(true, forKey: resetFlagKey)
+            print("[DeletionManager] History reset (2026-07-11 incident recovery)")
+        }
         migrateLegacyData()
         pruneOldRecords()
     }
-    
+
     /// Records a deletion with current timestamp
     func recordDeletion(uuid: String) {
         var history = getHistory()
@@ -1166,10 +1176,23 @@ class DeletionManager {
         saveHistory(history)
         print("[DeletionManager] Recorded deletion for UUID: \(uuid)")
     }
-    
+
     /// Returns list of deleted UUIDs for SyncEnvelope
     func getDeletedUUIDs() -> [String] {
         return Array(getHistory().keys)
+    }
+
+    /// 削除時刻つきの記録を返す (uuid -> 削除日時)
+    /// 受信側は「削除時刻 > そのKitの更新日時」の場合のみ削除を適用する
+    func getDeletedRecords() -> [String: Date] {
+        return getHistory().mapValues { Date(timeIntervalSince1970: $0) }
+    }
+
+    /// 履歴の全消去（メンテナンス用）
+    func clearHistory() {
+        UserDefaults.standard.removeObject(forKey: limitKey)
+        UserDefaults.standard.removeObject(forKey: legacyKey)
+        print("[DeletionManager] History cleared manually")
     }
     
     // MARK: - Internal Logic

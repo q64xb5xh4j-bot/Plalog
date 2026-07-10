@@ -27,8 +27,10 @@ struct RegistrationFlow_iPhone: View {
     @ObservedObject private var themeManager = ThemeManager.shared
     
     // ✅ GOD MODE Settings
-    @AppStorage("googleApiKey") private var googleApiKey: String = ""
     @AppStorage("isGodModeEnabled") private var isGodModeEnabled: Bool = false
+    private var googleApiKey: String {
+        KeychainHelper.shared.read(service: "com.hiro.pralog", account: "googleApiKey") ?? ""
+    }
     
     @State private var stack: [Step] = [.status]
     @State private var selectedStatus: StatusKey? = nil
@@ -332,27 +334,43 @@ struct RegistrationFlow_iPhone: View {
             }
         }
         .fullScreenCover(isPresented: $showOCRCamera) {
-            OCRCameraView { image, title, maker in
-                // 1. Handle Image
-                if let image = image {
-                    let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
-                    if let data = image.jpegData(compressionQuality: 0.8) {
-                        try? data.write(to: tempURL)
-                        DispatchQueue.main.async {
-                            formImageURLString = tempURL.absoluteString
+            ZStack(alignment: .topLeading) {
+                OCRCameraView { image, title, maker in
+                    // 1. Handle Image
+                    if let image = image {
+                        let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
+                        if let data = image.jpegData(compressionQuality: 0.8) {
+                            try? data.write(to: tempURL)
+                            DispatchQueue.main.async {
+                                formImageURLString = tempURL.absoluteString
+                            }
                         }
                     }
-                }
-                
-                // Reset editing state
-                DispatchQueue.main.async {
-                    ocrEditingTitle = title
-                    ocrEditingMaker = maker ?? ""
-                    ocrEditingSeries = "" // Default empty or parse?
+
+                    // Reset editing state
+                    DispatchQueue.main.async {
+                        ocrEditingTitle = title
+                        ocrEditingMaker = maker ?? ""
+                        ocrEditingSeries = ""
+                    }
+
+                    // Run Search
+                    performOCRSearch(title: title, maker: maker ?? "", jan: nil)
                 }
 
-                // Run Search
-                performOCRSearch(title: title, maker: maker ?? "", jan: nil)
+                // ✅ キャンセルボタン（OCR画面はフルスクリーンでヘッダーが隠れるため必須）
+                Button {
+                    LocalHaptics.tap()
+                    showOCRCamera = false
+                    goBack()
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 32))
+                        .foregroundStyle(.white)
+                        .shadow(color: .black.opacity(0.6), radius: 4)
+                }
+                .padding(.top, 60)
+                .padding(.leading, 20)
             }
             .ignoresSafeArea()
         }
@@ -374,10 +392,10 @@ struct RegistrationFlow_iPhone: View {
             )
             .ignoresSafeArea()
         }
-        // ✅ Image Editor Sheet
+        // ✅ Image Editor Sheet (Perspective Correction)
         .fullScreenCover(isPresented: Binding(get: { capturedImageToEdit != nil }, set: { if !$0 { capturedImageToEdit = nil } })) {
             if let img = capturedImageToEdit {
-                ImageEditorView(
+                PerspectiveEditorView(
                     image: img,
                     onComplete: { edited in
                         // Save Process
@@ -385,7 +403,7 @@ struct RegistrationFlow_iPhone: View {
                             if let id = id {
                                 DispatchQueue.main.async {
                                     formImageURLString = "asset://\(id)"
-                                    
+
                                     // Also update candidate if in register mode
                                     if case .register(let s, var c) = stack.last {
                                         c.imageURLString = "asset://\(id)"
@@ -794,6 +812,24 @@ extension RegistrationFlow_iPhone {
                     .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Color.primary.opacity(0.3), lineWidth: 1))
                 RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(themeManager.currentTheme.mainColor.opacity(0.8), lineWidth: 2).frame(width: 250, height: 120)
                 if isSearching { Color.black.opacity(0.4); ProgressView("照合中...").tint(.white) }
+
+                // ✅ スキャン中止ボタン
+                VStack {
+                    Spacer()
+                    Button {
+                        LocalHaptics.tap()
+                        goBack()
+                    } label: {
+                        Label("中止", systemImage: "xmark")
+                            .font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 20)
+                            .padding(.vertical, 10)
+                            .background(Color.black.opacity(0.5))
+                            .clipShape(Capsule())
+                    }
+                    .padding(.bottom, 16)
+                }
             }.padding(.horizontal, 18).padding(.bottom, 20)
             
             // Fallback Button
@@ -1297,9 +1333,21 @@ extension RegistrationFlow_iPhone {
                         .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 50)
-                        .background(formImageURLString == nil ? themeManager.currentTheme.mainColor : themeManager.currentTheme.mainColor) // Same color or different?
+                        .background(formImageURLString == nil ? themeManager.currentTheme.mainColor : themeManager.currentTheme.mainColor)
                         .clipShape(Capsule())
                         .shadow(color: themeManager.currentTheme.mainColor.opacity(0.4), radius: 8, y: 4)
+                    }
+                    if (formImageURLString ?? "").isEmpty {
+                        Button(action: {
+                            LocalHaptics.tap()
+                            goNext()
+                        }) {
+                            Text("スキップして登録")
+                                .font(.system(size: 14, weight: .medium))
+                                .foregroundStyle(.secondary)
+                                .frame(maxWidth: .infinity)
+                                .frame(height: 36)
+                        }.buttonStyle(.plain)
                     }
                 }
                 .padding(.horizontal, 20)
@@ -1363,6 +1411,9 @@ extension RegistrationFlow_iPhone {
     private func handleScan(code: String, status: StatusKey) {
         guard !isSearching else { return }; isSearching = true
         Task {
+            // ✅ CSVロード完了を確実に待つ（非同期ロード中に検索するとnilになるバグ修正）
+            await CSVDataManager.shared.ensureDataLoaded()
+
             // 1. Local CSV Check
             if let hit = await MainActor.run(body: { CSVDataManager.shared.findByJAN(code) }) {
                 await MainActor.run {

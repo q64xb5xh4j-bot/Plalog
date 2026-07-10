@@ -239,7 +239,7 @@ struct CornerHandle: View {
         .scaleEffect(isSelected ? 1.2 : 1.0)
         .position(position)
         .gesture(
-            DragGesture()
+            DragGesture(coordinateSpace: .named("EditorSpace"))
                 .onChanged { value in
                     self.position = value.location
                     self.onTap() // Select on drag start

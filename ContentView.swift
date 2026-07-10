@@ -35,6 +35,8 @@ struct ContentView: View {
     
     // 課金画面用ステート
     @State private var showPurchaseOverlay: Bool = false
+    @AppStorage("hasShownWelcome") private var hasShownWelcome: Bool = false
+    @State private var showWelcome: Bool = false
     @State private var bounceYOffset: CGFloat = 0
 
     enum MenuItem: String, Identifiable {
@@ -89,6 +91,45 @@ struct ContentView: View {
         return allKits.count >= 10
     }
     
+    private var freePlanBanner: some View {
+        let remaining = max(0, 10 - allKits.count)
+        return Button(action: {
+            Haptics.select()
+            withAnimation { showPurchaseOverlay = true }
+        }) {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    if remaining > 0 {
+                        Text("残り \(remaining) 件登録できます")
+                            .font(.system(size: 12, weight: .bold, design: .monospaced))
+                            .foregroundStyle(.white.opacity(0.85))
+                    } else {
+                        Text("登録上限に達しました")
+                            .font(.system(size: 12, weight: .bold, design: .monospaced))
+                            .foregroundStyle(.orange)
+                    }
+                    Text("タップしてプランをアップグレード")
+                        .font(.system(size: 11, design: .monospaced))
+                        .foregroundStyle(themeManager.currentTheme.mainColor)
+                }
+                Spacer()
+                Image(systemName: "arrow.up.circle.fill")
+                    .font(.system(size: 22))
+                    .foregroundStyle(themeManager.currentTheme.mainColor)
+            }
+            .padding(.horizontal, 20)
+            .padding(.vertical, 10)
+            .background(.ultraThinMaterial)
+            .overlay(
+                Rectangle()
+                    .frame(height: 1)
+                    .foregroundStyle(themeManager.currentTheme.mainColor.opacity(0.3)),
+                alignment: .top
+            )
+        }
+        .buttonStyle(.plain)
+    }
+
     // 統計用カウント
     private var stockCount: Int { allKits.filter { $0.statusValue == 2 }.count }
     private var inProgressCount: Int { allKits.filter { $0.statusValue == 3 }.count }
@@ -130,7 +171,7 @@ struct ContentView: View {
                                     Image(systemName: "cube.transparent")
                                         .font(.system(size: 50))
                                         .foregroundStyle(themeManager.currentTheme.mainColor.opacity(0.5))
-                                    Text("No Items Here").font(.headline).foregroundStyle(.secondary)
+                                    Text("該当するキットがありません").font(.headline).foregroundStyle(.secondary)
                                 }
                                 .frame(height: 300)
                             } else {
@@ -218,7 +259,7 @@ struct ContentView: View {
                         .zIndex(20)
                 }
                 .padding(.bottom, bottomSafeArea)
-                
+
                 // Layer 2: Commander Menu Overlay
                 if showCommanderMenu {
                     CommanderMenuView(isPresented: $showCommanderMenu)
@@ -237,6 +278,12 @@ struct ContentView: View {
                 if showPurchaseOverlay {
                     PurchaseOverlay(isPresented: $showPurchaseOverlay)
                         .zIndex(2000)
+                        .transition(.opacity)
+                }
+
+                if showWelcome {
+                    WelcomeOverlay(isPresented: $showWelcome)
+                        .zIndex(3000)
                         .transition(.opacity)
                 }
                 
@@ -260,8 +307,11 @@ struct ContentView: View {
                 await runLandingBounceWithHaptics()
                 phase = .home
                 withAnimation(.easeInOut(duration: menuFadeDuration)) { showMenu = true }
-                // ジャイロ開始
                 motionManager.startUpdates()
+                if !hasShownWelcome {
+                    try? await Task.sleep(nanoseconds: 600_000_000)
+                    withAnimation { showWelcome = true; hasShownWelcome = true }
+                }
             }
         }
         .ignoresSafeArea(.keyboard)

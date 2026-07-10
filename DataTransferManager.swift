@@ -87,7 +87,9 @@ class DataTransferManager {
             return folderURL
             
         } catch {
+            #if DEBUG
             print("Export V2 Error: \(error)")
+            #endif
             return nil
         }
     }
@@ -160,7 +162,9 @@ class DataTransferManager {
                 try FileManager.default.copyItem(at: imgURL, to: destURL)
                 copiedImagesCount += 1
             } catch {
+                #if DEBUG
                 print("Image Copy Error: \(error)")
+                #endif
             }
         }
         log += "画像取り込み: \(copiedImagesCount)件\n"
@@ -319,12 +323,16 @@ class DataTransferManager {
                 candidateIDs.append(rawID.replacingOccurrences(of: "_L0_001", with: "/L0/001"))
                 candidateIDs.append(rawID.replacingOccurrences(of: "_", with: "/"))
 
+                #if DEBUG
                 print("[Migration] Recovery Attempt for \(filename)")
+                #endif
                 print("[Migration] Candidates: \(candidateIDs)")
 
                 let assets = PHAsset.fetchAssets(withLocalIdentifiers: candidateIDs, options: nil)
                 if let asset = assets.firstObject {
+                    #if DEBUG
                     print("[Migration] Recovery Success! Found matching asset.")
+                    #endif
                     var resultData: Data? = nil
                     let options = PHImageRequestOptions()
                     options.isSynchronous = true
@@ -335,7 +343,9 @@ class DataTransferManager {
                     }
                     return resultData
                 } else {
+                    #if DEBUG
                     print("[Migration] Recovery Failed. No assets found for IDs.")
+                    #endif
                 }
                 return nil
             }
@@ -344,7 +354,9 @@ class DataTransferManager {
             func loadData(path: String?) -> Data? {
                 guard let p = path, !p.isEmpty else { return nil }
                 
+                #if DEBUG
                 print("[Migration] loadData checking path: \(p)")
+                #endif
                 
                 // 1. Asset Library (Direct Scheme)
                 if p.hasPrefix("asset://") {
@@ -709,7 +721,7 @@ class DataTransferManager {
             exportKits.append(cKit)
         }
         
-        let envelope = SyncEnvelope(type: .fullSync, payload: exportKits, imageRequests: nil, deletedUUIDs: DeletionManager.shared.getDeletedUUIDs(), pilotName: UserDefaults.standard.string(forKey: "pilotName"))
+        let envelope = SyncEnvelope(type: .fullSync, payload: exportKits, imageRequests: nil, deletedUUIDs: nil, deletedRecords: DeletionManager.shared.getDeletedRecords(), pilotName: UserDefaults.standard.string(forKey: "pilotName"))
         
         let encoder = JSONEncoder()
         encoder.dateEncodingStrategy = .iso8601
@@ -755,7 +767,11 @@ class DataTransferManager {
         let type: MessageType
         let payload: [CodableKit]
         let imageRequests: [String]?
-        let deletedUUIDs: [String]? // ✅ Added for Zombie Fix
+        // ⚠️ 旧形式（時刻なし削除リスト）。2026-07-11の同期事故（無条件削除による大量消失）を受けて廃止。
+        // 新バージョンは送信せず(常にnil)、受信しても削除には使用しない。フィールド自体は互換性のため残す。
+        let deletedUUIDs: [String]?
+        // ✅ 新形式: uuid -> 削除日時。受信側は「削除時刻 > Kitの更新日時」の場合のみ削除を適用する
+        let deletedRecords: [String: Date]?
         let pilotName: String? // ✅ Added for Pilot Name Sync
     }
     
@@ -795,29 +811,33 @@ class DataTransferManager {
             codableKits.append(cKit)
         }
         
-        let deleted = DeletionManager.shared.getDeletedUUIDs() // ✅ Fetch deleted UUIDs
+        let deleted = DeletionManager.shared.getDeletedRecords() // ✅ 時刻つき削除記録
         let pilotName = UserDefaults.standard.string(forKey: "pilotName") // ✅ Fetch Pilot Name
-        
-        let envelope = SyncEnvelope(type: type, payload: codableKits, imageRequests: nil, deletedUUIDs: deleted, pilotName: pilotName)
+
+        // 旧形式deletedUUIDsは送らない（旧バージョン受信側の無条件削除を防ぐため常にnil）
+        let envelope = SyncEnvelope(type: type, payload: codableKits, imageRequests: nil, deletedUUIDs: nil, deletedRecords: deleted, pilotName: pilotName)
         do {
             let encoder = JSONEncoder()
             encoder.dateEncodingStrategy = .iso8601
             return try encoder.encode(envelope)
         } catch {
+            #if DEBUG
             print("Sync Encode Error: \(error)")
+            #endif
             return nil
         }
     }
     
     func prepareImageRequest(filenames: [String]) -> Data? {
         // Payload is empty for image requests
-        // Payload is empty for image requests
-        let envelope = SyncEnvelope(type: .requestImages, payload: [], imageRequests: filenames, deletedUUIDs: nil, pilotName: nil)
+        let envelope = SyncEnvelope(type: .requestImages, payload: [], imageRequests: filenames, deletedUUIDs: nil, deletedRecords: nil, pilotName: nil)
         do {
             let encoder = JSONEncoder()
             return try encoder.encode(envelope)
         } catch {
+            #if DEBUG
             print("Image Request Encode Error: \(error)")
+            #endif
             return nil
         }
     }
@@ -884,17 +904,31 @@ class DataTransferManager {
             let descriptor = FetchDescriptor<Kit>()
             let existingKits = try modelContext.fetch(descriptor)
             
-            // ✅ DELETE Logic (Zombie Fix)
+            // ✅ DELETE Logic (2026-07-11事故対応で全面改修)
+            // 旧形式(deletedUUIDs)は無条件削除で大量消失を起こしたため、削除には一切使用しない。
+            // 新形式(deletedRecords)のみ、「削除時刻 > Kitの更新日時」の場合に限り削除を適用する。
+            // （削除後に相手側で更新されたKitは、更新の方が新しいので削除されない）
             var deletedCount = 0
-            if let deletions = envelope.deletedUUIDs {
-                for uuid in deletions {
-                    if let target = existingKits.first(where: { $0.uuid == uuid }) {
-                        modelContext.delete(target)
-                        deletedCount += 1
+            var deletedAndSurvivors = Set<PersistentIdentifier>() // 削除済みオブジェクトをマージ対象から除外するため
+            if let deletions = envelope.deletedRecords {
+                for (uuid, deletedAt) in deletions {
+                    for target in existingKits.filter({ $0.uuid == uuid }) {
+                        if deletedAt > target.updatedDate {
+                            deletedAndSurvivors.insert(target.persistentModelID)
+                            modelContext.delete(target)
+                            deletedCount += 1
+                        }
                     }
-                    // Also delete by old identity match logic if needed? No, uuid should be enough now.
                 }
             }
+            #if DEBUG
+            if let legacy = envelope.deletedUUIDs, !legacy.isEmpty {
+                print("[Sync] Legacy deletedUUIDs received (\(legacy.count) items) — ignored for safety")
+            }
+            #endif
+
+            // 削除済みオブジェクトを除いた生存リスト（以降のマッチングで削除済みを触らない）
+            let liveKits = existingKits.filter { !deletedAndSurvivors.contains($0.persistentModelID) }
             
             // ✅ Sync Pilot Name
             if let remoteName = envelope.pilotName, !remoteName.isEmpty {
@@ -911,6 +945,12 @@ class DataTransferManager {
             var addedCount = 0
             var updatedCount = 0
             var keptCount = 0
+
+            // 送信側で削除済み、かつその削除がこのKitの最終更新より新しい場合のみ「削除が有効」とみなす
+            func isTombstoned(_ kit: CodableKit) -> Bool {
+                guard let deletedAt = envelope.deletedRecords?[kit.uuid] else { return false }
+                return deletedAt > kit.updatedDate
+            }
             
             for var incoming in incomingKits {
                 // If incoming UUID is in deletedUUIDs list (from remote), skip "adding" it back?
@@ -963,23 +1003,24 @@ class DataTransferManager {
                 }
                 
                 var targetExisting: Kit? = nil
-                
+
                 // Strategy 1: UUID Match (Perfect Match)
-                if let match = existingKits.first(where: { $0.uuid == incoming.uuid }) {
+                // ✅ 削除済みオブジェクトを含まない liveKits を使う（削除済みへの更新で復元漏れするバグの修正）
+                if let match = liveKits.first(where: { $0.uuid == incoming.uuid }) {
                     targetExisting = match
                 }
                 // Strategy 2: Legacy Match (Migration)
-                else if let match = existingKits.first(where: {
+                else if let match = liveKits.first(where: {
                      ($0.title == incoming.title && abs($0.createdDate.timeIntervalSince(incoming.createdDate)) < 60) ||
                      ($0.title == incoming.title && $0.maker == incoming.maker && $0.grade == incoming.grade && $0.jan == incoming.jan)
                 }) {
                     targetExisting = match
                     targetExisting?.uuid = incoming.uuid
                 }
-                
+
                 if let existing = targetExisting {
                     // Check if it was just deleted?
-                    if envelope.deletedUUIDs?.contains(incoming.uuid) == true {
+                    if isTombstoned(incoming) {
                         // Skip update if marked for deletion in same envelope (rare)
                         continue
                     }
@@ -1028,8 +1069,8 @@ class DataTransferManager {
                 } else {
                     // 新規追加
                     // Check if in deleted list?
-                     if envelope.deletedUUIDs?.contains(incoming.uuid) == true { continue }
-                     
+                     if isTombstoned(incoming) { continue }
+
                     let newKit = Kit(
                         title: incoming.title,
                         maker: incoming.maker,

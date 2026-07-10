@@ -5,6 +5,8 @@ struct HangarView: View {
     @Binding var showBridge: Bool
     @Query(sort: \Kit.createdDate, order: .reverse) private var allKits: [Kit]
     @ObservedObject private var themeManager = ThemeManager.shared
+    @ObservedObject private var storeManager = StoreKitManager.shared
+    @State private var showPurchaseOverlay = false
     
     // Filters
     @State private var selectedFilter: Int? = nil // Status Filter
@@ -122,9 +124,14 @@ struct HangarView: View {
                         
                         // [REFINE] Localized Add Button
                         Button {
-                             showAddSheet = true
-                             let impact = UIImpactFeedbackGenerator(style: .medium)
-                             impact.impactOccurred()
+                            if !storeManager.isPremium && allKits.count >= 10 {
+                                LocalHaptics.select()
+                                withAnimation { showPurchaseOverlay = true }
+                            } else {
+                                showAddSheet = true
+                                let impact = UIImpactFeedbackGenerator(style: .medium)
+                                impact.impactOccurred()
+                            }
                         } label: {
                             HStack(spacing: 6) {
                                 Image(systemName: "plus")
@@ -192,6 +199,51 @@ struct HangarView: View {
                     .padding(20)
                     Spacer().frame(height: 100)
                 }
+            }
+        }
+        .safeAreaInset(edge: .bottom) {
+            if !storeManager.isPremium {
+                Button(action: {
+                    LocalHaptics.select()
+                    withAnimation { showPurchaseOverlay = true }
+                }) {
+                    let remaining = max(0, 10 - allKits.count)
+                    HStack(spacing: 12) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            if remaining > 0 {
+                                Text("残り \(remaining) 件登録できます")
+                                    .font(.system(size: 12, weight: .bold, design: .monospaced))
+                                    .foregroundStyle(Color(UIColor.label).opacity(0.8))
+                            } else {
+                                Text("登録上限に達しました")
+                                    .font(.system(size: 12, weight: .bold, design: .monospaced))
+                                    .foregroundStyle(.orange)
+                            }
+                            Text("タップしてプランをアップグレード")
+                                .font(.system(size: 11, design: .monospaced))
+                                .foregroundStyle(themeManager.currentTheme.mainColor)
+                        }
+                        Spacer()
+                        Image(systemName: "arrow.up.circle.fill")
+                            .font(.system(size: 22))
+                            .foregroundStyle(themeManager.currentTheme.mainColor)
+                    }
+                    .padding(.horizontal, 20)
+                    .padding(.vertical, 10)
+                    .background(.ultraThinMaterial)
+                    .overlay(
+                        Rectangle()
+                            .frame(height: 1)
+                            .foregroundStyle(themeManager.currentTheme.mainColor.opacity(0.3)),
+                        alignment: .top
+                    )
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .overlay {
+            if showPurchaseOverlay {
+                PurchaseOverlay(isPresented: $showPurchaseOverlay)
             }
         }
         .sheet(item: $selectedKit) { _ in

@@ -21,6 +21,7 @@ struct PurchaseOverlay: View {
     // アニメーション用
     @State private var isAnimating = false
     @State private var showSpinner = false
+    @State private var purchaseError: String? = nil
     
     // 警告を表示するか判定
     private var isCapacityLimitReached: Bool {
@@ -103,9 +104,7 @@ struct PurchaseOverlay: View {
                     
                     // 3. プラン選択エリア
                     if storeManager.products.isEmpty {
-                        ProgressView("Loading Plans...")
-                            .foregroundStyle(.white)
-                            .padding()
+                        dummyPlanSelectionView
                     } else {
                         if storeManager.isPremium && !storeManager.isCommander {
                             // ケースA: スタンダード購入済み -> アップグレードのみ表示
@@ -149,6 +148,29 @@ struct PurchaseOverlay: View {
             )
             .scaleEffect(isAnimating ? 1.0 : 0.95)
             .opacity(isAnimating ? 1.0 : 0.0)
+            .disabled(showSpinner)
+
+            // ローディングオーバーレイ
+            if showSpinner {
+                Color.black.opacity(0.5).ignoresSafeArea()
+                VStack(spacing: 16) {
+                    ProgressView()
+                        .progressViewStyle(.circular)
+                        .scaleEffect(1.5)
+                        .tint(.white)
+                    Text("処理中...")
+                        .font(.system(size: 14, weight: .medium, design: .monospaced))
+                        .foregroundStyle(.white)
+                }
+            }
+        }
+        .alert("購入エラー", isPresented: .init(
+            get: { purchaseError != nil },
+            set: { if !$0 { purchaseError = nil } }
+        )) {
+            Button("OK") { purchaseError = nil }
+        } message: {
+            Text(purchaseError ?? "")
         }
         .onAppear {
             withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) {
@@ -184,16 +206,16 @@ struct PurchaseOverlay: View {
     
     // 2つのプラン選択 (未購入者向け)
     private var planSelectionView: some View {
-        VStack(spacing: 16) {
+        VStack(spacing: 12) {
             // 1. COMMANDER PACK (推奨)
-            if let commander = storeManager.products.first(where: { $0.id == "com.pralog.commander" }) {
+            if let commander = storeManager.products.first(where: { $0.id == "com.plalog.commander" }) {
                 Button {
                     LocalHaptics.select()
                     handlePurchase(commander)
                 } label: {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 4) {
-                            HStack {
+                    VStack(alignment: .leading, spacing: 10) {
+                        HStack {
+                            HStack(spacing: 6) {
                                 Text("COMMANDER")
                                     .font(.headline)
                                     .fontWeight(.heavy)
@@ -206,77 +228,83 @@ struct PurchaseOverlay: View {
                                     .foregroundStyle(.black)
                                     .clipShape(Capsule())
                             }
-                            
-                            Text("登録数無制限 + 全拡張機能")
-                                .font(.caption)
-                                .foregroundStyle(.white.opacity(0.9))
-                            
-                            Text("バラ売り(¥600)より ¥100 お得")
-                                .font(.caption2)
-                                .fontWeight(.bold)
-                                .foregroundStyle(.yellow)
-                                .padding(.top, 2)
-                        }
-                        Spacer()
-                        VStack(alignment: .trailing) {
+                            Spacer()
                             Text(commander.displayPrice)
                                 .font(.title3)
                                 .fontWeight(.bold)
                                 .foregroundStyle(.yellow)
                         }
+                        Divider().background(Color.white.opacity(0.2))
+                        VStack(alignment: .leading, spacing: 6) {
+                            planFeatureRow("✅", "登録数無制限", .white)
+                            planFeatureRow("✅", "CSV出力・一括インポート", .white)
+                            planFeatureRow("✅", "データベースストア（8メーカー）", .white)
+                            planFeatureRow("✅", "未取得画像リスト生成", .white)
+                        }
+                        Text("バラ売り(¥600)より ¥100 お得")
+                            .font(.caption2)
+                            .fontWeight(.bold)
+                            .foregroundStyle(.yellow)
                     }
                     .padding()
                     .background(
                         RoundedRectangle(cornerRadius: 16)
                             .fill(LinearGradient(colors: [.blue.opacity(0.6), .purple.opacity(0.6)], startPoint: .leading, endPoint: .trailing))
-                            .overlay(
-                                RoundedRectangle(cornerRadius: 16)
-                                    .stroke(Color.yellow.opacity(0.5), lineWidth: 2)
-                            )
+                            .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.yellow.opacity(0.5), lineWidth: 2))
                     )
                 }
                 .buttonStyle(.plain)
             }
-            
+
             // 2. STANDARD PLAN
-            if let standard = storeManager.products.first(where: { $0.id == "com.pralog.standard" }) {
+            if let standard = storeManager.products.first(where: { $0.id == "com.plalog.standard" }) {
                 Button {
                     LocalHaptics.select()
                     handlePurchase(standard)
                 } label: {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 4) {
+                    VStack(alignment: .leading, spacing: 10) {
+                        HStack {
                             Text("STANDARD")
                                 .font(.subheadline)
                                 .fontWeight(.bold)
                                 .foregroundStyle(.white)
-                            Text("登録数無制限のみ")
-                                .font(.caption)
-                                .foregroundStyle(.white.opacity(0.6))
-                            
-                            Text("※後から拡張機能を追加すると +¥300 (計¥600) かかります")
-                                .font(.caption2)
-                                .foregroundStyle(Color(UIColor.systemOrange))
-                                .fixedSize(horizontal: false, vertical: true)
-                                .padding(.top, 2)
+                            Spacer()
+                            Text(standard.displayPrice)
+                                .font(.headline)
+                                .foregroundStyle(.white)
                         }
-                        Spacer()
-                        Text(standard.displayPrice)
-                            .font(.headline)
-                            .foregroundStyle(.white)
+                        Divider().background(Color.white.opacity(0.2))
+                        VStack(alignment: .leading, spacing: 6) {
+                            planFeatureRow("✅", "登録数無制限", .white)
+                            planFeatureRow("❌", "CSV出力・インポート", .white.opacity(0.4))
+                            planFeatureRow("❌", "データベースストア", .white.opacity(0.4))
+                            planFeatureRow("❌", "未取得画像リスト", .white.opacity(0.4))
+                        }
+                        HStack(spacing: 4) {
+                            Image(systemName: "plus.circle.fill").font(.caption2)
+                            Text("拡張機能は後から +¥300（計¥600）で追加可能")
+                                .font(.caption2)
+                        }
+                        .foregroundStyle(.orange)
                     }
                     .padding()
                     .background(
                         RoundedRectangle(cornerRadius: 16)
-                            .fill(Color.white.opacity(0.1))
-                            .overlay(
-                                RoundedRectangle(cornerRadius: 16)
-                                    .stroke(Color.white.opacity(0.2), lineWidth: 1)
-                            )
+                            .fill(Color.white.opacity(0.08))
+                            .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.white.opacity(0.2), lineWidth: 1))
                     )
                 }
                 .buttonStyle(.plain)
             }
+        }
+    }
+
+    private func planFeatureRow(_ emoji: String, _ text: String, _ color: Color) -> some View {
+        HStack(spacing: 6) {
+            Text(emoji).font(.caption)
+            Text(text)
+                .font(.caption)
+                .foregroundStyle(color)
         }
     }
     
@@ -287,7 +315,7 @@ struct PurchaseOverlay: View {
                 .font(.caption)
                 .foregroundStyle(.green)
             
-            if let upgrade = storeManager.products.first(where: { $0.id == "com.pralog.upgrade" }) {
+            if let upgrade = storeManager.products.first(where: { $0.id == "com.plalog.upgrade" }) {
                 Button {
                     LocalHaptics.select()
                     handlePurchase(upgrade)
@@ -326,7 +354,7 @@ struct PurchaseOverlay: View {
                 .foregroundStyle(.green)
                 .padding()
             
-            Text("Full Access Unlocked")
+            Text("全機能が解放されました")
                 .font(.title3)
                 .fontWeight(.bold)
                 .foregroundStyle(.white)
@@ -339,15 +367,109 @@ struct PurchaseOverlay: View {
         .padding(.vertical, 20)
     }
     
+    // MARK: - Dummy UI for App Review Video
+    private var dummyPlanSelectionView: some View {
+        VStack(spacing: 12) {
+            Button { LocalHaptics.select() } label: {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack {
+                        HStack(spacing: 6) {
+                            Text("COMMANDER")
+                                .font(.headline)
+                                .fontWeight(.heavy)
+                            Text("RECOMMENDED")
+                                .font(.caption2)
+                                .fontWeight(.bold)
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(Color.yellow)
+                                .foregroundStyle(.black)
+                                .clipShape(Capsule())
+                        }
+                        Spacer()
+                        Text("¥500")
+                            .font(.title3)
+                            .fontWeight(.bold)
+                            .foregroundStyle(.yellow)
+                    }
+                    Divider().background(Color.white.opacity(0.2))
+                    VStack(alignment: .leading, spacing: 6) {
+                        planFeatureRow("✅", "登録数無制限", .white)
+                        planFeatureRow("✅", "CSV出力・一括インポート", .white)
+                        planFeatureRow("✅", "データベースストア（8メーカー）", .white)
+                        planFeatureRow("✅", "未取得画像リスト生成", .white)
+                    }
+                    Text("バラ売り(¥600)より ¥100 お得")
+                        .font(.caption2)
+                        .fontWeight(.bold)
+                        .foregroundStyle(.yellow)
+                }
+                .padding()
+                .background(
+                    RoundedRectangle(cornerRadius: 16)
+                        .fill(LinearGradient(colors: [.blue.opacity(0.6), .purple.opacity(0.6)], startPoint: .leading, endPoint: .trailing))
+                        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.yellow.opacity(0.5), lineWidth: 2))
+                )
+            }.buttonStyle(.plain)
+
+            Button { LocalHaptics.select() } label: {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack {
+                        Text("STANDARD")
+                            .font(.subheadline)
+                            .fontWeight(.bold)
+                            .foregroundStyle(.white)
+                        Spacer()
+                        Text("¥300")
+                            .font(.headline)
+                            .foregroundStyle(.white)
+                    }
+                    Divider().background(Color.white.opacity(0.2))
+                    VStack(alignment: .leading, spacing: 6) {
+                        planFeatureRow("✅", "登録数無制限", .white)
+                        planFeatureRow("❌", "CSV出力・インポート", .white.opacity(0.4))
+                        planFeatureRow("❌", "データベースストア", .white.opacity(0.4))
+                        planFeatureRow("❌", "未取得画像リスト", .white.opacity(0.4))
+                    }
+                    HStack(spacing: 4) {
+                        Image(systemName: "plus.circle.fill").font(.caption2)
+                        Text("拡張機能は後から +¥300（計¥600）で追加可能")
+                            .font(.caption2)
+                    }
+                    .foregroundStyle(.orange)
+                }
+                .padding()
+                .background(
+                    RoundedRectangle(cornerRadius: 16)
+                        .fill(Color.white.opacity(0.08))
+                        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.white.opacity(0.2), lineWidth: 1))
+                )
+            }.buttonStyle(.plain)
+        }
+    }
+    
     // MARK: - Logic
     private func handlePurchase(_ product: Product) {
+        LocalHaptics.select()
         showSpinner = true
         Task {
-            try? await storeManager.purchase(product)
-            await MainActor.run {
-                showSpinner = false
-                if storeManager.isCommander {
-                   // 必要なら閉じる処理
+            do {
+                try await storeManager.purchase(product)
+                await MainActor.run {
+                    showSpinner = false
+                    if storeManager.isPremium {
+                        close()
+                    }
+                }
+            } catch {
+                await MainActor.run {
+                    showSpinner = false
+                    let nsError = error as NSError
+                    // ユーザーキャンセル(code=2)は無視
+                    if nsError.domain == SKErrorDomain && nsError.code == SKError.paymentCancelled.rawValue {
+                        return
+                    }
+                    purchaseError = "\(error.localizedDescription)\n[code: \(nsError.code)]"
                 }
             }
         }

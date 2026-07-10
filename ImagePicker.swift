@@ -11,16 +11,29 @@ import Photos
 // カメラとフォトライブラリを扱うための部品
 // V3: カメラ撮影時、自動的に「PLALOG」アルバムを作成・保存する機能を追加
 
+extension UIImage {
+    func normalizedImage() -> UIImage {
+        if imageOrientation == .up {
+            return self
+        }
+        UIGraphicsBeginImageContextWithOptions(size, false, scale)
+        self.draw(in: CGRect(origin: .zero, size: size))
+        let normalized = UIGraphicsGetImageFromCurrentImageContext()
+        UIGraphicsEndImageContext()
+        return normalized ?? self
+    }
+}
+
 struct ImagePicker: UIViewControllerRepresentable {
     var sourceType: UIImagePickerController.SourceType = .photoLibrary
     @Binding var selectedImage: UIImage?
-    
+
     // 写真アプリ上のIDを受け渡すためのBinding
     var selectedAssetID: Binding<String?>? = nil
-    
+
     // ✅ Optional Callback to bypass auto-save (for Editing)
     var onCameraCapture: ((UIImage) -> Void)? = nil
-    
+
     @Environment(\.presentationMode) private var presentationMode
 
     func makeUIViewController(context: UIViewControllerRepresentableContext<ImagePicker>) -> UIImagePickerController {
@@ -47,7 +60,8 @@ struct ImagePicker: UIViewControllerRepresentable {
         }
 
         func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey : Any]) {
-            if let image = info[.originalImage] as? UIImage {
+            if let rawImage = info[.originalImage] as? UIImage {
+                let image = rawImage.normalizedImage()
                 parent.selectedImage = image
                 
                 if parent.sourceType == .photoLibrary {

@@ -21,8 +21,10 @@ struct RegistrationFlow_iPad: View {
     @ObservedObject private var themeManager = ThemeManager.shared
     
     // ✅ GOD MODE Settings
-    @AppStorage("googleApiKey") private var googleApiKey: String = ""
     @AppStorage("isGodModeEnabled") private var isGodModeEnabled: Bool = false
+    private var googleApiKey: String {
+        KeychainHelper.shared.read(service: "com.hiro.pralog", account: "googleApiKey") ?? ""
+    }
     
     @State private var stack: [Step] = [.status]
     @State private var selectedStatus: StatusKey? = nil
@@ -468,27 +470,43 @@ struct RegistrationFlow_iPad: View {
             )
         }
         .fullScreenCover(isPresented: $showOCRCamera) {
-            OCRCameraView { image, title, maker in
-                // 1. Handle Image
-                if let image = image {
-                    let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
-                    if let data = image.jpegData(compressionQuality: 0.8) {
-                        try? data.write(to: tempURL)
-                        DispatchQueue.main.async {
-                            formImageURLString = tempURL.absoluteString
+            ZStack(alignment: .topLeading) {
+                OCRCameraView { image, title, maker in
+                    // 1. Handle Image
+                    if let image = image {
+                        let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".jpg")
+                        if let data = image.jpegData(compressionQuality: 0.8) {
+                            try? data.write(to: tempURL)
+                            DispatchQueue.main.async {
+                                formImageURLString = tempURL.absoluteString
+                            }
                         }
                     }
+
+                    // Reset editing state
+                    DispatchQueue.main.async {
+                        ocrEditingTitle = title
+                        ocrEditingMaker = maker ?? ""
+                        ocrEditingSeries = ""
+                    }
+
+                    // Run Search
+                    performOCRSearch(title: title, maker: maker ?? "", jan: nil)
                 }
-                
-                // Reset editing state
-                DispatchQueue.main.async {
-                    ocrEditingTitle = title
-                    ocrEditingMaker = maker ?? ""
-                    ocrEditingSeries = "" // Added
+
+                // ✅ キャンセルボタン
+                Button {
+                    LocalHaptics.tap()
+                    showOCRCamera = false
+                    goBack()
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 32))
+                        .foregroundStyle(.white)
+                        .shadow(color: .black.opacity(0.6), radius: 4)
                 }
-                
-                // Run Search
-                performOCRSearch(title: title, maker: maker ?? "", jan: nil)
+                .padding(.top, 60)
+                .padding(.leading, 20)
             }
             .ignoresSafeArea()
         }
@@ -928,6 +946,19 @@ struct RegistrationFlow_iPad: View {
                                 .background(themeManager.currentTheme.mainColor).clipShape(Capsule())
                                 .shadow(color: themeManager.currentTheme.mainColor.opacity(0.4), radius: 8, y: 4)
                             }.buttonStyle(ScaleButtonStyle())
+                            if (formImageURLString ?? "").isEmpty {
+                                Button(action: {
+                                    LocalHaptics.tap()
+                                    if case .discovered = c.discoveryStatus {
+                                        Task { await DiscoveryManager.shared.fillBlanks(jan: formJAN, title: formTitle, maker: formMaker, scale: formScale, series: formSeries, grade: formGrade) }
+                                    }
+                                    goNext()
+                                }) {
+                                    Text("スキップして登録")
+                                        .font(.system(size: 14, weight: .medium))
+                                        .foregroundStyle(.secondary)
+                                }.buttonStyle(.plain)
+                            }
                             Spacer()
                         }.padding(20)
                     }.background(Color(UIColor.systemBackground))
@@ -1230,6 +1261,9 @@ struct RegistrationFlow_iPad: View {
             private func handleScan(code: String, status: StatusKey) {
                 guard !isSearching else { return }; isSearching = true
                 Task {
+                    // ✅ CSVロード完了を確実に待つ（非同期ロード中に検索するとnilになるバグ修正）
+                    await CSVDataManager.shared.ensureDataLoaded()
+
                     // 1. Local Check
                     if let hit = await MainActor.run(body: { CSVDataManager.shared.findByJAN(code) }) {
                          await MainActor.run {

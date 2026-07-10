@@ -627,10 +627,16 @@ extension KitDetailOverlay_iPhone {
         guard let t = kit else { return }
         deleteLocalImageFile(named: t.imageURLString)
         deleteLocalImageFile(named: t.completedImageURLString)
-        
+
         // Record Deletion for Sync
-        DeletionManager.shared.recordDeletion(uuid: t.uuid)
-        
+        // ⚠️ 同一UUIDの重複が他に残る場合は記録しない（重複整理を「本削除」として同期すると
+        //    残した方まで他端末で消える。2026-07-11の大量消失事故の再発防止）
+        let targetUUID = t.uuid
+        let sameUUIDCount = (try? modelContext.fetchCount(FetchDescriptor<Kit>(predicate: #Predicate { $0.uuid == targetUUID }))) ?? 1
+        if sameUUIDCount <= 1 {
+            DeletionManager.shared.recordDeletion(uuid: targetUUID)
+        }
+
         modelContext.delete(t)
         self.kit = nil
     }

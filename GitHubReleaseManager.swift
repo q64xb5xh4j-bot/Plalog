@@ -58,21 +58,29 @@ actor GitHubReleaseManager {
 
             let currentVersion = loadCachedVersion()
             guard currentVersion != release.tagName else {
+                #if DEBUG
                 print("[GitHubReleaseManager] ✅ Catalog is up to date (\(release.tagName))")
+                #endif
                 return false
             }
 
+            #if DEBUG
             print("[GitHubReleaseManager] New version: \(release.tagName) (current: \(currentVersion ?? "none"))")
+            #endif
 
             let updated = try await downloadAllCatalogs(release: release)
             if updated {
                 saveCachedVersion(release.tagName)
+                #if DEBUG
                 print("[GitHubReleaseManager] ✅ All catalogs updated to \(release.tagName)")
+                #endif
             }
             return updated
 
         } catch {
+            #if DEBUG
             print("[GitHubReleaseManager] ❌ Update check failed: \(error.localizedDescription)")
+            #endif
             return false
         }
     }
@@ -83,7 +91,9 @@ actor GitHubReleaseManager {
         // 1. Documents キャッシュを確認
         let cache = cachePath(for: filename)
         if let cached = try? String(contentsOf: cache, encoding: .utf8) {
+            #if DEBUG
             print("[GitHubReleaseManager] 📂 Loaded \(filename) from cache")
+            #endif
             return cached
         }
 
@@ -93,7 +103,9 @@ actor GitHubReleaseManager {
             : filename
         if let path = Bundle.main.path(forResource: resourceName, ofType: "csv"),
            let content = try? String(contentsOfFile: path, encoding: .utf8) {
+            #if DEBUG
             print("[GitHubReleaseManager] 📦 Loaded \(filename) from Bundle")
+            #endif
             return content
         }
 
@@ -107,7 +119,9 @@ actor GitHubReleaseManager {
         let (data, response) = try await URLSession.shared.data(for: URLRequest(url: url))
 
         guard let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode == 200 else {
+            #if DEBUG
             print("[GitHubReleaseManager] API request failed with status \((response as? HTTPURLResponse)?.statusCode ?? -1)")
+            #endif
             return nil
         }
 
@@ -120,21 +134,29 @@ actor GitHubReleaseManager {
         var anySuccess = false
         for csvName in catalogFileNames {
             guard let asset = release.assets.first(where: { $0.name == csvName }) else {
+                #if DEBUG
                 print("[GitHubReleaseManager] ⚠️ \(csvName) not found in release assets")
+                #endif
                 continue
             }
 
             guard let downloadUrl = URL(string: asset.downloadUrl) else { continue }
 
             do {
+                #if DEBUG
                 print("[GitHubReleaseManager] 📥 Downloading \(csvName)...")
+                #endif
                 let (csvData, _) = try await URLSession.shared.data(from: downloadUrl)
                 let dest = cachePath(for: csvName)
                 try csvData.write(to: dest)
+                #if DEBUG
                 print("[GitHubReleaseManager] 💾 Saved \(csvName) (\(csvData.count) bytes)")
+                #endif
                 anySuccess = true
             } catch {
+                #if DEBUG
                 print("[GitHubReleaseManager] ⚠️ Failed to download \(csvName): \(error.localizedDescription)")
+                #endif
             }
         }
         return anySuccess

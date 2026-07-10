@@ -13,6 +13,15 @@ import SwiftData
 struct PlalogApp: App {
     // ✅ 起動状態フラグ (初期値 true)
     @State private var isBooting: Bool = true
+
+    init() {
+        #if DEBUG
+        // 開発ビルドではGOD MODE（全機能解放）をデフォルトで有効にする。
+        // register(defaults:)なので、設定画面のトグルで明示的にOFFにすれば
+        // 課金導線のテストも可能（Releaseビルドには影響しない）。
+        UserDefaults.standard.register(defaults: ["isGodModeEnabled": true])
+        #endif
+    }
     
     // データモデルのコンテナ設定
     // ⚠️ CloudKit同期について: cloudKitDatabaseを指定しない場合デフォルトの.automaticとなり、

@@ -11,7 +11,7 @@ import StoreKit
 import Combine
 
 // MARK: - Helper Function (Isolation Safe)
-fileprivate func checkVerified<T>(_ result: VerificationResult<T>) throws -> T {
+fileprivate nonisolated func checkVerified<T>(_ result: VerificationResult<T>) throws -> T {
     switch result {
     case .unverified:
         throw StoreError.failedVerification
@@ -177,9 +177,7 @@ final class StoreKitManager: ObservableObject {
             for await result in Transaction.updates {
                 do {
                     let transaction = try checkVerified(result)
-                    await MainActor.run {
-                        Task { await StoreKitManager.shared.updateCustomerProductStatus() }
-                    }
+                    await StoreKitManager.shared.updateCustomerProductStatus()
                     await transaction.finish()
                 } catch {
                     print("Transaction verification failed.")

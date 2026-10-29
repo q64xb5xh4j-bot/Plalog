@@ -1160,12 +1160,21 @@ enum KitStatus: Int, CaseIterable, Identifiable {
 // GeometryReader等が使えない場面のフォールバック用。
 @MainActor
 enum ScreenHelper {
-    static var screen: UIScreen? {
+    private static var windowScene: UIWindowScene? {
         let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
-        return (scenes.first { $0.activationState == .foregroundActive } ?? scenes.first)?.screen
+        return scenes.first { $0.activationState == .foregroundActive } ?? scenes.first
     }
+    static var screen: UIScreen? {
+        windowScene?.screen
+    }
+    // iPhone Duo のように折りたたみで画面サイズが変わる端末では、
+    // UIScreen のサイズではなく実際に表示しているウィンドウのサイズを優先する。
     static var bounds: CGRect {
-        screen?.bounds ?? CGRect(x: 0, y: 0, width: 393, height: 852)
+        if let window = windowScene?.keyWindow ?? windowScene?.windows.first,
+           window.bounds.width > 0, window.bounds.height > 0 {
+            return window.bounds
+        }
+        return screen?.bounds ?? CGRect(x: 0, y: 0, width: 393, height: 852)
     }
     static var scale: CGFloat {
         screen?.scale ?? 3.0

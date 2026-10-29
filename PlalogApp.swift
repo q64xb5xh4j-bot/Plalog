@@ -1,9 +1,10 @@
-// PlalogApp.swift V3
-// 1. バージョン管理ルールに基づき更新 (V2 -> V3)
-// 2. 変更点: デバイス判定ロジックの統合
-//    - BootSequenceView（起動演出）はiPhone/iPad共通で実行
-//    - 起動完了(isBooting = false)後、デバイスがiPadかiPhoneかを判定
-//    - iPadなら iPadContentView、iPhoneなら ContentView へ遷移する
+// PlalogApp.swift V4
+// 1. バージョン管理ルールに基づき更新 (V3 -> V4)
+// 2. 変更点: レイアウト判定を idiom から実ウィンドウサイズベースへ（iPhone Duo 対応）
+//    - BootSequenceView（起動演出）は全デバイス共通で実行
+//    - 起動完了(isBooting = false)後、PlalogRootView が \.plalogLayoutMode で分岐
+//    - .wide なら iPadContentView、.compact なら MainTabView へ遷移する
+//    - iPhone Duo は折りたたみ/展開でこの分岐が動的に切り替わる
 // 3. 全文差し替えルール適用
 
 import SwiftUI
@@ -32,7 +33,8 @@ struct PlalogApp: App {
         let mainConfig = ModelConfiguration("main", schema: Schema([Kit.self]), isStoredInMemoryOnly: false)
 
         // Discovery cache schema (new, separate store)
-        let discoveryConfig = ModelConfiguration("discovery", schema: Schema([DiscoveryCache.self]), isStoredInMemoryOnly: false)
+        // CSVから再生成できるローカルキャッシュのため、CloudKit同期の対象外とする
+        let discoveryConfig = ModelConfiguration("discovery", schema: Schema([DiscoveryCache.self]), isStoredInMemoryOnly: false, cloudKitDatabase: .none)
 
         do {
             return try ModelContainer(for: Kit.self, DiscoveryCache.self, configurations: mainConfig, discoveryConfig)
@@ -56,20 +58,13 @@ struct PlalogApp: App {
                     .transition(.opacity)
                 } else {
                     // 2. メイン画面 (起動後に表示)
-                    // ✅ ここで「iPhoneかiPadか」を分岐させます
-                    Group {
-                        if UIDevice.current.userInterfaceIdiom == .pad {
-                            // iPadの場合 (変更なし)
-                            iPadContentView()
-                        } else {
-                            // iPhoneの場合: 新しいハイブリッドUIへ
-                            MainTabView()
-                        }
-                    }
-                    .zIndex(0)
-                    .transition(.opacity)
+                    // ✅ ここで画面の実サイズに応じたレイアウトへ分岐させます
+                    PlalogRootView()
+                        .zIndex(0)
+                        .transition(.opacity)
                 }
             }
+            .plalogLayoutModeReader()
             .modelContainer(sharedModelContainer)
             .onAppear {
                 KeyValueSyncManager.shared.start()
@@ -104,6 +99,24 @@ struct PlalogApp: App {
                     #endif
                 }
             }
+        }
+    }
+}
+
+// MARK: - Root View (レイアウト分岐)
+
+/// 起動後のメイン画面。`\.plalogLayoutMode` に応じて iPad 相当 / iPhone 相当の UI を出す。
+/// iPhone Duo では折りたたみ/展開でこの分岐がそのまま切り替わる。
+private struct PlalogRootView: View {
+    @Environment(\.plalogLayoutMode) private var layoutMode
+
+    var body: some View {
+        if layoutMode == .wide {
+            // iPad、および iPhone Duo を展開した状態
+            iPadContentView()
+        } else {
+            // iPhone、および iPhone Duo を折りたたんだ状態
+            MainTabView()
         }
     }
 }

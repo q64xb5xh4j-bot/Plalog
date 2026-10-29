@@ -28,7 +28,7 @@ class KeyValueSyncManager {
     @objc private func didChangeExternally(notification: Notification) {
         // Get changes
         guard let userInfo = notification.userInfo,
-              let reasonForChange = userInfo[NSUbiquitousKeyValueStoreChangeReasonKey] as? Int else { return }
+              userInfo[NSUbiquitousKeyValueStoreChangeReasonKey] is Int else { return }
         
         // Loop through keys and update local UserDefaults
         // If a specific key changed, update it.

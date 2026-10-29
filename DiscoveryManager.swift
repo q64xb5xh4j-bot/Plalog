@@ -448,7 +448,7 @@ class DiscoveryManager: ObservableObject {
         }
         
         do {
-            try await publicDB.save(record)
+            _ = try await publicDB.save(record)
             #if DEBUG
             print("✅ [DiscoveryManager] Successfully registered: \(jan)")
             #endif
@@ -532,7 +532,7 @@ class DiscoveryManager: ObservableObject {
                 record["lastEditorName"] = editor
                 record["lastEditedDate"] = Date()
                 
-                try await publicDB.save(record)
+                _ = try await publicDB.save(record)
                 #if DEBUG
                 print("✅ [DiscoveryManager] Successfully corrected: \(jan) by \(editor)")
                 #endif
@@ -584,7 +584,7 @@ class DiscoveryManager: ObservableObject {
                 record["lastEditorName"] = editor // Mark who filled the blanks
                 // Don't update lastEditedDate for simple blank fills to keep original discovery date dominant? 
                 // Actually, updating date is fine.
-                try await publicDB.save(record)
+                _ = try await publicDB.save(record)
                 #if DEBUG
                 print("✅ [DiscoveryManager] Auto-filled blanks for: \(jan)")
                 #endif
@@ -641,7 +641,7 @@ class DiscoveryManager: ObservableObject {
                 #endif
             }
 
-            try await publicDB.save(record)
+            _ = try await publicDB.save(record)
 
             // 投票済みとして記録
             var voted = votedJANs
@@ -701,7 +701,7 @@ class DiscoveryManager: ObservableObject {
         record["display"] = name // Store original display name if needed
         
         do {
-            try await publicDB.save(record)
+            _ = try await publicDB.save(record)
             #if DEBUG
             print("✅ [DiscoveryManager] Username reserved: \(normalized)")
             #endif

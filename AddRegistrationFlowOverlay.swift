@@ -15,9 +15,10 @@ import SwiftData
 // MARK: - Wrapper View (分岐ポイント)
 struct AddRegistrationFlowOverlay: View {
     @Binding var isPresented: Bool
+    @Environment(\.plalogLayoutMode) private var layoutMode
     
     var body: some View {
-        if UIDevice.current.userInterfaceIdiom == .pad {
+        if layoutMode == .wide {
             RegistrationFlow_iPad(isPresented: $isPresented)
         } else {
             RegistrationFlow_iPhone(isPresented: $isPresented)

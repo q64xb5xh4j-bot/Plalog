@@ -13,9 +13,10 @@ import Photos
 // MARK: - Main Wrapper (分岐ポイント)
 struct KitDetailOverlay: View {
     @Binding var kit: Kit?
+    @Environment(\.plalogLayoutMode) private var layoutMode
     
     var body: some View {
-        if UIDevice.current.userInterfaceIdiom == .pad {
+        if layoutMode == .wide {
             KitDetailOverlay_iPad(kit: $kit)
         } else {
             KitDetailOverlay_iPhone(kit: $kit)

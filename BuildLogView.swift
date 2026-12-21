@@ -119,14 +119,6 @@ struct BuildLogView: View {
                     onSave: saveNewLog
                 )
             }
-            .sheet(item: $activePicker) { type in
-                ImagePicker(
-                    sourceType: (type == .camera ? .camera : .photoLibrary),
-                    selectedImage: $newLogImage,
-                    selectedAssetID: .constant(nil) // We don't track asset ID persistence for logs for now, just file copy
-                )
-                .ignoresSafeArea()
-            }
             .fullScreenCover(isPresented: $showTimelapse) {
                 let sorted = (kit.buildLogs ?? []).sorted { $0.date < $1.date }
                 if !sorted.isEmpty {
@@ -280,6 +272,14 @@ struct AddLogSheet: View {
             }
             .navigationTitle("New Log Entry")
             .navigationBarTitleDisplayMode(.inline)
+            .sheet(item: $activePicker) { type in
+                ImagePicker(
+                    sourceType: (type == .camera ? .camera : .photoLibrary),
+                    selectedImage: $image,
+                    selectedAssetID: .constant(nil) // We don't track asset ID persistence for logs for now, just file copy
+                )
+                .ignoresSafeArea()
+            }
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Cancel") { isPresented = false }

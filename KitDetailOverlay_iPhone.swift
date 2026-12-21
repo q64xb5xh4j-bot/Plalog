@@ -260,6 +260,11 @@ extension KitDetailOverlay_iPhone {
                 RoundedRectangle(cornerRadius: 12)
                     .stroke(Color.white.opacity(0.2), lineWidth: 1)
             )
+            .contentShape(Rectangle())
+            .onTapGesture {
+                LocalHaptics.select()
+                vm.showImageOptions = true
+            }
            if !kit.jan.isEmpty {
             Button("データベース照合") {
                 vm.showDatabaseMatch = true

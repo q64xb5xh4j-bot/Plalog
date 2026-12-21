@@ -58,6 +58,8 @@ struct RegistrationFlow_iPhone: View {
     @State private var formGrade: String = ""
     @State private var formJAN: String = ""
     @State private var formMemo: String = ""
+    // スキャンしたがDBに存在しなかったJAN。検索でアイテムを選ぶと、そのアイテムに紐付けて登録する
+    @State private var pendingJAN: String = ""
     @State private var formImageURLString: String? = nil // ✅ Changed to String
     @State private var showImagePicker: Bool = false
     
@@ -880,7 +882,14 @@ extension RegistrationFlow_iPhone {
             } else {
                 Spacer().frame(height: safeArea.top + 10)
             }
-            
+
+            // ✅ 未登録バーコードの案内
+            if !pendingJAN.isEmpty {
+                pendingJANBanner
+                    .padding(.horizontal, 18)
+                    .padding(.bottom, 12)
+            }
+
             // ✅ Search Form (Keyword + Pulldown Filters)
             VStack(spacing: 12) {
                 // Keyword Field
@@ -984,15 +993,18 @@ extension RegistrationFlow_iPhone {
                         // Initial State
                         VStack(spacing: 8) {
                             Image(systemName: "magnifyingglass").font(.largeTitle).foregroundStyle(.secondary)
-                            Text("条件を選択して検索").foregroundStyle(.secondary)
+                            Text(pendingJAN.isEmpty ? "条件を選択して検索" : "アイテム名で検索してください").foregroundStyle(.secondary)
+                        }
+                        if !pendingJAN.isEmpty {
+                            Button("このバーコードで新規登録する") { pushManualRegistration(status: status) }
+                                .font(.headline)
+                                .foregroundStyle(themeManager.currentTheme.mainColor)
                         }
                     } else {
                         // No Results
                         Text("条件に一致するアイテムはありません").foregroundStyle(.secondary)
-                        Button("手動で登録する") {
-                            let c = Candidate(title: query, maker: searchMaker.isEmpty ? "BANDAI SPIRITS" : searchMaker, scale: searchScale, series: searchSeries, grade: searchGrade, jan: "", imageURLString: nil)
-                            prepareForm(from: c)
-                            push(.register(status, c))
+                        Button(pendingJAN.isEmpty ? "手動で登録する" : "このバーコードで新規登録する") {
+                            pushManualRegistration(status: status)
                         }
                         .font(.headline)
                         .foregroundStyle(themeManager.currentTheme.mainColor)
@@ -1018,6 +1030,46 @@ extension RegistrationFlow_iPhone {
         }
     }
     
+    // MARK: - Pending JAN (未登録バーコード)
+    private var pendingJANBanner: some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: "barcode.viewfinder")
+                .font(.system(size: 20))
+                .foregroundStyle(themeManager.currentTheme.mainColor)
+            VStack(alignment: .leading, spacing: 4) {
+                Text("未登録のバーコード")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(.secondary)
+                Text(pendingJAN)
+                    .font(.system(size: 15, weight: .bold, design: .monospaced))
+                    .foregroundStyle(.primary)
+                Text("アイテムを選ぶと、このJANコードを登録します")
+                    .font(.system(size: 12))
+                    .foregroundStyle(.secondary)
+            }
+            Spacer()
+        }
+        .padding(12)
+        .background(themeManager.currentTheme.mainColor.opacity(0.1))
+        .clipShape(RoundedRectangle(cornerRadius: 12))
+    }
+
+    /// 検索で見つからなかったアイテムを、入力中の条件（＋スキャン済みJAN）で新規登録する
+    private func pushManualRegistration(status: StatusKey) {
+        LocalHaptics.select()
+        let c = attachPendingJAN(to: Candidate(
+            title: query,
+            maker: searchMaker.isEmpty ? "BANDAI SPIRITS" : searchMaker,
+            scale: searchScale,
+            series: searchSeries,
+            grade: searchGrade,
+            jan: "",
+            imageURLString: nil
+        ))
+        prepareForm(from: c)
+        push(.register(status, c))
+    }
+
     // MARK: - Filter Helpers
     private func filterButtonLabel(title: String, isActive: Bool) -> some View {
         HStack(spacing: 4) {
@@ -1080,7 +1132,7 @@ extension RegistrationFlow_iPhone {
     private func manualSearchResultRow(_ r: Candidate, status: StatusKey) -> some View {
         Button {
             LocalHaptics.select()
-            let cleaned = r.cleanedForRegistration()
+            let cleaned = attachPendingJAN(to: r.cleanedForRegistration())
             prepareForm(from: cleaned)
             push(.register(status, cleaned))
         } label: {
@@ -1158,7 +1210,23 @@ extension RegistrationFlow_iPhone {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 24) {
-                    
+
+                    // ✅ スキャンしたバーコードを紐付けて登録する場合の案内
+                    if !pendingJAN.isEmpty && formJAN == pendingJAN {
+                        HStack(spacing: 8) {
+                            Image(systemName: "barcode.viewfinder")
+                            Text("このアイテムにJAN \(pendingJAN) を登録します")
+                                .font(.system(size: 13, weight: .medium))
+                        }
+                        .foregroundStyle(themeManager.currentTheme.mainColor)
+                        .padding(.vertical, 10)
+                        .padding(.horizontal, 16)
+                        .frame(maxWidth: .infinity)
+                        .background(themeManager.currentTheme.mainColor.opacity(0.1))
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                        .padding(.horizontal, 20)
+                    }
+
                     // ✅ Discovery Badge Section
                     DiscoveryStatusBadge(
                         candidate: candidate,
@@ -1358,6 +1426,17 @@ extension RegistrationFlow_iPhone {
         }
     }
 
+    /// スキャン済みの未登録JANを、検索で選んだアイテムに紐付ける。
+    /// クラウドに既出のアイテムはそのまま（別JANの再販などを勝手に上書き登録しない）。
+    private func attachPendingJAN(to c: Candidate) -> Candidate {
+        guard !pendingJAN.isEmpty else { return c }
+        if case .discovered = c.discoveryStatus { return c }
+        var updated = c
+        updated.jan = pendingJAN
+        updated.discoveryStatus = .firstDiscovery
+        return updated
+    }
+
     private func prepareForm(from c: Candidate) {
         // ✅ Use the title directly - cleanedForRegistration() already cleaned it.
         // Previously, we called TitleParser.parse() which corrupted Ver.2.0 patterns.
@@ -1418,6 +1497,7 @@ extension RegistrationFlow_iPhone {
             if let hit = await MainActor.run(body: { CSVDataManager.shared.findByJAN(code) }) {
                 await MainActor.run {
                     LocalHaptics.success()
+                    pendingJAN = ""
                     let c = Candidate(title: hit.title, maker: hit.maker, scale: hit.scale, series: hit.series, grade: hit.grade, jan: hit.jan, imageURLString: hit.imageURLString, discoveryStatus: .unknown) // Known items are handled as nornal
                     prepareForm(from: c)
                     push(.register(status, c))
@@ -1430,32 +1510,37 @@ extension RegistrationFlow_iPhone {
             let discovery = await DiscoveryManager.shared.checkDiscovery(jan: code)
             
             await MainActor.run {
-                LocalHaptics.success()
-                var c: Candidate
-                
-                if let d = discovery {
-                     // Found in Cloud!
-                     // Image logic for cloud record needs careful handling (CKAsset).
-                     // For now, we might skip image or handle it if we implement Cloud Asset download in Manager.
-                     // Assumed DiscoveryRecord doesn't return full accessible URL yet without extra work.
-                     c = Candidate(
-                         title: d.title,
-                         maker: d.maker,
-                         scale: d.scale,   // ✅ Fixed: Pass scale
-                         series: d.series, // ✅ Fixed: Pass series
-                         grade: d.grade,   // ✅ Fixed: Pass grade
-                         jan: d.id,
-                         imageURLString: nil,
-                         discoveryStatus: .discovered(by: d.discovererName, date: d.discoveredDate, isLocked: d.isLocked, voteCount: d.voteCount)
-                     )
-                } else {
-                     // New Discovery!
-                     c = Candidate(title: "", maker: "", scale: "", series: "", grade: "", jan: code, imageURLString: nil, discoveryStatus: .firstDiscovery)
+                isSearching = false
+
+                guard let d = discovery else {
+                    // どのDBにも無いJAN。アイテム名で検索して紐付けてもらう
+                    LocalHaptics.warning()
+                    pendingJAN = code
+                    query = ""
+                    results = []
+                    push(.search(status))
+                    return
                 }
-                
+
+                LocalHaptics.success()
+                pendingJAN = ""
+                // Found in Cloud!
+                // Image logic for cloud record needs careful handling (CKAsset).
+                // For now, we might skip image or handle it if we implement Cloud Asset download in Manager.
+                // Assumed DiscoveryRecord doesn't return full accessible URL yet without extra work.
+                let c = Candidate(
+                    title: d.title,
+                    maker: d.maker,
+                    scale: d.scale,   // ✅ Fixed: Pass scale
+                    series: d.series, // ✅ Fixed: Pass series
+                    grade: d.grade,   // ✅ Fixed: Pass grade
+                    jan: d.id,
+                    imageURLString: nil,
+                    discoveryStatus: .discovered(by: d.discovererName, date: d.discoveredDate, isLocked: d.isLocked, voteCount: d.voteCount)
+                )
+
                 prepareForm(from: c)
                 push(.register(status, c))
-                isSearching = false
             }
         }
     }
@@ -1504,7 +1589,8 @@ extension RegistrationFlow_iPhone {
                     candidate.scale = newKit.scale; candidate.series = newKit.series
                     candidate.grade = newKit.grade; candidate.jan = newKit.jan
                     candidate.imageURLString = formImageURLString
-                    
+                    pendingJAN = ""
+
                     push(.detail(status, candidate))
                 }
             }
@@ -1669,7 +1755,17 @@ extension RegistrationFlow_iPhone {
     }
 
     private func push(_ step: Step) { stack.append(step) }
-    private func goBack() { if stack.count > 1 { stack.removeLast() } else { isPresented = false } }
+    private func goBack() {
+        guard stack.count > 1 else { isPresented = false; return }
+        stack.removeLast()
+        // 検索より前の画面まで戻ったら、紐付け待ちのバーコードは破棄する
+        if let top = stack.last {
+            switch top {
+            case .status, .method, .barcode, .scan: pendingJAN = ""
+            default: break
+            }
+        }
+    }
     
 
     

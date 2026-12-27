@@ -10,7 +10,7 @@ TARGETS = [
     {
         "grade": "HGUC", "scale": "1/144",
         "url": "https://ja.wikipedia.org/wiki/ハイグレード・ユニバーサルセンチュリー",
-        "series_default": "Universal Century"
+        "series_default": ""
     },
     {
         "grade": "MG", "scale": "1/100",
@@ -74,6 +74,19 @@ def extract_year(date_str):
     if match:
         return match.group(1)
     return ""
+
+# 表の見出し行に入っている作品名（商品名ではない）
+SERIES_HEADINGS = {
+    "機動戦士ガンダム", "機動戦士ガンダム MSV", "機動戦士Zガンダム", "機動戦士ガンダムZZ",
+    "機動戦士ガンダムUC", "機動戦士ガンダムNT", "機動戦士Vガンダム",
+    "機動戦士クロスボーン・ガンダム", "ADVANCE OF Z ティターンズの旗のもとに",
+}
+
+def is_not_product(title):
+    """セル結合で列がずれ、発売月や作品名を商品名として拾ったものを除く"""
+    if re.match(r'^\d{4}年(\d{1,2}月)?(\d{1,2}日)?$', title):
+        return True
+    return title.replace("Ζ", "Z") in SERIES_HEADINGS  # ギリシャ文字のゼータ表記も対象
 
 def scrape_page(target):
     soup = get_soup(target["url"])
@@ -153,6 +166,7 @@ def scrape_page(target):
 
             if not current_title or len(current_title) < 2: continue
             if "円" in current_title: continue 
+            if is_not_product(current_title): continue
             
             # Check if title looks like a model number only (e.g. "MS-06")
             # If matches pattern like "MS-06" or "RX-78-2" and has no Japanese, try to find better
@@ -175,7 +189,7 @@ def scrape_page(target):
                 "jan": "", # Scraped data usually lacks JAN
                 "title": final_title,
                 "maker": "BANDAI SPIRITS",
-                "series": target["series_default"] or "Universal Century", # Default fallback
+                "series": target["series_default"], # 不明なら空欄（normalize_series.py が商品名から補完）
                 "grade": target["grade"],
                 "scale": target["scale"]
             }

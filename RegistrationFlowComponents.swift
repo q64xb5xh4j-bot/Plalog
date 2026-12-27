@@ -175,7 +175,7 @@ struct RegistrationFormView: View {
              
              // Group 2: Full Width
              // Series Picker
-             EditableSelectionField(label: "シリーズ名", selection: $series, options: availableSeries, isReadOnly: checkReadOnly($series))
+             EditableSelectionField(label: "シリーズ名", selection: $series, options: availableSeries, isReadOnly: checkReadOnly($series), usesSeriesPicker: true)
              
              // Group 3: Memo
              formField(label: "メモ", text: $memo, isMultiline: true)
@@ -235,6 +235,9 @@ struct EditableSelectionField: View {
     @Binding var selection: String
     let options: [String]
     var isReadOnly: Bool = false
+    /// true のとき、メニューの代わりに絞り込み付きのシリーズ選択画面を開く
+    var usesSeriesPicker: Bool = false
+    @State private var showSeriesPicker = false
     @ObservedObject private var themeManager = ThemeManager.shared
     
     var body: some View {
@@ -257,7 +260,14 @@ struct EditableSelectionField: View {
                 }
                 
                 // 3. Menu Button
-                if !options.isEmpty && !isReadOnly {
+                if !options.isEmpty && !isReadOnly && usesSeriesPicker {
+                    Button { showSeriesPicker = true } label: { pickerIcon }
+                        .buttonStyle(.borderless)
+                        .accessibilityLabel("\(label)を一覧から選択")
+                        .sheet(isPresented: $showSeriesPicker) {
+                            SeriesPickerSheet(selection: selection, clearLabel: "指定なし") { selection = $0 }
+                        }
+                } else if !options.isEmpty && !isReadOnly {
                     Menu {
                         // Header
                         Text("リストから選択").font(.caption).foregroundStyle(.secondary)
@@ -275,14 +285,7 @@ struct EditableSelectionField: View {
                             }
                         }
                     } label: {
-                        ZStack {
-                            Color(UIColor.secondarySystemBackground) // Fill background to make it look like a button
-                            Image(systemName: "chevron.up.chevron.down")
-                                .font(.system(size: 16, weight: .bold))
-                                .foregroundStyle(themeManager.currentTheme.mainColor)
-                        }
-                        .frame(width: 50, height: 50) // Explicit larger size
-                        .contentShape(Rectangle())
+                        pickerIcon
                     }
                 }
             }
@@ -294,5 +297,15 @@ struct EditableSelectionField: View {
             )
         }
     }
+    
+    private var pickerIcon: some View {
+        ZStack {
+            Color(UIColor.secondarySystemBackground) // Fill background to make it look like a button
+            Image(systemName: "chevron.up.chevron.down")
+                .font(.system(size: 16, weight: .bold))
+                .foregroundStyle(themeManager.currentTheme.mainColor)
+        }
+        .frame(width: 50, height: 50) // Explicit larger size
+        .contentShape(Rectangle())
+    }
 }
-

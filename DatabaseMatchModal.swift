@@ -22,7 +22,7 @@ struct DatabaseMatchModal: View {
     @State private var selectedMaker: String? = nil
     
     // Filter Data Sources
-    @State private var allSeries: [String] = []
+    @State private var showSeriesPicker = false
     @State private var allGrades: [String] = []
     @State private var allScales: [String] = []
     @State private var allMakers: [String] = []
@@ -60,7 +60,15 @@ struct DatabaseMatchModal: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         filterMenu(title: "メーカー", selection: $selectedMaker, options: allMakers)
-                        filterMenu(title: "シリーズ", selection: $selectedSeries, options: allSeries)
+                        Button { showSeriesPicker = true } label: {
+                            filterLabel(title: "シリーズ", value: selectedSeries)
+                        }
+                        .sheet(isPresented: $showSeriesPicker) {
+                            SeriesPickerSheet(selection: selectedSeries ?? "", maker: selectedMaker, clearLabel: "指定なし") {
+                                selectedSeries = $0.isEmpty ? nil : $0
+                                performSearch()
+                            }
+                        }
                         filterMenu(title: "グレード", selection: $selectedGrade, options: allGrades)
                         filterMenu(title: "スケール", selection: $selectedScale, options: allScales)
                         
@@ -151,7 +159,6 @@ struct DatabaseMatchModal: View {
             .onAppear {
                 // Load filter data
                 allMakers = CSVDataManager.shared.getAllMakers()
-                allSeries = CSVDataManager.shared.getAllSeries()
                 allGrades = CSVDataManager.shared.getAllGrades()
                 allScales = CSVDataManager.shared.getAllScales()
                 
@@ -184,7 +191,6 @@ struct DatabaseMatchModal: View {
                 if !loading {
                     // Update filters
                     allMakers = CSVDataManager.shared.getAllMakers()
-                    allSeries = CSVDataManager.shared.getAllSeries()
                     allGrades = CSVDataManager.shared.getAllGrades()
                     allScales = CSVDataManager.shared.getAllScales()
                     
@@ -227,18 +233,22 @@ struct DatabaseMatchModal: View {
                 }
             }
         } label: {
-            HStack(spacing: 4) {
-                Text(selection.wrappedValue ?? title)
-                    .font(.caption)
-                    .fontWeight(selection.wrappedValue != nil ? .bold : .regular)
-                Image(systemName: "chevron.down")
-                    .font(.caption2)
-            }
-            .padding(.horizontal, 10)
-            .padding(.vertical, 6)
-            .background(selection.wrappedValue != nil ? themeManager.currentTheme.mainColor.opacity(0.1) : Color(UIColor.secondarySystemBackground))
-            .foregroundStyle(selection.wrappedValue != nil ? themeManager.currentTheme.mainColor : .secondary)
-            .cornerRadius(16)
+            filterLabel(title: title, value: selection.wrappedValue)
         }
+    }
+    
+    private func filterLabel(title: String, value: String?) -> some View {
+        HStack(spacing: 4) {
+            Text(value ?? title)
+                .font(.caption)
+                .fontWeight(value != nil ? .bold : .regular)
+            Image(systemName: "chevron.down")
+                .font(.caption2)
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 6)
+        .background(value != nil ? themeManager.currentTheme.mainColor.opacity(0.1) : Color(UIColor.secondarySystemBackground))
+        .foregroundStyle(value != nil ? themeManager.currentTheme.mainColor : .secondary)
+        .cornerRadius(16)
     }
 }

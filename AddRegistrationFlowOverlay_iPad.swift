@@ -35,6 +35,7 @@ struct RegistrationFlow_iPad: View {
     @State private var searchSeries: String = "" // ✅ Added for Pulldown
     @State private var searchMaker: String = "" // ✅ Added State
     @State private var availableSeries: [String] = []
+    @State private var showSeriesPicker = false
     @State private var availableGrades: [String] = []
     @State private var availableScales: [String] = []
     @State private var availableMakers: [String] = [] // ✅ Added
@@ -279,7 +280,8 @@ struct RegistrationFlow_iPad: View {
                                 EditableSelectionField(
                                     label: "シリーズ",
                                     selection: $ocrEditingSeries,
-                                    options: availableSeries
+                                    options: availableSeries,
+                                    usesSeriesPicker: true
                                 )
                                 
                                 // Bottom Row: Maker, Grade, Scale
@@ -734,13 +736,14 @@ struct RegistrationFlow_iPad: View {
                             }
                             
                             // Series Picker
-                            Menu {
-                                Button("すべて") { searchSeries = ""; runFilteredSearch() }
-                                ForEach(availableSeries, id: \.self) { s in
-                                    Button(s) { searchSeries = s; runFilteredSearch() }
-                                }
-                            } label: {
+                            Button { showSeriesPicker = true } label: {
                                 filterButtonLabel(title: searchSeries.isEmpty ? "シリーズ" : searchSeries, isActive: !searchSeries.isEmpty)
+                            }
+                            .sheet(isPresented: $showSeriesPicker) {
+                                SeriesPickerSheet(selection: searchSeries, maker: searchMaker.isEmpty ? nil : searchMaker) {
+                                    searchSeries = $0
+                                    runFilteredSearch()
+                                }
                             }
                             
                             // Grade Picker

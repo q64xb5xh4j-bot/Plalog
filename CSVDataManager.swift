@@ -193,7 +193,7 @@ class CSVDataManager: ObservableObject {
                         let jan = columns[1].trimmingCharacters(in: .whitespacesAndNewlines)
                         let title = columns[2].trimmingCharacters(in: .whitespacesAndNewlines)
                         let maker = columns[3].trimmingCharacters(in: .whitespacesAndNewlines)
-                        let series = columns[4].trimmingCharacters(in: .whitespacesAndNewlines)
+                        let series = SeriesCatalog.canonicalName(columns[4].trimmingCharacters(in: .whitespacesAndNewlines))
                         let grade = columns[5].trimmingCharacters(in: .whitespacesAndNewlines)
                         let scale = columns[6].trimmingCharacters(in: .whitespacesAndNewlines)
                         
@@ -208,7 +208,7 @@ class CSVDataManager: ObservableObject {
                         let jan = columns[0].trimmingCharacters(in: .whitespacesAndNewlines)
                         let title = columns[1].trimmingCharacters(in: .whitespacesAndNewlines)
                         let maker = columns[2].trimmingCharacters(in: .whitespacesAndNewlines)
-                        let series = columns[3].trimmingCharacters(in: .whitespacesAndNewlines)
+                        let series = SeriesCatalog.canonicalName(columns[3].trimmingCharacters(in: .whitespacesAndNewlines))
                         let grade = columns[4].trimmingCharacters(in: .whitespacesAndNewlines)
                         let scale = columns[5].trimmingCharacters(in: .whitespacesAndNewlines)
                         
@@ -444,6 +444,16 @@ class CSVDataManager: ObservableObject {
             return item.series
         })
         return series.sorted()
+    }
+    
+    // シリーズ選択画面用: シリーズ名と件数（メーカー指定時はそのメーカー分のみ）
+    func seriesOptions(maker: String? = nil) -> [SeriesOption] {
+        var counts: [String: Int] = [:]
+        for kit in loadedKits where !kit.series.isEmpty {
+            if let maker, kit.maker != maker { continue }
+            counts[kit.series, default: 0] += 1
+        }
+        return counts.map { SeriesOption(name: $0.key, count: $0.value) }
     }
     
     // Get unique list of grades

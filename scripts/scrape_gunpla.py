@@ -82,6 +82,13 @@ SERIES_HEADINGS = {
     "機動戦士クロスボーン・ガンダム", "ADVANCE OF Z ティターンズの旗のもとに",
 }
 
+REMOVED_TITLES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "removed_titles.txt")
+
+def load_removed_titles():
+    """重複として削除済みの商品名（別の表記の行がカタログに残っている）"""
+    with open(REMOVED_TITLES_PATH, 'r', encoding='utf-8') as f:
+        return {line.strip() for line in f if line.strip() and not line.startswith('#')}
+
 def is_not_product(title):
     """セル結合で列がずれ、発売月や作品名を商品名として拾ったものを除く"""
     if re.match(r'^\d{4}年(\d{1,2}月)?(\d{1,2}日)?$', title):
@@ -210,6 +217,7 @@ def main():
                 if key:
                     existing_items[key] = row
     
+    removed_titles = load_removed_titles()
     print(f"Existing items: {len(existing_items)}")
     
     # 2. Scrape
@@ -222,6 +230,7 @@ def main():
         
         for item in scraped:
             key = item['title'].strip()
+            if key in removed_titles: continue
             # Simple duplicate check
             if key not in existing_items:
                 existing_items[key] = item

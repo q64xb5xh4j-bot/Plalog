@@ -3,7 +3,9 @@ from bs4 import BeautifulSoup
 import csv
 import re
 import os
-from datetime import datetime
+import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 # Target URLs and their default metadata
 TARGETS = [
@@ -31,12 +33,8 @@ TARGETS = [
         "grade": "EG", "scale": "1/144",
         "url": "https://ja.wikipedia.org/wiki/ENTRY_GRADE",
         "series_default": ""
-    },
-    {
-        "grade": "RE/100", "scale": "1/100",
-        "url": "https://ja.wikipedia.org/wiki/RE/100",
-        "series_default": ""
     }
+    # RE/100は単独の記事がなく、「ガンプラの一覧」に表ではない形で載っているため対象外
 ]
 
 import os
@@ -44,17 +42,65 @@ import os
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 CSV_PATH = os.path.join(SCRIPT_DIR, "..", "gunpla_catalog.csv")
 
+# Wikipediaの利用ルールに沿った取得
+# https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
+# https://wikitech.wikimedia.org/wiki/Robot_policy
+# ブラウザを装わず自動プログラムと名乗り、1ページずつ間隔を空け、
+# 混雑の応答には相手が指定した秒数だけ待ってから再試行する。
+BOT_CONTACT = os.environ.get("WIKI_BOT_CONTACT", "").strip()  # 連絡先（公開してよいURLなど）
+USER_AGENT = "GunplaCatalogBot/1.0" + (f" ({BOT_CONTACT})" if BOT_CONTACT else "") + f" python-requests/{requests.__version__}"
+PAGE_INTERVAL = 10     # ページごとの間隔（秒）
+MAX_ATTEMPTS = 3       # 1ページあたりの試行回数
+WAIT_BUDGET = 600      # 再試行のために待つ時間の合計の上限（秒）
+_waited = 0
+_last_request = None
+_stopped = False        # 断られ続けたら、残りのページにもアクセスしない
+
+def retry_delay(response, attempt):
+    """Retry-After（秒または日時）を優先し、なければ30秒から倍々に延ばす"""
+    value = (response.headers.get("Retry-After") or "").strip() if response is not None else ""
+    if value.isdigit():
+        return max(int(value), PAGE_INTERVAL)
+    if value:
+        try:
+            until = parsedate_to_datetime(value)
+            return max((until - datetime.now(timezone.utc)).total_seconds(), PAGE_INTERVAL)
+        except (TypeError, ValueError):
+            pass
+    return 30 * 2 ** (attempt - 1)
+
 def get_soup(url):
-    try:
-        headers = {
-            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        }
-        response = requests.get(url, headers=headers, timeout=10)
-        response.raise_for_status()
-        return BeautifulSoup(response.content, 'html.parser')
-    except Exception as e:
-        print(f"Error fetching {url}: {e}")
+    global _waited, _last_request, _stopped
+    if _stopped:
+        print(f"Skipped {url}: Wikipedia asked us to back off.")
         return None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        if _last_request is not None:
+            time.sleep(max(0, PAGE_INTERVAL - (time.monotonic() - _last_request)))
+        response = None
+        try:
+            response = requests.get(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"}, timeout=30)
+            response.raise_for_status()
+            return BeautifulSoup(response.content, 'html.parser')
+        except requests.RequestException as e:
+            print(f"Error fetching {url} (attempt {attempt}/{MAX_ATTEMPTS}): {e}")
+            # 404や403などは、待っても変わらないので再試行しない
+            if response is not None and response.status_code != 429 and response.status_code < 500:
+                return None
+        finally:
+            _last_request = time.monotonic()
+        throttled = response is not None and response.status_code == 429
+        if attempt == MAX_ATTEMPTS:
+            _stopped = throttled
+            return None
+        delay = retry_delay(response, attempt)
+        if _waited + delay > WAIT_BUDGET:
+            print(f"  Giving up: asked to wait {delay:.0f}s, over the remaining budget.")
+            _stopped = throttled
+            return None
+        print(f"  Waiting {delay:.0f}s before retrying...")
+        time.sleep(delay)
+        _waited += delay
 
 def normalize_text(text):
     if not text: return ""
@@ -224,9 +270,11 @@ def main():
     new_count = 0
     scraped_total = 0
     
+    missed = []
     for target in TARGETS:
         scraped = scrape_page(target)
         scraped_total += len(scraped)
+        if not scraped: missed.append(target["grade"])
         
         for item in scraped:
             key = item['title'].strip()
@@ -241,6 +289,9 @@ def main():
 
     print(f"Total Scraped: {scraped_total}")
     print(f"New Items Added: {new_count}")
+    if missed:
+        # "::warning::" はGitHub Actionsの実行結果に警告として表示される
+        print(f"::warning::Wikipedia pages not read: {', '.join(missed)}")
     print(f"Total Database: {len(existing_items)}")
     
     # 3. Save

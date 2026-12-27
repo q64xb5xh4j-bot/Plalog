@@ -34,6 +34,9 @@ jobs:
 
       - name: Run catalog update
         working-directory: ./scripts
+        env:
+          # Wikipediaへ名乗る連絡先（公開リポジトリのURL）
+          WIKI_BOT_CONTACT: ${{ github.server_url }}/${{ github.repository }}
         run: |
           echo "🚀 Starting catalog update..."
           echo "Python version: $(python3 --version)"

@@ -7,12 +7,22 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 input_file = os.path.join(SCRIPT_DIR, "..", "gunpla_catalog.csv")
 output_file = os.path.join(SCRIPT_DIR, "..", "gunpla_catalog_normalized.csv")
 
+# Hand-checked series (title -> series). These win over every keyword rule below;
+# an empty series means "leave blank on purpose".
+with open(os.path.join(SCRIPT_DIR, "series_overrides.csv"), 'r', encoding='utf-8', newline='') as f:
+    series_overrides = {row["title"]: row["series"] for row in csv.DictReader(f)}
+
 # MAPPING DEFINITIONS
 series_map = [
     # Narrative versions of Unicorn suits (must be before the Unicorn rules)
     ("ナラティブVer", "機動戦士ガンダムNT"),
     ("ナラティブ Ver", "機動戦士ガンダムNT"),
     ("シェザール", "機動戦士ガンダムNT"),
+
+    # Must be before the SEED rules ("ジン", "バスターガンダム")
+    ("ジンクス", "機動戦士ガンダム00"),
+    ("V2バスター", "機動戦士Vガンダム"),
+    ("V2アサルトバスター", "機動戦士Vガンダム"),
 
     # Top Priority: Specific Series
     ("復讐のレクイエム", "機動戦士ガンダム 復讐のレクイエム"),
@@ -171,6 +181,8 @@ build_keywords = [
     ("ベアッガイ", "ガンダムビルドシリーズ"),
     ("プチッガイ", "ガンダムビルドシリーズ"),
     ("ヴァイスシナンジュ", "ガンダムビルドシリーズ"),
+    ("ダブルオースカイ", "ガンダムビルドシリーズ"),
+    ("ストームブリンガー", "ガンダムビルドシリーズ"),
     ("モモカプル", "ガンダムビルドシリーズ"),
     ("ダイバーナミ", "ガンダムビルドシリーズ"),
     ("モビルドールサラ", "ガンダムビルドシリーズ"),
@@ -206,14 +218,16 @@ with open(input_file, 'r', encoding='utf-8') as fin, \
         original_series = series
         new_series = series
 
-        # 1. SD Check (Override everything)
+        # 1. SD Check (Override everything except hand-checked rows)
         is_sd = False
         for k in sd_keywords:
             if k in title or (len(row) > 4 and k in grade):
                 is_sd = True
                 break
         
-        if is_sd:
+        if title in series_overrides:
+            new_series = series_overrides[title]
+        elif is_sd:
             new_series = "SDガンダムシリーズ"
         else:
             # 2. Build Series Check

@@ -21,7 +21,7 @@ jan,title,maker,series,grade,scale
 4902425370453,1/100 RX-99 ネオガンダム,BANDAI SPIRITS,機動戦士ガンダムシルエットフォーミュラ91,,1/100
 4902425422336,1/100 V2アサルトガンダム,BANDAI SPIRITS,機動戦士Vガンダム,,1/100
 4902425413853,1/100 V2ガンダム,BANDAI SPIRITS,機動戦士Vガンダム,,1/100
-4902425424835,1/100 V2バスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4902425424835,1/100 V2バスターガンダム,BANDAI SPIRITS,機動戦士Vガンダム,,1/100
 4902425386928,1/100 Vガンダム,BANDAI SPIRITS,機動戦士Vガンダム,,1/100
 4902425395968,1/100 Vダッシュガンダム,BANDAI SPIRITS,機動戦士Vガンダム,,1/100
 4902425013367,1/100 YMS-09 プロトタイプドム,BANDAI SPIRITS,機動戦士ガンダムMSV,,1/100
@@ -92,7 +92,7 @@ jan,title,maker,series,grade,scale
 4902425013435,1/100 ガンダムフルアーマータイプ,BANDAI SPIRITS,機動戦士ガンダムMSV,,1/100
 4902425597676,1/100 ガンダムヘビーアームズカスタム,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,1/100
 ,1/100 ガンダムベース限定 MSエフェクト01（クリアブルー）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,1/100
-,1/100 ガンダムベース限定 MSスパイク01&エモーションマニピュレーター（ジオン系）,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
+,1/100 ガンダムベース限定 MSスパイク01&エモーションマニピュレーター（ジオン系）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,1/100
 ,1/100 ガンダムベース限定 MSバーニア01&エモーションマニピュレーター（連邦系）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,1/100
 4573102638434,1/100 ガンダムマックスター,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/100
 4902425532790,1/100 ガンダムレオパルド,BANDAI SPIRITS,機動新世紀ガンダムX,,1/100
@@ -108,7 +108,7 @@ jan,title,maker,series,grade,scale
 4549660032328,1/100 グレイズ（一般機/指揮官機）,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,,1/100
 4543112574671,1/100 ケルディムガンダム,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
 4543112587497,1/100 ケルディムガンダム デザイナーズカラーバージョン,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
-4543112603975,1/100 ゲイルストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4543112603975,1/100 ゲイルストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/100
 4573102635396,1/100 ゴッグ,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4902425612164,1/100 サーペントカスタム,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,1/100
 4543112340993,1/100 ザクウォーリア+ブレイズウィザード&ガナーウィザード,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
@@ -143,8 +143,8 @@ jan,title,maker,series,grade,scale
 4902425571317,1/100 トールギスIII,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,1/100
 4573102631633,1/100 ドム,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4573102638427,1/100 ドラゴンガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/100
-4543112604033,1/100 ニクスプロヴィデンスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
-4543112614087,1/100 ネブラブリッツガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4543112604033,1/100 ニクスプロヴィデンスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/100
+4543112614087,1/100 ネブラブリッツガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/100
 4902425038643,1/100 ハイザック,BANDAI SPIRITS,機動戦士Zガンダム,,1/100
 4549660167464,1/100 ハイレゾリューションモデル ウイングガンダム EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,1/100
 4549660060079,1/100 ハイレゾリューションモデル ガンダムバルバトス,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,,1/100
@@ -166,18 +166,18 @@ jan,title,maker,series,grade,scale
 4543112341044,1/100 ブレイズザクファントム（ハイネ・ヴェステンフルス専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
 4573102579256,1/100 ブレイズザクファントム（レイ・ザ・バレル専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
 4543112253033,1/100 プロヴィデンスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
-4543112603982,1/100 ヘイルバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4543112603982,1/100 ヘイルバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/100
 4902425326450,1/100 ヘビーガン,BANDAI SPIRITS,機動戦士ガンダムF91,,1/100
 4902425325187,1/100 ベルガギロス,BANDAI SPIRITS,機動戦士ガンダムF91,,1/100
 4902425437262,1/100 マスターガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/100
 4902425733272,1/100 モビルスモー/ゴールドタイプ,BANDAI SPIRITS,∀ガンダム,,1/100
-4573102638441,1/100 ライジングガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4573102638441,1/100 ライジングガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/100
 4543112164179,1/100 ランチャーストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
 4573102631855,1/100 リアルタイプ ジム,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4573102631831,1/100 リアルタイプガンキャノン,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4902425039589,1/100 リックディアス,BANDAI SPIRITS,機動戦士Zガンダム,,1/100
 4573102587817,1/100 レジェンドガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
-4543112604026,1/100 レーゲンデュエルガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
+4543112604026,1/100 レーゲンデュエルガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/100
 4543112610034,1/100 ヴァンセイバーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
 4573102631572,1/100 旧型ザク,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4986470021553,1/100 百式,BANDAI SPIRITS,機動戦士Zガンダム,,1/100
@@ -267,7 +267,7 @@ jan,title,maker,series,grade,scale
 4543112339188,1/144 スラッシュザクファントム（イザーク・ジュール専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/144
 4902425271309,1/144 ズゴックE,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,,1/144
 4902425062884,1/144 ズサ,BANDAI SPIRITS,機動戦士ガンダムZZ,,1/144
-4902425246666,1/144 ゼータプラス C1,BANDAI SPIRITS,機動戦士Zガンダム,,1/144
+4902425246666,1/144 ゼータプラス C1,BANDAI SPIRITS,ガンダム・センチネル,,1/144
 4573102631121,1/144 ゾゴック,BANDAI SPIRITS,機動戦士ガンダムMSV,,1/144
 4573102631282,1/144 ゾック,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 4902425420257,1/144 ゾリディア,BANDAI SPIRITS,機動戦士Vガンダム,,1/144
@@ -334,12 +334,12 @@ jan,title,maker,series,grade,scale
 4902425057835,1/220 キュベレイ,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
 4902425057828,1/220 バイアラン,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
 4902425053370,1/220 マラサイ,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
-4902425047898,1/220 メッサーラ,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,,1/220
+4902425047898,1/220 メッサーラ,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
 4902425051901,1/220 リックディアス,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
 4902425053387,1/220 百式,BANDAI SPIRITS,機動戦士Zガンダム,,1/220
 4902425049250,1/2200 アーガマ,BANDAI SPIRITS,機動戦士ガンダムZZ,,1/2200
 4573102631091,1/2400 ザンジバル,BANDAI SPIRITS,機動戦士ガンダム,,1/2400
-4573102631084,1/2400 ジオン軍大型戦闘艦 グワジン,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/2400
+4573102631084,1/2400 ジオン軍大型戦闘艦 グワジン,BANDAI SPIRITS,機動戦士ガンダム,,1/2400
 4573102631077,1/2400 地球連邦軍宇宙空母 ホワイトベース,BANDAI SPIRITS,機動戦士ガンダム,,1/2400
 ,1/250 G-アーマー+RX-78 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,,1/250
 4573102631916,1/250 ガンダム情景模型 ア・バオア・クー,BANDAI SPIRITS,機動戦士ガンダム,,1/250
@@ -355,8 +355,8 @@ jan,title,maker,series,grade,scale
 ,1/48 ガンダムベース限定 ユニコーンガンダム ヘッドディスプレイベース（サイコフレームカラーバリエーションVer.）＆ユニコーンガンダム2号機 バンシィ ヘッドディスプレイベース セット,BANDAI SPIRITS,機動戦士ガンダムUC,,1/48
 ,1/48 シナンジュ ヘッドディスプレイベース,BANDAI SPIRITS,機動戦士ガンダムUC,,1/48
 4573102588906,1/48 メガサイズモデル RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,,1/48
-,1/48 メガサイズモデル ガンダム ANAオリジナルカラーVer.,BANDAI SPIRITS,,,1/48
-,1/48 メガサイズモデル ガンダム RG1/1ガンダムプロジェクトVer.,BANDAI SPIRITS,,,1/48
+,1/48 メガサイズモデル ガンダム ANAオリジナルカラーVer.,BANDAI SPIRITS,機動戦士ガンダム,,1/48
+,1/48 メガサイズモデル ガンダム RG1/1ガンダムプロジェクトVer.,BANDAI SPIRITS,機動戦士ガンダム,,1/48
 4573102575937,1/48 メガサイズモデル シャア専用ザク,BANDAI SPIRITS,機動戦士ガンダム,,1/48
 4573102606808,1/48 メガサイズモデル 量産型ザク,BANDAI SPIRITS,機動戦士ガンダム,,1/48
 ,1/48 ユニコーンガンダム ヘッドディスプレイベース,BANDAI SPIRITS,機動戦士ガンダムUC,,1/48
@@ -368,9 +368,9 @@ jan,title,maker,series,grade,scale
 4573102631169,1/550 ビグザム,BANDAI SPIRITS,機動戦士ガンダム,,1/550
 4573102631039,1/550 ビグロ,BANDAI SPIRITS,機動戦士ガンダム,,1/550
 4573102631596,1/550 ブラウ・ブロ,BANDAI SPIRITS,機動戦士ガンダム,,1/550
-4573102631152,1/550 ミデア,BANDAI SPIRITS,,,1/550
-4573102631015,1/550 ララァスン専用モビルアーマー,BANDAI SPIRITS,,,1/550
-4902425013305,1/60 FA-78-1 ガンダムフルアーマータイプ,BANDAI SPIRITS,,,1/60
+4573102631152,1/550 ミデア,BANDAI SPIRITS,機動戦士ガンダム,,1/550
+4573102631015,1/550 ララァスン専用モビルアーマー,BANDAI SPIRITS,機動戦士ガンダム,,1/550
+4902425013305,1/60 FA-78-1 ガンダムフルアーマータイプ,BANDAI SPIRITS,機動戦士ガンダムMSV,,1/60
 4902425451879,1/60 Gガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/60
 4902425013299,1/60 MS-06R ザクII(黒い三連星仕様機),BANDAI SPIRITS,機動戦士ガンダムMSV,,1/60
 4902425013251,1/60 MS-14C ゲルググキャノン,BANDAI SPIRITS,機動戦士ガンダムMSV,,1/60
@@ -396,7 +396,7 @@ jan,title,maker,series,grade,scale
 4573102631794,1/72 メカニック・モデル ガンダム,BANDAI SPIRITS,機動戦士ガンダム,,1/72
 4573102631800,1/72 メカニック・モデル シャア専用ザク,BANDAI SPIRITS,機動戦士ガンダム,,1/72
 ,2025年プラモデル福箱,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
-,ADVANCE OF Z ティターンズの旗のもとに 復刻セット,BANDAI SPIRITS,機動戦士Zガンダム,,
+,ADVANCE OF Z ティターンズの旗のもとに 復刻セット,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,,
 4573102628299,AG 1/144 Gエグゼスジャックエッジ,BANDAI SPIRITS,機動戦士ガンダムAGE,,1/144
 4543112710581,AG 1/144 ガフラン,BANDAI SPIRITS,機動戦士ガンダムAGE,,1/144
 ,AG 1/144 クロノス,BANDAI SPIRITS,機動戦士ガンダムAGE,,1/144
@@ -404,10 +404,10 @@ jan,title,maker,series,grade,scale
 4543112711083,AG 1/144 ゼダス,BANDAI SPIRITS,機動戦士ガンダムAGE,,1/144
 4543112075871,EXモデル 1/100・1/144 ドップ ファイター,BANDAI SPIRITS,機動戦士ガンダム,,1/100
 4543112104700,EXモデル 1/144 ガルマ ドップ,BANDAI SPIRITS,機動戦士ガンダム,,1/144
-4543112105431,EXモデル 1/144 ガンペリー,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
-4543112434210,EXモデル 1/144 サムソン・トレーラー,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
+4543112105431,EXモデル 1/144 ガンペリー,BANDAI SPIRITS,機動戦士ガンダム,,1/144
+4543112434210,EXモデル 1/144 サムソン・トレーラー,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 4543112075901,EXモデル 1/144 ジェットコアブースター,BANDAI SPIRITS,機動戦士ガンダム,,1/144
-4543112164216,EXモデル 1/144 ジオン軍メカセット（ルッグン/シーランス）,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
+4543112164216,EXモデル 1/144 ジオン軍メカセット（ルッグン/シーランス）,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 4543112042088,EXモデル 1/144 ドダイツー,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 ,EXモデル 1/1700 アークエンジェル,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/1700
 ,EXモデル 1/1700 アークエンジェル リミテッドエディション,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/1700
@@ -420,14 +420,14 @@ jan,title,maker,series,grade,scale
 ,EXモデル 1/1700 モビルシップ アーガマ（リミテッドエディション）,BANDAI SPIRITS,機動戦士ガンダムZZ,,1/1700
 4543112258007,EXモデル 20 1/1700 ムサイ,BANDAI SPIRITS,機動戦士ガンダム,,1/1700
 4543112321350,EXモデル 21 1/1700 エターナル,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/1700
-4543112340474,EXモデル 22 1/144 モビルアーマー エグザス,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
+4543112340474,EXモデル 22 1/144 モビルアーマー エグザス,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/144
 4543112396013,EXモデル 26 1/1700 ミネルバ,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/1700
 4543112414298,EXモデル 28 1/144 マゼラ・アタック,BANDAI SPIRITS,機動戦士ガンダム,,1/144
-4543112459398,EXモデル 30 1/1700 ラビアンローズ,BANDAI SPIRITS,機動武闘伝Gガンダム,,1/1700
-4543112490056,EXモデル 34 1/144 ヒルドルブ,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
-,EXモデル 35 1/144 駆逐モビルポッド オッゴ,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
+4543112459398,EXモデル 30 1/1700 ラビアンローズ,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,,1/1700
+4543112490056,EXモデル 34 1/144 ヒルドルブ,BANDAI SPIRITS,機動戦士ガンダム MS IGLOO,,1/144
+,EXモデル 35 1/144 駆逐モビルポッド オッゴ,BANDAI SPIRITS,機動戦士ガンダム MS IGLOO,,1/144
 ,FG 1/144 GNセファー,BANDAI SPIRITS,機動戦士ガンダム00,,1/144
-4573102592514,FG 1/144 MS-06F ザクII,BANDAI SPIRITS,,,1/144
+4573102592514,FG 1/144 MS-06F ザクII,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 4573102579577,FG 1/144 MS-06S シャア専用ザク,BANDAI SPIRITS,機動戦士ガンダム,,1/144
 4543112509130,FG ガンダムエクシア,BANDAI SPIRITS,機動戦士ガンダム00,,
 ,FG ガンダムキュリオス,BANDAI SPIRITS,機動戦士ガンダム00,,
@@ -454,7 +454,7 @@ jan,title,maker,series,grade,scale
 ,Figure-rise Standard ラクス・クライン,BANDAI SPIRITS,Figure-rise Standard,,
 ,Figure-rise Standard ルナマリア・ホーク,BANDAI SPIRITS,Figure-rise Standard,,
 ,GUNDAM ASSEMBLE RX-78-2 ガンダム（仮）,BANDAI SPIRITS,機動戦士ガンダム,,
-,GUNDAM ASSEMBLE アークエンジェル（仮）,BANDAI SPIRITS,,,
+,GUNDAM ASSEMBLE アークエンジェル（仮）,BANDAI SPIRITS,機動戦士ガンダムSEED,,
 ,GUNDAM ASSEMBLE ウイングガンダムゼロEW（仮）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,
 ,GUNDAM ASSEMBLE エールストライクガンダム（仮）,BANDAI SPIRITS,機動戦士ガンダムSEED,,
 ,GUNDAM ASSEMBLE カプル（仮）,BANDAI SPIRITS,∀ガンダム,,
@@ -469,7 +469,7 @@ jan,title,maker,series,grade,scale
 ,GUNDAM FACTORY YOKOHAMA専用エコプラ 1/100 RX-78F00 ガンダム,BANDAI SPIRITS,GUNDAM FACTORY YOKOHAMA,,1/100
 ,GUNDAM NEXT FUTURE限定 1/1 ザクプラくん,BANDAI SPIRITS,SDガンダムシリーズ,,1/1
 ,GUNDAM SIDE-F限定 アクションベース5［GUNDAM SIDE-Fカラー］,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
-,GUNPLA 40th メモリアルセット,BANDAI SPIRITS,,,
+,GUNPLA 40th メモリアルセット,BANDAI SPIRITS,機動戦士ガンダム,,
 4543112040312,Gジェネ キュベレイ トリプルコレクション,BANDAI SPIRITS,機動戦士Zガンダム,,
 4573102575753,HGAC 1/144 マグアナック,BANDAI SPIRITS,新機動戦記ガンダムW,,1/144
 4573102591708,HGAC 1/144 リーオー,BANDAI SPIRITS,新機動戦記ガンダムW,,1/144
@@ -529,7 +529,7 @@ jan,title,maker,series,grade,scale
 4573102604323,HGBD:R 1/144 アウンリゼアーマー,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588579,HGBD:R 1/144 インジャスティスウェポンズ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102602459,HGBD:R 1/144 ウォドムポッド,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
-,HGBD:R 1/144 エルドラウィンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/144
+,HGBD:R 1/144 エルドラウィンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 ,HGBD:R 1/144 エルドラドートレス,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102583062,HGBD:R 1/144 エルドラブルート,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102602428,HGBD:R 1/144 サタニクス ウェポンズ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
@@ -545,13 +545,13 @@ jan,title,maker,series,grade,scale
 4573102588258,HGBD:R 1/144 マーズフォーウェポンズ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102589262,HGBD:R 1/144 メルクワンウェポンズ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588760,HGBD:R 1/144 メルクワンユニット,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
-4573102604330,HGBD:R 1/144 ロードアストレイダブルリベイク,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,1/144
+4573102604330,HGBD:R 1/144 ロードアストレイダブルリベイク,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588241,HGBD:R 1/144 ヴィートルーウェポンズ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588265,HGBD:R 1/144 量産型ジオニックソード,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588685,HGBD:R モビルドールメイ,BANDAI SPIRITS,ガンダムビルドシリーズ,,
 ,HGBF 1/144 Ez-SR フォックスハウンド,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102577238,HGBF 1/144 GM/GM,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
-,HGBF 1/144 GNX-803ACC アクセルレイトジンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/144
+,HGBF 1/144 GNX-803ACC アクセルレイトジンクス,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102587930,HGBF 1/144 R・ギャギャ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102579447,HGBF 1/144 ZZ II（ダブルゼッツー）,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102588036,HGBF 1/144 ういにんぐふみな,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
@@ -572,8 +572,8 @@ jan,title,maker,series,grade,scale
 ,HGBF 1/144 サイコジム,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102554314,HGBF 1/144 ザクアメイジング,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4573102587909,HGBF 1/144 ジムスナイパーK9,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
-,HGBF 1/144 ジンクスIV TYPE.GBF,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/144
-4573102609502,HGBF 1/144 ストライカージンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/144
+,HGBF 1/144 ジンクスIV TYPE.GBF,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
+4573102609502,HGBF 1/144 ストライカージンクス,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4549660195450,HGBF 1/144 チナッガイ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 ,HGBF 1/144 チニャッガイ,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4543112967329,HGBF 1/144 ドムR35,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
@@ -596,8 +596,8 @@ jan,title,maker,series,grade,scale
 ,HGBF 1/144 煌式（GILLA-SHIKI）,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 4543112943705,HGBF 1/144 百万式（メガシキ）,BANDAI SPIRITS,ガンダムビルドシリーズ,,1/144
 ,HJビルドウェポンカレトヴルッフ炎,BANDAI SPIRITS,ガンダムビルドシリーズ,,
-,HY2M 1/12 ガンダム アニメーションカラーVer.【送料無料!】,BANDAI SPIRITS,,,1/12
-,Heroic Beginnings [ST01A]（ガンダムアッセンブル3体同封）,BANDAI SPIRITS,,,
+,HY2M 1/12 ガンダム アニメーションカラーVer.【送料無料!】,BANDAI SPIRITS,機動戦士ガンダム,,1/12
+,Heroic Beginnings [ST01A]（ガンダムアッセンブル3体同封）,BANDAI SPIRITS,機動戦士ガンダム,,
 ,LEDユニット1個セット（ブルー）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,LEDユニット1個セット（黄）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,LEGEND BB ガンダムベース限定 騎士スペリオルドラゴン［クリアカラー］,BANDAI SPIRITS,SDガンダムシリーズ,,
@@ -665,7 +665,7 @@ jan,title,maker,series,grade,scale
 4934054109098,アクションベースミニ,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,アメイジングレヴA,BANDAI SPIRITS,ガンダムビルドシリーズ,,
 ,アメイジングレヴD,BANDAI SPIRITS,ガンダムビルドシリーズ,,
-4573102588913,ウイングガンダムゼロ炎カスタムキット,BANDAI SPIRITS,新機動戦記ガンダムW,,
+4573102588913,ウイングガンダムゼロ炎カスタムキット,BANDAI SPIRITS,ガンダムビルドシリーズ,,
 4573102720047,ウェポンディスプレイベース01,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4573102654465,オプションパーツセット,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4573102683229,オプションパーツセット ガンプラ 14（ガンバレルストライカー）,BANDAI SPIRITS,ガンダムビルドシリーズ,,
@@ -696,7 +696,7 @@ jan,title,maker,series,grade,scale
 4573102579706,ガンダムデカール No.107 機動戦士ガンダムUC汎用1,BANDAI SPIRITS,機動戦士ガンダムUC,,
 4573102611697,ガンダムデカール No.108 機動戦士Zガンダム/機動戦士ガンダムZZ汎用1,BANDAI SPIRITS,機動戦士ガンダムZZ,,
 4573102611727,ガンダムデカール No.114 機動戦士ガンダム サンダーボルト汎用1,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,,
-4549660249191,ガンダムデカール No.120 機動戦士ガンダム外伝 THE BLUE DESTINY汎用1,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,
+4549660249191,ガンダムデカール No.120 機動戦士ガンダム外伝 THE BLUE DESTINY汎用1,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,,
 4573102619853,ガンダムデカール No.121 機動戦士ガンダムAGE汎用1,BANDAI SPIRITS,機動戦士ガンダムAGE,,
 4573102619877,ガンダムデカール No.123 機動戦士ガンダム THE ORIGIN汎用4,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,,
 4573102619884,ガンダムデカール No.124 ガンダムビルドダイバーズシリーズ汎用1,BANDAI SPIRITS,ガンダムビルドシリーズ,,
@@ -709,9 +709,9 @@ jan,title,maker,series,grade,scale
 ,ガンダムデカール No.27 1/1700 EXモデル 艦船モデル用,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,1/1700
 ,ガンダムデカール No.36 1/100 機動戦士ガンダムSEED DESTINYモビルスーツ用,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,,1/100
 4573102611703,ガンダムデカール No.46 機動戦士ガンダムOO汎用1,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
-4543112537140,ガンダムデカール No.48 機動戦士ガンダムSEED FRAME ASTRAYS用,BANDAI SPIRITS,機動戦士ガンダムSEED,,
-4573102611369,ガンダムデカール No.53 機動戦士ガンダム0080シリーズ用1,BANDAI SPIRITS,機動戦士ガンダム00,,
-4573102611499,ガンダムデカール No.54 機動戦士ガンダム0080シリーズ用2,BANDAI SPIRITS,機動戦士ガンダム00,,
+4543112537140,ガンダムデカール No.48 機動戦士ガンダムSEED FRAME ASTRAYS用,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,,
+4573102611369,ガンダムデカール No.53 機動戦士ガンダム0080シリーズ用1,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,,
+4573102611499,ガンダムデカール No.54 機動戦士ガンダム0080シリーズ用2,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,,
 4549660212898,ガンダムデカール No.63 1/100 ダブルオーライザー用,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
 4543112584670,ガンダムデカール No.64 1/100 ケルディムガンダム用,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
 4543112584687,ガンダムデカール No.65 1/100 アリオスガンダム用,BANDAI SPIRITS,機動戦士ガンダム00,,1/100
@@ -725,13 +725,13 @@ jan,title,maker,series,grade,scale
 ,ガンダムデカールDX 06 機動戦士ガンダムUC MS用,BANDAI SPIRITS,機動戦士ガンダムUC,,
 ,ガンダムデカールDX 07 機動戦士ガンダム 鉄血のオルフェンズシリーズ用,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,,
 ,ガンダムデカールDX 08 新機動戦記ガンダムW Endless Waltz 敗者たちの栄光用,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,,
-,ガンダムデカールDX 09 ADVANCE OF Zシリーズ用,BANDAI SPIRITS,機動戦士Zガンダム,,
+,ガンダムデカールDX 09 ADVANCE OF Zシリーズ用,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,,
 ,ガンダムデカールDX 10,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4573102686916,ガンダムデカールNo.139 機動戦士Gundam GQuuuuuuX汎用1,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,,
 4573102686923,ガンダムデカールNo.140 機動戦士Gundam GQuuuuuuX汎用2,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,,
 4573102688767,ガンダムデカールNo.141 機動戦士ガンダムSEED FREEDOM汎用1,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,,
 4573102688774,ガンダムデカールNo.142 機動戦士ガンダムSEED FREEDOM汎用2,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,,
-,ガンダムベース限定 MS汎用ハンガー,BANDAI SPIRITS,,,
+,ガンダムベース限定 MS汎用ハンガー,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンダムベース限定 アクションベース1［ブルー］,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンダムベース限定 アクションベース2［ブルー］,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンダムベース限定 アクションベース4［シャア専用カラー］,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
@@ -743,8 +743,8 @@ jan,title,maker,series,grade,scale
 ,ガンダムベース限定 アクションベース7［機動戦士ガンダム SEED FREEDOM イメージクリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,,
 ,ガンダムベース限定 オプションパーツセット ガンプラ（カスタムウェポン & ジョイントセット 1）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンダムベース限定 オプションパーツセット ガンプラ（カスタムウェポン & ジョイントセット 2）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
-,ガンダムベース限定 デブリパーツセット,BANDAI SPIRITS,,,
-4582538040124,ガンプラ40周年記念 公式ガイドブック,BANDAI SPIRITS,,,
+,ガンダムベース限定 デブリパーツセット,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
+4582538040124,ガンプラ40周年記念 公式ガイドブック,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンプラLEDユニット2個セット（ピンク）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4573102568366,ガンプラLEDユニット2個セット（緑）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ガンプラLEDユニット2個セット（赤）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
@@ -883,32 +883,32 @@ jan,title,maker,series,grade,scale
 4549660111856,ビルダーズパーツHD ノンスケール MSランチャー01（アイアンメタリック）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4573102628589,ビルダーズパーツHD ノンスケール MSレドーム01,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 4549660111801,ビルダーズパーツHD ノンスケール MSレドーム01（ホワイト）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
-4573102628602,ビルダーズパーツHD ノンスケール MS強化ウイング01,BANDAI SPIRITS,新機動戦記ガンダムW,,
-4549660111832,ビルダーズパーツHD ノンスケール MS強化ウイング01（ホワイト）,BANDAI SPIRITS,新機動戦記ガンダムW,,
+4573102628602,ビルダーズパーツHD ノンスケール MS強化ウイング01,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
+4549660111832,ビルダーズパーツHD ノンスケール MS強化ウイング01（ホワイト）,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,フルメカニクス 1/100 ガンダムベース限定 ZGMF-X10A フリーダムガンダム Ver.GCP,BANDAI SPIRITS,機動戦士ガンダムSEED,,1/100
 ,ブレイブバトルウォーリアーズ 013 真 夏侯惇ギロス,BANDAI SPIRITS,SDガンダムシリーズ,,
 ,ブレイブバトルウォーリアーズ 021 真 豪華 龍装 劉備ガンダム,BANDAI SPIRITS,SDガンダムシリーズ,,
 4543112670762,ブレイブバトルウォーリアーズ 真 紅蓮装 曹操ガンダムVS猛虎装 孫権ガンダム 赤壁の戦いセット,BANDAI SPIRITS,SDガンダムシリーズ,,
 ,ブレイブバトルウォーリアーズ 真 董卓ザク,BANDAI SPIRITS,SDガンダムシリーズ,,
 ,ブレイブバトルウォーリアーズ 真 黄蓋グフ,BANDAI SPIRITS,SDガンダムシリーズ,,
-,ベストメカコレクション 1/144 RX78FRGMT GUNDAM,BANDAI SPIRITS,機動新世紀ガンダムX,,1/144
-4535123838231,マシンビルド 機動戦士ガンダム スキウレ,BANDAI SPIRITS,ガンダムビルドシリーズ,,
-4535123836909,マシンビルド 機動戦士ガンダム バストライナー,BANDAI SPIRITS,ガンダムビルドシリーズ,,
-4535123841767,マシンビルド 機動戦士ガンダム 逆襲のシャア α・アジール,BANDAI SPIRITS,ガンダムビルドシリーズ,,
-4535123842443,マシンビルド 機動武闘伝Gガンダム ブッドキャリアー,BANDAI SPIRITS,ガンダムビルドシリーズ,,
+,ベストメカコレクション 1/144 RX78FRGMT GUNDAM,BANDAI SPIRITS,機動戦士ガンダム,,1/144
+4535123838231,マシンビルド 機動戦士ガンダム スキウレ,BANDAI SPIRITS,機動戦士ガンダム,,
+4535123836909,マシンビルド 機動戦士ガンダム バストライナー,BANDAI SPIRITS,機動戦士ガンダム,,
+4535123841767,マシンビルド 機動戦士ガンダム 逆襲のシャア α・アジール,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,,
+4535123842443,マシンビルド 機動武闘伝Gガンダム ブッドキャリアー,BANDAI SPIRITS,機動武闘伝Gガンダム,,
 ,マーキュリーレヴA,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,マーキュリーレヴD,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,メガサイズモデル 1/48 ガンダムベース限定 RX-0 ユニコーンガンダム Ver.TWC,BANDAI SPIRITS,機動戦士ガンダムUC,,1/48
 ,メガサイズモデル 1/48 ガンダムベース限定 RX-78-2 ガンダム [メタリックグロスインジェクション],BANDAI SPIRITS,機動戦士ガンダム,,1/48
 4573102579867,メガサイズモデル 1/48 ユニコーンガンダム（デストロイモード）,BANDAI SPIRITS,機動戦士ガンダムUC,,1/48
-,夢のお年玉箱2026 ガンプラ（ハイグレード）の夢,BANDAI SPIRITS,,,
-,夢のお年玉箱2026 ガンプラ（マスターグレード）の夢,BANDAI SPIRITS,,,
+,夢のお年玉箱2026 ガンプラ（ハイグレード）の夢,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
+,夢のお年玉箱2026 ガンプラ（マスターグレード）の夢,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,機動戦士ガンダム30th ガンプラプレミアムBOX,BANDAI SPIRITS,機動戦士ガンダム,,
 4902425420264,武器セット（機動戦士Vガンダム）,BANDAI SPIRITS,機動戦士Vガンダム,,
 4573102642554,水星の魔女 ウェポンディスプレイベース,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,,
-4573102558992,発光ユニット（白）2灯式,BANDAI SPIRITS,,,
+4573102558992,発光ユニット（白）2灯式,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,,
 ,ENTRY GRADE 1/144 RX-78-2 GUNDAM［Big Mac COLOR］ (2023),BANDAI SPIRITS,機動戦士ガンダム,EG,1/144
-,ENTRY GRADE 1/144 RX-78-2 GUNDAM［島根スサノオマジックカラー］ (2023),BANDAI SPIRITS,機動戦士ガンダム00,EG,1/144
+,ENTRY GRADE 1/144 RX-78-2 GUNDAM［島根スサノオマジックカラー］ (2023),BANDAI SPIRITS,機動戦士ガンダム,EG,1/144
 4573102612472,ENTRY GRADE 1/144 RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,EG,1/144
 ,ENTRY GRADE 1/144 RX-78-2 ガンダム (2020),BANDAI SPIRITS,機動戦士ガンダム,EG,1/144
 ,ENTRY GRADE 1/144 RX-78-2 ガンダム (2021),BANDAI SPIRITS,機動戦士ガンダム,EG,1/144
@@ -967,7 +967,7 @@ jan,title,maker,series,grade,scale
 ,ENTRY GRADE カービィ 星のカービィファン限定メタリックVer. (2024),BANDAI SPIRITS,星のカービィ,EG,1/144
 ,ENTRY GRADE ドラえもん (2020),BANDAI SPIRITS,ドラえもん,EG,1/144
 ,ENTRY GRADE 仮面ライダーセイバー (2020),BANDAI SPIRITS,仮面ライダーセイバー,EG,1/144
-,ENTRY GRADE 仮面ライダーゼロワン ライジングホッパー (2020),BANDAI SPIRITS,機動戦士ガンダムSEED,EG,1/144
+,ENTRY GRADE 仮面ライダーゼロワン ライジングホッパー (2020),BANDAI SPIRITS,仮面ライダーゼロワン,EG,1/144
 ,ENTRY GRADE 江戸川コナン (2021),BANDAI SPIRITS,名探偵コナン,EG,1/144
 ,ENTRY GRADE 超サイヤ人ゴッド超サイヤ人 ベジータ,BANDAI SPIRITS,ドラゴンボール超,EG,1/144
 ,ENTRY GRADE 超サイヤ人ゴッド超サイヤ人 孫悟空,BANDAI SPIRITS,ドラゴンボール超,EG,1/144
@@ -996,7 +996,7 @@ jan,title,maker,series,grade,scale
 4902425448596,1/144 Gガンダムグレードアップセット,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4543112142047,1/144 HG エールストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102662859,1/144 HG ジャスティスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4902425786766,1/144 HG ジーセイバー（無重力仕様）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
+4902425786766,1/144 HG ジーセイバー（無重力仕様）,BANDAI SPIRITS,,HG,1/144
 4543112340979,1/144 HG デスティニーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4573102662842,1/144 HG フリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112164049,1/144 HG ブリッツガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
@@ -1007,7 +1007,7 @@ jan,title,maker,series,grade,scale
 ,1/144 RX-78F00/E ガンダム（EX-001 グラスフェザー装備）［JAL スペシャルパッケージVer.］,BANDAI SPIRITS,GUNDAM NEXT FUTURE PAVILION,HG,1/144
 4902425250533,1/144 Sガンダム/ブースター・ユニット装着型,BANDAI SPIRITS,ガンダム・センチネル,HG,1/144
 4902425413839,1/144 V2ガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
-4902425425238,1/144 V2バスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4902425425238,1/144 V2バスターガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
 4902425390475,1/144 Vガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
 4543112948748,1/144 Vダッシュガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
 4573102592422,1/144 ZZガンダム,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
@@ -1054,7 +1054,7 @@ jan,title,maker,series,grade,scale
 ,1/144 ガンダムデスサイズヘルカスタム SP,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
 4902425612157,1/144 ガンダムナタク,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
 ,1/144 ガンダムナタク SP,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
-4902425013145,1/144 ガンダムフルアーマータイプ,BANDAI SPIRITS,,HG,1/144
+4902425013145,1/144 ガンダムフルアーマータイプ,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4573102607454,1/144 ガンダムヘビーアームズ,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4902425612102,1/144 ガンダムヘビーアームズカスタム,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
 ,1/144 ガンダムヘビーアームズカスタム SP,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
@@ -1103,7 +1103,7 @@ jan,title,maker,series,grade,scale
 4543112237156,1/144 プロヴィデンスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102590350,1/144 ボルトガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4573102590374,1/144 マスターガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
-4573102590398,1/144 ライジングガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102590398,1/144 ライジングガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4543112164124,1/144 ランチャーストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112227133,1/144 レイダーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112710604,AG 1/144 ガンダムAGE-1 スパロー,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
@@ -1114,22 +1114,22 @@ jan,title,maker,series,grade,scale
 ,EXPO2025 1/144 RX-78F00/E ガンダム（EX-001 グラスフェザー装備）ケミカルリサイクルVer.,BANDAI SPIRITS,GUNDAM NEXT FUTURE PAVILION,HG,1/144
 4543112075888,EXモデル 05 1/144 Sガンダムアタッカー,BANDAI SPIRITS,ガンダム・センチネル,HG,1/144
 4543112164230,EXモデル 1/144 ガンダムシードメカセット1（メビウス<ゼロ> & スカイグラスパー）,BANDAI SPIRITS,機動戦士ガンダムSEEDシリーズ,HG,1/144
-4543112039064,EXモデル 1/144 ガンダムトレーラー,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
+4543112039064,EXモデル 1/144 ガンダムトレーラー,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102579560,FG 1/144 RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,FG 1/144 ガンダムラジエル,BANDAI SPIRITS,機動戦士ガンダム00V,HG,1/144
 ,GUNDAM FACTORY YOKOHAMA専用エコプラ 1/144 RX-78F00 ガンダム,BANDAI SPIRITS,GUNDAM FACTORY YOKOHAMA,HG,1/144
 ,GUNDAM NEXT FUTURE限定 HG 1/144 ガンダムエアリアル［リサーキュレーションカラー/ネオンブルー］,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4543112135537,HG 1/144 01ガンダム,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
-4573102606532,HG 1/144 1.5（アイズ）ガンダム,BANDAI SPIRITS,,HG,1/144
+4573102606532,HG 1/144 1.5（アイズ）ガンダム,BANDAI SPIRITS,機動戦士ガンダム00V,HG,1/144
 4543112453792,HG 1/144 105スローターダガー,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102568137,HG 1/144 105ダガー+ガンバレル,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112545039,HG 1/144 AEUイナクト（デモカラー）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 Dガンダムファースト,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 Ez-SR-MAXIMA,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 Ez-SR-MAXIMA,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102577306,HG 1/144 G-セルフ（大気圏用パック&宇宙用パック）（劇場版Ver.）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102609601,HG 1/144 G3ガンダム+シャア専用リック・ドムセット,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102686824,HG 1/144 GFreD,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
-,HG 1/144 GNR-010/XN ザンライザー改造キット,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
+,HG 1/144 GNR-010/XN ザンライザー改造キット,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102606471,HG 1/144 GNアーチャー,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 GNアームズ TYPE-D+ガンダムデュナメス,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 GNアームズ TYPE-E（リアルカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1144,7 +1144,7 @@ jan,title,maker,series,grade,scale
 4573102603661,HG 1/144 Gエグゼス,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102628299,HG 1/144 Gエグゼス ジャックエッジ,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102603715,HG 1/144 Gサイフォス,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
-4573102573858,HG 1/144 Gバウンサー,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
+4573102573858,HG 1/144 Gバウンサー,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 ,HG 1/144 Gパーツ［フルドド］,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 Gパーツ［フルドド］（実戦配備カラー）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4543112652997,HG 1/144 Hi-νガンダム GPBカラー,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
@@ -1156,14 +1156,14 @@ jan,title,maker,series,grade,scale
 4573102577368,HG 1/144 MS-05S シャア専用ザクI（LIMITED MODEL）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 MS-06RD-4 高機動試作型ザク,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 ,HG 1/144 MSN-04Ⅱ ナイチンゲール［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
-4573102610607,HG 1/144 MSオプションセット1 & CGSモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4549660018803,HG 1/144 MSオプションセット2&CGS モビルワーカー（宇宙用）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4573102579485,HG 1/144 MSオプションセット3&ギャラルホルンモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4573102610614,HG 1/144 MSオプションセット4 & ユニオンモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4549660112433,HG 1/144 MSオプションセット5 & 鉄華団モビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4549660144557,HG 1/144 MSオプションセット6 & HDモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102610607,HG 1/144 MSオプションセット1 & CGSモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4549660018803,HG 1/144 MSオプションセット2&CGS モビルワーカー（宇宙用）,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4573102579485,HG 1/144 MSオプションセット3&ギャラルホルンモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4573102610614,HG 1/144 MSオプションセット4 & ユニオンモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4549660112433,HG 1/144 MSオプションセット5 & 鉄華団モビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4549660144557,HG 1/144 MSオプションセット6 & HDモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102568243,HG 1/144 MSオプションセット7,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4549660129653,HG 1/144 MSオプションセット8 & SAUモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4549660129653,HG 1/144 MSオプションセット8 & SAUモビルワーカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102558985,HG 1/144 MSオプションセット9,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4543112733665,HG 1/144 R01 エールストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112142030,HG 1/144 R02 デュエルガンダム アサルトシュラウド,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
@@ -1203,15 +1203,15 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 RX-78-2 ガンダム［アースカラー］,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 RX-78-2 ガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 RX-78-3 G-3ガンダム［BEYOND GLOBAL］,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-4573102557162,HG 1/144 R・ジャジャ（Twilight AXIS Ver.）,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
-,HG 1/144 V2アサルトバスターガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102557162,HG 1/144 R・ジャジャ（Twilight AXIS Ver.）,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
+,HG 1/144 V2アサルトバスターガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
 4549660063087,HG 1/144 YMS-03 ヴァッフ,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 ,HG 1/144 YMS-07A-0 プロトタイプグフ（機動実証機 サンドカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 ,HG 1/144 YMS-07A-0 プロトタイプグフ（機動実証機 ブルーカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102616173,HG 1/144 ZGMF-X20A ストライクフリーダムガンダム Ver.GFT,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 Zガンダム［U.C.0088］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 Zガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 Ξガンダム［クリアカラー］劇場公開記念パッケージ,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 Ξガンダム［クリアカラー］劇場公開記念パッケージ,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
 4543112615671,HG 1/144 νガンダム メタリックコーティングVer.,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
 ,HG 1/144 νガンダム用 ブースターベッド,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
 ,HG 1/144 「機動戦士ガンダム00」 1st Season MSセット[クリアカラー],BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1219,16 +1219,16 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 「機動戦士ガンダムAGE」 MSセット[クリアカラー],BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4549660168973,HG 1/144 すーぱーふみなアクシズエンジェル Ver.（Mk-IIアクシズイメージカラー）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 アイズガンダム タイプ ダーク+スペシャルアクションベース,BANDAI SPIRITS,機動戦士ガンダム00V,HG,1/144
-,HG 1/144 アクア・ハンブラビII ティターンズ仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 アクア・ハンブラビII（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 アクア・ハンブラビII ティターンズ仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 アクア・ハンブラビII（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4549660210566,HG 1/144 アクト・ザク,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4549660210566,HG 1/144 アクト・ザク（キシリア部隊機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102628251,HG 1/144 アデル,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102628251,HG 1/144 アデル（ディーヴァ所属部隊カラー）,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102631398,HG 1/144 アトラスガンダム（GUNDAM THUNDERBOLT BANDIT FLOWER版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4573102631398,HG 1/144 アトラスガンダム（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
-,HG 1/144 アドヴァンスドジンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-,HG 1/144 アドヴァンスドジンクス（デボラ機）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+,HG 1/144 アドヴァンスドジンクス,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+,HG 1/144 アドヴァンスドジンクス（デボラ機）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112318749,HG 1/144 アビスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4543112566577,HG 1/144 アヘッド,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112574763,HG 1/144 アヘッドスマルトロン,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1256,20 +1256,20 @@ jan,title,maker,series,grade,scale
 4573102592279,HG 1/144 ウィンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 ウィンダム&ダガーL用 拡張セット,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4573102592279,HG 1/144 ウィンダム（ネオ・ロアノーク専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-,HG 1/144 ウイングガンダムスカイゼロ,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
+,HG 1/144 ウイングガンダムスカイゼロ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ウイングガンダムゼロ［クリアカラー］,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ウイングガンダム［クリアカラー］,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4543112642677,HG 1/144 エクストリームガンダム,BANDAI SPIRITS,機動戦士ガンダム EXTREME VS.,HG,1/144
-,HG 1/144 エクストリームガンダム type-レオス,BANDAI SPIRITS,,HG,1/144
-4543112642677,HG 1/144 エクストリームガンダム（type-レオス）エクリプス・フェース,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 エクストリームガンダム type-レオス,BANDAI SPIRITS,機動戦士ガンダム EXTREME VS.,HG,1/144
+4543112642677,HG 1/144 エクストリームガンダム（type-レオス）エクリプス・フェース,BANDAI SPIRITS,機動戦士ガンダム EXTREME VS.,HG,1/144
 4573102685940,HG 1/144 エグザベ専用ギャン（ハクジ装備）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4543112957023,HG 1/144 エルフ・ブルック（マスク専用機）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4543112957023,HG 1/144 エルフ・ブルック（量産機）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
-,HG 1/144 エンゲージガンダム,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 エンゲージガンダム,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4573102603654,HG 1/144 オオワシアカツキガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-,HG 1/144 オルトリンデ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
-4573102592347,HG 1/144 オーガンダム,BANDAI SPIRITS,,HG,1/144
-4573102557322,HG 1/144 オーガンダム（実戦配備型）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 オルトリンデ,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4573102592347,HG 1/144 オーガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102557322,HG 1/144 オーガンダム（実戦配備型）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102606426,HG 1/144 オーバーフラッグ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 オーバーフラッグ&ミスター・ブシドー専用アヘッド（グロスインジェクションバージョン）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112568823,HG 1/144 オーライザー,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1292,22 +1292,22 @@ jan,title,maker,series,grade,scale
 4573102606563,HG 1/144 ガンキャノン最初期型（鉄騎兵中隊機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102556073,HG 1/144 ガンキャノン機動試験型/火力試験型,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102653154,HG 1/144 ガンキャノン（ククルス・ドアンの島版）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
-4573102577313,HG 1/144 ガンタンク初期型,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102577313,HG 1/144 ガンタンク初期型,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4543112943736,HG 1/144 ガンダム G-セルフ用オプションユニット宇宙用パック,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4543112964212,HG 1/144 ガンダム G-セルフ（アサルトパック装備型）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577306,HG 1/144 ガンダム G-セルフ（パーフェクトパック装備型）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577306,HG 1/144 ガンダム G-セルフ（リフレクターパック装備型）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577245,HG 1/144 ガンダム G-セルフ（大気圏用パック装備型）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
-4573102577276,HG 1/144 ガンダム G-ルシファー,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-4573102589279,HG 1/144 ガンダム G‐エルス（BEFORE）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102577276,HG 1/144 ガンダム G-ルシファー,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
+4573102589279,HG 1/144 ガンダム G‐エルス（BEFORE）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102582058,HG 1/144 ガンダム RX-78,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダム THE ART OF GUNDAM OSAKA メタリックエディション,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダム Ver.GFT,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダム Ver.GFT「セブン-イレブンカラー」,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダム4号機,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 ,HG 1/144 ガンダム5号機,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
-,HG 1/144 ガンダム6号機（マドロック）,BANDAI SPIRITS,,HG,1/144
-4573102591609,HG 1/144 ガンダム7号機,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダム6号機（マドロック）,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
+4573102591609,HG 1/144 ガンダム7号機,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4543112728203,HG 1/144 ガンダムAGE-1 スパロー,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4543112716231,HG 1/144 ガンダムAGE-1 タイタス,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102582706,HG 1/144 ガンダムAGE-1 ノーマル,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
@@ -1325,7 +1325,7 @@ jan,title,maker,series,grade,scale
 4573102573889,HG 1/144 ガンダムAGE-FX,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4543112807526,HG 1/144 ガンダムAGE-FX バースト,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102555854,HG 1/144 ガンダムAGEIIマグナムSVver.（FXプロージョン）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102574053,HG 1/144 ガンダムAN-01 トリスタン,BANDAI SPIRITS,,HG,1/144
+4573102574053,HG 1/144 ガンダムAN-01 トリスタン,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 4573102667014,HG 1/144 ガンダムEX（復讐のレクイエム）,BANDAI SPIRITS,機動戦士ガンダム 復讐のレクイエム,HG,1/144
 ,HG 1/144 ガンダムF91ヴァイタル 1号機&2号機セット,BANDAI SPIRITS,機動戦士ガンダムF91,HG,1/144
 4543112942968,HG 1/144 ガンダムF91［残像イメージクリアーVer.］,BANDAI SPIRITS,機動戦士ガンダムF91,HG,1/144
@@ -1333,33 +1333,33 @@ jan,title,maker,series,grade,scale
 4543112932808,HG 1/144 ガンダムG-アルケイン,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577306,HG 1/144 ガンダムG-セルフ（大気圏用パック装備型）カラークリアVer.,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577306,HG 1/144 ガンダムG-セルフ（宇宙用パック+大気圏パック）Ver.GFT スペースメタリック カラー,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
-4573102581839,HG 1/144 ガンダムG40（Industrial Design Ver.）,BANDAI SPIRITS,,HG,1/144
+4573102581839,HG 1/144 ガンダムG40（Industrial Design Ver.）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダムMK2,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 ガンダムMk-III,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-1 次世代量産機（実戦配備カラー）（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 ガンダムTR-1 次世代量産機（実戦配備カラー）（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4573102606600,HG 1/144 ガンダムTR-1［アドバンスド・ヘイズル］,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ガンダムTR-1［アドバンスド・ヘイズル］&ガンダムTR-6用拡張パーツ,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
-,HG 1/144 ガンダムTR-1［ハイゼンスレイ・ラーII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-1［ハイゼンスレイ］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 ガンダムTR-1［ハイゼンスレイ・ラーII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-1［ハイゼンスレイ］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4573102603968,HG 1/144 ガンダムTR-1［ヘイズル2号機］,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ガンダムTR-1［ヘイズル・アウスラ］ギガンティック・アーム・ユニット装備,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ガンダムTR-1［ヘイズル改］&ガンダムTR-6用拡張パーツ,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
-,HG 1/144 ガンダムTR-6［ウーンドウォート］サイコブレードカスタム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［キハールII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［キハールII］（ADVANCE OF Z ティターンズの旗のもとに）【6個まとめ買い】,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）［クリアカラー］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［ハイゼンスレイII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ガンダムTR-6［バーザムII］レジオン鹵獲仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 ガンダムTR-6［ウーンドウォート］サイコブレードカスタム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［キハールII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［キハールII］（ADVANCE OF Z ティターンズの旗のもとに）【6個まとめ買い】,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）［クリアカラー］,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［ハイゼンスレイII］（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ガンダムTR-6［バーザムII］レジオン鹵獲仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ガンダムTR-6［ヘイズルII］,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ガンダムVer.G30th&EXガンダムトレーラー フルカラーメッキバージョン,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-,HG 1/144 ガンダム「ゴールドインジェクションカラー」,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダム「ゴールドインジェクションカラー」,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102574190,HG 1/144 ガンダムアスクレプオス,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4573102591555,HG 1/144 ガンダムアスタロト,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102554642,HG 1/144 ガンダムアスタロト オリジン,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102603913,HG 1/144 ガンダムアスタロトリナシメント,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4573102606549,HG 1/144 ガンダムアストレア,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ガンダムアストレア Type F,BANDAI SPIRITS,,HG,1/144
+4573102606549,HG 1/144 ガンダムアストレア,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+,HG 1/144 ガンダムアストレア Type F,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112531513,HG 1/144 ガンダムアストレイ グリーンフレーム（トロヤ・ノワレ専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 4573102603586,HG 1/144 ガンダムアストレイ ブルーフレーム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 4573102556011,HG 1/144 ガンダムアストレイ ブルーフレーム セカンドL,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
@@ -1367,14 +1367,14 @@ jan,title,maker,series,grade,scale
 4573102554604,HG 1/144 ガンダムアストレイゴールドフレーム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 4573102575913,HG 1/144 ガンダムアストレイゴールドフレーム天（アマツ）,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 4573102554604,HG 1/144 ガンダムアストレイゴールドフレーム天（アマツ）ミナ,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
-4573102603579,HG 1/144 ガンダムアストレイレッドフレームインバージョン,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
+4573102603579,HG 1/144 ガンダムアストレイレッドフレームインバージョン,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102556028,HG 1/144 ガンダムアストレイレッドフレーム（フライトユニット装備）,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 ,HG 1/144 ガンダムアストレイレッドフレーム（フライトユニット装備）メッキフレーム/クリアアーマーVer.,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
-4573102633835,HG 1/144 ガンダムアスモデウス,BANDAI SPIRITS,,HG,1/144
+4573102633835,HG 1/144 ガンダムアスモデウス,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102666994,HG 1/144 ガンダムアメイジングバルバトスルプス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムアメイジングバルバトスルプス［メタリック］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102590244,HG 1/144 ガンダムアヴァランチエクシアダッシュ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-4573102603890,HG 1/144 ガンダムウヴァル,BANDAI SPIRITS,,HG,1/144
+4573102603890,HG 1/144 ガンダムウヴァル,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4902425550138,HG 1/144 ガンダムエアマスターバースト,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
 4573102650962,HG 1/144 ガンダムエアリアル,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムエアリアル ソリッドクリア,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
@@ -1400,16 +1400,16 @@ jan,title,maker,series,grade,scale
 4573102579805,HG 1/144 ガンダムグシオンリベイク,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102554475,HG 1/144 ガンダムグシオンリベイクフルシティ,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102574213,HG 1/144 ガンダムグリープ,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
-4573102619808,HG 1/144 ガンダムグレモリー,BANDAI SPIRITS,,HG,1/144
+4573102619808,HG 1/144 ガンダムグレモリー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102592361,HG 1/144 ガンダムサバーニャ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ガンダムサバーニャ クリアカラーVer.,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102592361,HG 1/144 ガンダムサバーニャ（最終決戦仕様）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102725424,HG 1/144 ガンダムサンドロック改,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4573102630438,HG 1/144 ガンダムサンドロック改 EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,HG,1/144
 ,HG 1/144 ガンダムサンドロック［クリアカラー］,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
-4573102691927,HG 1/144 ガンダムザガン,BANDAI SPIRITS,,HG,1/144
+4573102691927,HG 1/144 ガンダムザガン,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102567499,HG 1/144 ガンダムザラキエル,BANDAI SPIRITS,,HG,1/144
-4573102555762,HG 1/144 ガンダムシャイニングブレイク（BEFORE）,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
+4573102555762,HG 1/144 ガンダムシャイニングブレイク（BEFORE）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102650245,HG 1/144 ガンダムシュバルゼッテ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムシュバルゼッテ［リサーキュレーションカラー/ネオンパープル］,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102604200,HG 1/144 ガンダムジェミナス01,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
@@ -1417,29 +1417,29 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダムジェミナス02,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ガンダムジェミナス02用 陸戦重装ユニット 拡張パーツ,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ガンダムジリウス,BANDAI SPIRITS,,HG,1/144
-4573102606419,HG 1/144 ガンダムスローネアイン,BANDAI SPIRITS,,HG,1/144
-4573102606433,HG 1/144 ガンダムスローネツヴァイ,BANDAI SPIRITS,,HG,1/144
-4573102606440,HG 1/144 ガンダムスローネドライ,BANDAI SPIRITS,,HG,1/144
+4573102606419,HG 1/144 ガンダムスローネアイン,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102606433,HG 1/144 ガンダムスローネツヴァイ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102606440,HG 1/144 ガンダムスローネドライ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ガンダムダブルエックス［クリアカラー］,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
-4573102620286,HG 1/144 ガンダムダブルオーコマンドクアンタ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-4573102666956,HG 1/144 ガンダムダブルオーコマンドクアンタ・デザートタイプ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102620286,HG 1/144 ガンダムダブルオーコマンドクアンタ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+4573102666956,HG 1/144 ガンダムダブルオーコマンドクアンタ・デザートタイプ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムダブルオーダイバー ソリッドクリア,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102657206,HG 1/144 ガンダムダブルオーダイバーアーク,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102603906,HG 1/144 ガンダムダンタリオン,BANDAI SPIRITS,,HG,1/144
+4573102603906,HG 1/144 ガンダムダンタリオン,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4902425494074,HG 1/144 ガンダムデスサイズヘル,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ガンダムデスサイズ［クリアカラー］,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4573102592330,HG 1/144 ガンダムデュナメス,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ガンダムデュナメスアームアームズ（川口克己プロデュース プロショップ専用商品）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102592330,HG 1/144 ガンダムデュナメス（トランザムモード）グロスインジェクションバージョン,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ガンダムトライオン3［クリアカラー］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-,HG 1/144 ガンダムナイオン,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムナイオン,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102606457,HG 1/144 ガンダムナドレ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102587855,HG 1/144 ガンダムハルート,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ガンダムハルート クリアカラーVer.,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102587855,HG 1/144 ガンダムハルート（最終決戦仕様）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102554536,HG 1/144 ガンダムバエル,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 ,HG 1/144 ガンダムバエル［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4573102620255,HG 1/144 ガンダムバルバタウロス,BANDAI SPIRITS,,HG,1/144
+4573102620255,HG 1/144 ガンダムバルバタウロス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102579775,HG 1/144 ガンダムバルバトス,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102637956,HG 1/144 ガンダムバルバトス & 長距離輸送ブースター クタン参型,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 ,HG 1/144 ガンダムバルバトス コンプリートセット,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
@@ -1458,13 +1458,13 @@ jan,title,maker,series,grade,scale
 4573102633545,HG 1/144 ガンダムファラクト,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102554499,HG 1/144 ガンダムフラウロス（厄祭戦時）,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102554499,HG 1/144 ガンダムフラウロス（流星号）,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-,HG 1/144 ガンダムプルトーネ,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ガンダムプルトーネブラック,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムプルトーネ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+,HG 1/144 ガンダムプルトーネブラック,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4902425473673,HG 1/144 ガンダムヘビーアームズ,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4573102607454,HG 1/144 ガンダムヘビーアームズ改,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ガンダムヘビーアームズ［クリアカラー］,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
-4573102620163,HG 1/144 ガンダムヘリオス,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ガンダムヘリオス［クリアカラー］,BANDAI SPIRITS,,HG,1/144
+4573102620163,HG 1/144 ガンダムヘリオス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+,HG 1/144 ガンダムヘリオス［クリアカラー］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムベース福岡限定 シナンジュ Ver.GSF,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 ガンダムベース福岡限定 ユニコーンガンダム ペルフェクティビリティ（デストロイモード）（最終決戦仕様）Ver.GSF,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 ガンダムベース福岡限定 ユニコーンガンダム ペルフェクティビリティ（デストロイモード）（最終決戦仕様）Ver.GSF【クリアカラー】,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
@@ -1484,15 +1484,15 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダムベース限定 ガンダムアストレイ レッドドラゴン,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 ,HG 1/144 ガンダムベース限定 ガンダムキャリバーン［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムベース限定 ガンダムバルバトス［メタリック グロスインジェクション］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-,HG 1/144 ガンダムベース限定 グフ・フライトタイプ（21stCENTURY REAL TYPE Ver.）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムベース限定 グフ・フライトタイプ（21stCENTURY REAL TYPE Ver.）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HG,1/144
 ,HG 1/144 ガンダムベース限定 コアガンダム&コアガンダムII コアチェンジセット（リアルタイプカラー）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムベース限定 コアガンダム&コアガンダムII&アルスコアガンダム[ロービジビリティVer.],BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-,HG 1/144 ガンダムベース限定 ザクII TYPE C-6/R6［ペインティングモデル］,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ガンダムベース限定 ザクII（21stCENTURY REAL TYPE Ver.）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムベース限定 ザクII TYPE C-6/R6［ペインティングモデル］,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+,HG 1/144 ガンダムベース限定 ザクII（21stCENTURY REAL TYPE Ver.）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 シナンジュ・スタイン（ナラティブVer.）［エクストラフィニッシュ］,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
 ,HG 1/144 ガンダムベース限定 シャア専用ザクII[メタリック],BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 シャア専用ザクII（21stCENTURY REAL TYPE Ver.）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-,HG 1/144 ガンダムベース限定 シャア専用ザクII（オリジン） [メタリック],BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+,HG 1/144 ガンダムベース限定 シャア専用ザクII（オリジン） [メタリック],BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 ,HG 1/144 ガンダムベース限定 ジム/ジムII/ジムIII セット,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 セカンドV［クリアカラー］,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 ゼータガンダム[U.C.0088]/百式/ガンダムMk-II（エゥーゴ仕様）セット [グリプス戦役スペシャルカラー],BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
@@ -1501,7 +1501,7 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダムベース限定 ド・ダイ改（21st CENTURY REAL TYPE Ver.）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 ナラティブガンダム B装備,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
 ,HG 1/144 ガンダムベース限定 ナラティブガンダム C装備［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
-,HG 1/144 ガンダムベース限定 バルギル（ガンダムヘッド&サイコプレート搭載型）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムベース限定 バルギル（ガンダムヘッド&サイコプレート搭載型）,BANDAI SPIRITS,機動戦士ムーンガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 ビルドストライクギャラクシーコスモス［プラフスキーパーティクルクリア］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムベース限定 フリーダムガンダム [クリアカラー],BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,HG 1/144 ガンダムベース限定 フルアーマー・ガンダム VS サイコ・ザク セット（機動戦士ガンダム サンダーボルト10周年記念Ver.）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
@@ -1511,7 +1511,7 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダムベース限定 プチッガイ シルバースパークル&プラカード,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムベース限定 ベアッガイIII［トリコロールペイント］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ガンダムベース限定 ペイルライダー（陸戦重装備仕様）[クリアカラー],BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
-,HG 1/144 ガンダムベース限定 ムーンガンダム（ロング･ライフル装備）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダムベース限定 ムーンガンダム（ロング･ライフル装備）,BANDAI SPIRITS,機動戦士ムーンガンダム,HG,1/144
 ,HG 1/144 ガンダムベース限定 ユニコーンガンダム デストロイモード［メタリックグロスインジェクション］,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 ガンダムベース限定 ユニコーンガンダム ペルフェクティビリティ（デストロイモード）,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 ガンダムベース限定 ユニコーンガンダム ユニコーンモード［メタリックグロスインジェクション］,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
@@ -1521,9 +1521,9 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダムベース限定 ユニコーンガンダム（光の結晶体）,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 ガンダムベース限定 百式[ゴールドコーティング],BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4573102590336,HG 1/144 ガンダムマックスター,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
-4573102567505,HG 1/144 ガンダムマルコシアス,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ガンダムマルコシアス［アイアンブラッドコーティング］,BANDAI SPIRITS,,HG,1/144
-4573102620248,HG 1/144 ガンダムリヴランスヘブン,BANDAI SPIRITS,,HG,1/144
+4573102567505,HG 1/144 ガンダムマルコシアス,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+,HG 1/144 ガンダムマルコシアス［アイアンブラッドコーティング］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
+4573102620248,HG 1/144 ガンダムリヴランスヘブン,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102629449,HG 1/144 ガンダムルブリス,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムルブリス ソリッドクリア,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムルブリスアノクタ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
@@ -1532,8 +1532,8 @@ jan,title,maker,series,grade,scale
 4573102650979,HG 1/144 ガンダムルブリスソーン,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムルブリス量産試作モデル,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンダムルブリス［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
-4573102603708,HG 1/144 ガンダムレギルス,BANDAI SPIRITS,,HG,1/144
-4573102603708,HG 1/144 ガンダムレギルス（MEMORY OF EDEN）,BANDAI SPIRITS,,HG,1/144
+4573102603708,HG 1/144 ガンダムレギルス,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
+4573102603708,HG 1/144 ガンダムレギルス（MEMORY OF EDEN）,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102590343,HG 1/144 ガンダムローズ,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4573102591449,HG 1/144 ガンダムヴァーチェ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102591449,HG 1/144 ガンダムヴァーチェ（トランザムモード）グロスインジェクションバージョン,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1542,13 +1542,13 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ガンダム端白星 第2形態,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ ウルズハント,HG,1/144
 ,HG 1/144 ガンダム端白星［アイアンブラッドコーティング］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ ウルズハント,HG,1/144
 ,HG 1/144 ガンダム端白星［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ ウルズハント,HG,1/144
-,HG 1/144 ガンダム開発試験0番機（エンゲージゼロ）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ガンダム開発試験0番機（エンゲージゼロ）,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 ,HG 1/144 ガンドノード,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 ガンプラスターターセットVol.2 ガンダム+ガンダムマーカー,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102642530,HG 1/144 ガンヴォルヴァ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102635051,HG 1/144 キュベレイMk-II,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
-,HG 1/144 ギャプランTR-5［フライルー］ギガンティック・アーム・ユニット装備（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ギャプランTR-5［フライルー］（ティターンズ仕様）（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 ギャプランTR-5［フライルー］ギガンティック・アーム・ユニット装備（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ギャプランTR-5［フライルー］（ティターンズ仕様）（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 ギャラルホルン アリアンロッド艦隊コンプリートセット,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102663078,HG 1/144 ギャンシュトローム（アグネス・ギーベンラート機）,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ギャンシュトローム（ヒルダ・ハーケン専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
@@ -1557,15 +1557,15 @@ jan,title,maker,series,grade,scale
 4902425230368,HG 1/144 ギラ･ドーガ（重武装仕様）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
 4573102628312,HG 1/144 クランシェ,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102628336,HG 1/144 クランシェカスタム,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
-,HG 1/144 クルーザーモード用ブースター拡張セット（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 クルーザーモード用ブースター拡張セット（実戦配備カラー）（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 クロスボーン・ガンダムX-0フルクロス,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
-4573102577207,HG 1/144 クロスボーン・ガンダムX1フルクロス,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
+,HG 1/144 クルーザーモード用ブースター拡張セット（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 クルーザーモード用ブースター拡張セット（実戦配備カラー）（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 クロスボーン・ガンダムX-0フルクロス,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
+4573102577207,HG 1/144 クロスボーン・ガンダムX1フルクロス,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
 4573102720191,HG 1/144 グスタフ・カール00型,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
 4573102567512,HG 1/144 グスタフ・カール（ギレンの野望Ver.）,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
 4543112341037,HG 1/144 グフイグナイテッド（ハイネ・ヴェステンフルス専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4543112531483,HG 1/144 グフイグナイテッド（ルドルフ・ヴィトゲンシュタイン専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-,HG 1/144 グフクリムゾンカスタム,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 グフクリムゾンカスタム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102606402,HG 1/144 グラハム専用ユニオンフラッグカスタム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102606402,HG 1/144 グラハム専用ユニオンフラッグカスタムII（GNフラッグ）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102579812,HG 1/144 グリムゲルデ,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
@@ -1587,7 +1587,7 @@ jan,title,maker,series,grade,scale
 4543112531490,HG 1/144 ケルベロス・バクゥハウンド,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102603876,HG 1/144 ゲイレール,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 ,HG 1/144 ゲイレールシャルフリヒター&ランドマンロディ セット,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-,HG 1/144 ゲルググ ウェルテクス,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+,HG 1/144 ゲルググ ウェルテクス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102685704,HG 1/144 ゲルググ スガイ機（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4573102685902,HG 1/144 ゲルググ ボカタ機（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4573102663061,HG 1/144 ゲルググメナース,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
@@ -1595,10 +1595,10 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 コアガンダム（G-3カラー）&ヴィートルーユニット[ダイブイントゥディメンションクリア],BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 コアガンダム（リアルタイプカラー）&マーズフォーユニット [ダイブイントゥディメンションクリア],BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102631107,HG 1/144 ゴッグ,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-,HG 1/144 ゴーストガンダム,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ゴーストガンダム,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
 4573102683625,HG 1/144 サイコ・ガンダムMk-II,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 サイコ・ドーガ,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
-,HG 1/144 サイコ･ガンダム［メタリックグロスインジェクション］,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 サイコ･ガンダム［メタリックグロスインジェクション］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 サザビー GPBカラー,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 4543112615688,HG 1/144 サザビー メタリックコーティングVer.,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
 4543112567758,HG 1/144 サーシェス専用AEUイナクトカスタム（アグリッサ型）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1606,16 +1606,16 @@ jan,title,maker,series,grade,scale
 4573102650207,HG 1/144 ザウォート,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102651112,HG 1/144 ザウォートヘヴィ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4543112901798,HG 1/144 ザクI “旧ザク”（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
-4573102573940,HG 1/144 ザクI スナイパータイプ,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-4902425013039,HG 1/144 ザクII,BANDAI SPIRITS,,HG,1/144
-4573102575760,HG 1/144 ザクII C-6/R6型,BANDAI SPIRITS,,HG,1/144
-4573102577382,HG 1/144 ザクII C型/C-5型,BANDAI SPIRITS,,HG,1/144
+4573102573940,HG 1/144 ザクI スナイパータイプ,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
+4902425013039,HG 1/144 ザクII,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102575760,HG 1/144 ザクII C-6/R6型,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102577382,HG 1/144 ザクII C型/C-5型,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 ,HG 1/144 ザクII F型 チャブス機 & ケイル機 + 無識別型ザクII ソラリ機 再現パーツセット（復讐のレクイエム）,BANDAI SPIRITS,機動戦士ガンダム 復讐のレクイエム,HG,1/144
 ,HG 1/144 ザクII F型 ルショーン機 & 無識別型ザクII ルショーン機（復讐のレクイエム）,BANDAI SPIRITS,機動戦士ガンダム 復讐のレクイエム,HG,1/144
 4573102667021,HG 1/144 ザクII ソラリ機（復讐のレクイエム）,BANDAI SPIRITS,機動戦士ガンダム 復讐のレクイエム,HG,1/144
 ,HG 1/144 ザクIII 量産型,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
-4573102591562,HG 1/144 ザクII（ガルマ専用機）,BANDAI SPIRITS,,HG,1/144
-4549660076001,HG 1/144 ザクI“旧ザク”（GUNDAM THUNDERBOLT Ver.）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102591562,HG 1/144 ザクII（ガルマ専用機）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4549660076001,HG 1/144 ザクI“旧ザク”（GUNDAM THUNDERBOLT Ver.）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4549660197645,HG 1/144 ザクI（キシリア部隊機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102577375,HG 1/144 ザクI（シャア・アズナブル機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102590268,HG 1/144 ザクI（デニム/スレンダー機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
@@ -1637,7 +1637,7 @@ jan,title,maker,series,grade,scale
 4573102604538,HG 1/144 シャア専用ザクII,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 シャア専用ザクII メタリックVer.,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102576569,HG 1/144 シャア専用ザクII 赤い彗星Ver.,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-4573102556066,HG 1/144 シャア専用ザクII（オリジン）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102556066,HG 1/144 シャア専用ザクII（オリジン）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102691903,HG 1/144 シャア専用ザク（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 ,HG 1/144 シャア専用高機動型ザクII,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102720184,HG 1/144 シャリア専用リック・ドム（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
@@ -1658,45 +1658,45 @@ jan,title,maker,series,grade,scale
 4573102628268,HG 1/144 ジェノアスII,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 ,HG 1/144 ジェノアスOカスタム,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4543112716262,HG 1/144 ジェノアスカスタム,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
-4573102558824,HG 1/144 ジムIII（アクシズ･ショックイメージカラー）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-4573102553522,HG 1/144 ジム・インターセプトカスタム,BANDAI SPIRITS,,HG,1/144
-4573102553522,HG 1/144 ジム・インターセプトカスタム（フェロウ・ブースター装備）,BANDAI SPIRITS,,HG,1/144
-4573102606570,HG 1/144 ジム・ガードカスタム,BANDAI SPIRITS,,HG,1/144
-4573102606570,HG 1/144 ジム・ガードカスタム（E-2ビーム・スプレーガン装備）,BANDAI SPIRITS,,HG,1/144
+4573102558824,HG 1/144 ジムIII（アクシズ･ショックイメージカラー）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
+4573102553522,HG 1/144 ジム・インターセプトカスタム,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102553522,HG 1/144 ジム・インターセプトカスタム（フェロウ・ブースター装備）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102606570,HG 1/144 ジム・ガードカスタム,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102606570,HG 1/144 ジム・ガードカスタム（E-2ビーム・スプレーガン装備）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4902425013015,HG 1/144 ジム・キャノン（ロケット・バズーカ装備）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4543112757692,HG 1/144 ジム・キャノン（空間突撃仕様）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
-4573102573957,HG 1/144 ジム・クゥエル,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ジム・スナイパーII ホワイト・ディンゴ隊仕様,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,HG,1/144
+4573102573957,HG 1/144 ジム・クゥエル,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,HG,1/144
+,HG 1/144 ジム・スナイパーII ホワイト・ディンゴ隊仕様,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4902425013398,HG 1/144 ジム・スナイパーカスタム,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4902425013398,HG 1/144 ジム・スナイパーカスタム（ミサイル・ランチャー装備）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 ,HG 1/144 ジム・スパルタン,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 ジム・スループ,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-,HG 1/144 ジム・ナイトシーカー,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-,HG 1/144 ジム・ナイトシーカーII,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
-4549660075998,HG 1/144 ジム（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+,HG 1/144 ジム・ナイトシーカー,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+,HG 1/144 ジム・ナイトシーカーII,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4549660075998,HG 1/144 ジム（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4543112851659,HG 1/144 ジム（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
-4573102657145,HG 1/144 ジム（ショルダー・キャノン装備/ミサイルポッド装備）,BANDAI SPIRITS,,HG,1/144
-4573102630933,HG 1/144 ジム（スレッガー搭乗機）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102657145,HG 1/144 ジム（ショルダー・キャノン装備/ミサイルポッド装備）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
+4573102630933,HG 1/144 ジム（スレッガー搭乗機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102630933,HG 1/144 ジム（モロッコ戦線仕様）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4543112948670,HG 1/144 ジャイオーン,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102577290,HG 1/144 ジャスティマ,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 ,HG 1/144 ジョニー・ライデン専用ゲルググ,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4543112453808,HG 1/144 ジン タイプ インサージェント,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4573102606464,HG 1/144 ジンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4543112568366,HG 1/144 ジンクスIII（アロウズ型）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4543112577214,HG 1/144 ジンクスIII（連邦軍型）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-,HG 1/144 ジンクスIV（指揮官機）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-,HG 1/144 ジンクスIV（量産機）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102606464,HG 1/144 ジンクス,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4543112568366,HG 1/144 ジンクスIII（アロウズ型）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4543112577214,HG 1/144 ジンクスIII（連邦軍型）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+,HG 1/144 ジンクスIV（指揮官機）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+,HG 1/144 ジンクスIV（量産機）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112340986,HG 1/144 ジンハイマニューバ,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102637079,HG 1/144 ジークルーネ,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 ,HG 1/144 ジーライン・スタンダードアーマー,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 ,HG 1/144 ジーライン・ライトアーマー,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
-,HG 1/144 スクランブルガンダム［プラフスキーパーティクルクリア］,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 スクランブルガンダム［プラフスキーパーティクルクリア］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102606501,HG 1/144 スサノオ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112615657,HG 1/144 スサノオ（トランザムモード）グロスインジェクションVer.,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102556035,HG 1/144 スターゲイザーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,HG,1/144
 4543112222435,HG 1/144 ストライクダガー,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4573102582690,HG 1/144 ストライクノワールガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102582690,HG 1/144 ストライクノワールガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,HG,1/144
 4543112341020,HG 1/144 ストライクフリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 ストライクフリーダムガンダム クリアカラーバージョン,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 ストライクフリーダムガンダム「セブン-イレブンカラー」,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
@@ -1704,12 +1704,12 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ストライクフリーダムガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4573102591425,HG 1/144 ストライクルージュ+I.W.S.P,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,HG 1/144 スレイヴ・レイス（パラシュート・パック仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
-4573102557285,HG 1/144 スーパーガンダム,BANDAI SPIRITS,,HG,1/144
+4573102557285,HG 1/144 スーパーガンダム,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4573102683427,HG 1/144 ズゴック（SEED FREEDOM Ver.）,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 4543112321329,HG 1/144 セイバーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 セイラ専用軽キャノン,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 ,HG 1/144 セカンドV,BANDAI SPIRITS,機動戦士Vガンダム,HG,1/144
-,HG 1/144 セブン-イレブン オリジナルクリアカラー6体セット「セブン-イレブンカラー」,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 セブン-イレブン オリジナルクリアカラー6体セット「セブン-イレブンカラー」,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 4573102592354,HG 1/144 セラフィムガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112569073,HG 1/144 セラヴィーガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 セラヴィーガンダム & セラフィムガンダム クリアカラーバージョン,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1720,11 +1720,11 @@ jan,title,maker,series,grade,scale
 4543112716248,HG 1/144 ゼダス,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4543112739070,HG 1/144 ゼダスR,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 ,HG 1/144 ゼータガンダム,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-4902425246666,HG 1/144 ゼータプラス（テスト機イメージカラー）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+4902425246666,HG 1/144 ゼータプラス（テスト機イメージカラー）,BANDAI SPIRITS,ガンダム・センチネル,HG,1/144
 4543112314352,HG 1/144 ソードインパルスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 ソードカラミティ改造キット,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4573102603692,HG 1/144 ダナジン,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-4573102603692,HG 1/144 ダナジン（紫カラー）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102603692,HG 1/144 ダナジン,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
+4573102603692,HG 1/144 ダナジン（紫カラー）,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 4573102577283,HG 1/144 ダハック,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102592347,HG 1/144 ダブルオーガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102579355,HG 1/144 ダブルオーガンダム セブンソード/G,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
@@ -1745,7 +1745,7 @@ jan,title,maker,series,grade,scale
 4543112581310,HG 1/144 ティエレンタオツー,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112544834,HG 1/144 ティエレン宇宙指揮官型,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102650214,HG 1/144 ティックバラン,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
-4573102657251,HG 1/144 ティフォエウスガンダム・キメラ,BANDAI SPIRITS,,HG,1/144
+4573102657251,HG 1/144 ティフォエウスガンダム・キメラ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4549660257479,HG 1/144 ティルトローターパック,BANDAI SPIRITS,ガンダムビルドダイバーズ,HG,1/144
 ,HG 1/144 ディキトゥス（光のカリスト専用機）,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
 ,HG 1/144 ディキトゥス（影のカリスト専用機）,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
@@ -1760,7 +1760,7 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 デスティニーガンダムSpecII［最終決戦イメージカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 4543112340979,HG 1/144 デスティニーガンダム（ハイネ専用機）［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 デスティニーガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-4573102662972,HG 1/144 デストロイガンダム,BANDAI SPIRITS,,HG,1/144
+4573102662972,HG 1/144 デストロイガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 デスビースト,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 ,HG 1/144 デスルター,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 ,HG 1/144 デミギャリソン,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
@@ -1768,7 +1768,7 @@ jan,title,maker,series,grade,scale
 4573102633576,HG 1/144 デミトレーナー用拡張パーツセット,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102633477,HG 1/144 デミトレーナー（チュチュ専用機）,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102653130,HG 1/144 デミバーディング,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
-4573102667007,HG 1/144 デュエルブリッツガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102667007,HG 1/144 デュエルブリッツガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 デルタガンダム弐号機,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 ,HG 1/144 デルタザイン,BANDAI SPIRITS,機動戦士ガンダム：銀灰の幻影,HG,1/144
 ,HG 1/144 トライエイジガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -1777,37 +1777,37 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 トーリスリッター,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 ,HG 1/144 ドアン専用ザク,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102661456,HG 1/144 ドムトルーパー,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-4573102590251,HG 1/144 ドム試作実験機,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102590251,HG 1/144 ドム試作実験機,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4573102590329,HG 1/144 ドラゴンガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4543112739353,HG 1/144 ドラド,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
-4573102568144,HG 1/144 ドレッドノートガンダム,BANDAI SPIRITS,,HG,1/144
+4573102568144,HG 1/144 ドレッドノートガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 ,HG 1/144 ド・ダイ改,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 ドートレス,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
 ,HG 1/144 ナラティブガンダム A装備［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
 ,HG 1/144 ナラティブガンダム C装備［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
 ,HG 1/144 ナラティブガンダム C装備［覚醒イメージカラー］,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
 ,HG 1/144 ナラティブガンダム用 B装備拡張セット,BANDAI SPIRITS,機動戦士ガンダムNT,HG,1/144
-,HG 1/144 ハイザック・カスタム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-4573102591432,HG 1/144 ハイペリオンガンダム,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ハイザック・カスタム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+4573102591432,HG 1/144 ハイペリオンガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
 ,HG 1/144 ハイングラ,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102651013,HG 1/144 ハインドリー,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102651129,HG 1/144 ハインドリーシュトルム,BANDAI SPIRITS,機動戦士ガンダム 水星の魔女,HG,1/144
 4573102725608,HG 1/144 ハンブラビ（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 ,HG 1/144 バイアラン［クリアカラー］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,HG 1/144 バウ GPBカラー&ザクI・スナイパータイプ GPBカラー,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
-4573102588227,HG 1/144 バウンド・ドック（ゲーツ・キャパ専用機）,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
+4573102588227,HG 1/144 バウンド・ドック（ゲーツ・キャパ専用機）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4543112728210,HG 1/144 バクト,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
 ,HG 1/144 バルギル,BANDAI SPIRITS,機動戦士ムーンガンダム,HG,1/144
 ,HG 1/144 バルバトス 第6形態 クリアカラーVer.,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-,HG 1/144 バーザム レジオン鹵獲仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 バーザム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 バーザム レジオン鹵獲仕様（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 バーザム（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,HG 1/144 バーザム［クリアカラー］,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4573102557506,HG 1/144 パーフェクトストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4543112599278,HG 1/144 ヒリング・ケア専用 ガラッゾ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-4543112670731,HG 1/144 ビギニング30ガンダム,BANDAI SPIRITS,,HG,1/144
+4543112670731,HG 1/144 ビギニング30ガンダム,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 ,HG 1/144 ビギニング30ガンダム GPB-Jカラー クリアIFS Ver.+アクションベース3 レッド,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
-4543112728241,HG 1/144 ビギニングDガンダム,BANDAI SPIRITS,,HG,1/144
-4543112728258,HG 1/144 ビギニングJガンダム,BANDAI SPIRITS,,HG,1/144
+4543112728241,HG 1/144 ビギニングDガンダム,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
+4543112728258,HG 1/144 ビギニングJガンダム,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 4543112652966,HG 1/144 ビギニングガンダム,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 ,HG 1/144 ビルドアカツキガンダム（川口克己プロデュース）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ビルドストライクガンダム ソリッドクリア,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -1817,7 +1817,7 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ビルドバーニングガンダム ソリッドクリア,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ピクシー（フレッド・リーバー機）,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4573102628282,HG 1/144 ファルシア,BANDAI SPIRITS,機動戦士ガンダムAGE,HG,1/144
-4573102553416,HG 1/144 ファントムガンダム,BANDAI SPIRITS,,HG,1/144
+4573102553416,HG 1/144 ファントムガンダム,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,HG,1/144
 4543112667922,HG 1/144 フォーエバーガンダム,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 ,HG 1/144 フォーエバーガンダム GPB-Dカラー ミシマ・サキ Ver.+アクションベース3 ブルー,BANDAI SPIRITS,模型戦士ガンプラビルダーズ ビギニングG,HG,1/144
 4573102579164,HG 1/144 フォースインパルスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
@@ -1827,29 +1827,29 @@ jan,title,maker,series,grade,scale
 4543112851642,HG 1/144 フルアーマーガンダム,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4543112851642,HG 1/144 フルアーマーガンダム（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4573102631374,HG 1/144 フルアーマー・ガンダム（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
-,HG 1/144 フルドドII 拡張セット（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 フルドドII 拡張セット（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4573102674142,HG 1/144 ブラックナイトスコードカルラ,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 4573102662958,HG 1/144 ブラックナイトスコードシヴァ,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ブラックナイトスコードルドラ リデラード機&ダニエル機&リュー機 セット,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 4573102663054,HG 1/144 ブラックナイトスコードルドラ（グリフィン・アルバレスト専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ブラックライダー,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
-4543112459381,HG 1/144 ブルデュエルガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4543112459381,HG 1/144 ブルデュエルガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,HG,1/144
 ,HG 1/144 ブルーディスティニー2号機 オメガカラー,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,HG,1/144
 ,HG 1/144 ブルーディスティニー2号機“EXAM”［メタリックグロスインジェクション］,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,HG,1/144
 ,HG 1/144 ブルーディスティニー3号機“EXAM”［メタリックグロスインジェクション］,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,HG,1/144
-4573102620279,HG 1/144 ブレイジングガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102620279,HG 1/144 ブレイジングガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4543112506634,HG 1/144 ブレイズザクファントム（ディアッカ・エルスマン専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4543112321336,HG 1/144 ブレイズザクファントム（レイ・ザ・バレル専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4573102622204,HG 1/144 ブレイヴ一般用試験機,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102558794,HG 1/144 ブレイヴ指揮官用試験機,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4573102582935,HG 1/144 プチッガイ きゃらっがい サラ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4549660257592,HG 1/144 プトレマイオスアームズ,BANDAI SPIRITS,ガンダムビルドダイバーズ,HG,1/144
-4573102657213,HG 1/144 プルタインガンダム,BANDAI SPIRITS,,HG,1/144
+4573102657213,HG 1/144 プルタインガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 プルーマ クリュセ侵攻セット,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102577337,HG 1/144 プロトタイプグフ（戦術実証機）,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
 4543112249173,HG 1/144 プロヴィデンスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-,HG 1/144 ヘビーガンダム,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 ヘビーガンダム（ロールアウトカラー）,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ヘビーガンダム,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
+,HG 1/144 ヘビーガンダム（ロールアウトカラー）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 4573102554505,HG 1/144 ヘルムヴィーゲ・リンカー,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 ,HG 1/144 ベアッガイIII「セブン-イレブンカラー」,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102662880,HG 1/144 ベアッガイオハナ & アロハロ セット,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -1862,8 +1862,8 @@ jan,title,maker,series,grade,scale
 ,HG 1/144 ペイルライダー（空間戦仕様）[クリアカラー],BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 ,HG 1/144 ペーネロペー［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
 ,HG 1/144 ペーネロペー［クリアカラー］初回生産限定パッケージ,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
-,HG 1/144 ホビー・ハイザック（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-,HG 1/144 ホワイトライダー,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+,HG 1/144 ホビー・ハイザック（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
+,HG 1/144 ホワイトライダー,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4573102674319,HG 1/144 ボリノーク･サマーン,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4573102663849,HG 1/144 マイティーストライクフリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 マイティーストライクフリーダムガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
@@ -1884,7 +1884,7 @@ jan,title,maker,series,grade,scale
 4573102568090,HG 1/144 ミーティアユニット+フリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 4573102674135,HG 1/144 ムラサメ改,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 4543112395955,HG 1/144 ムラサメ（アンドリュー・バルトフェルド専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-,HG 1/144 ムーンガンダム［クリアカラー］,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 ムーンガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ムーンガンダム,HG,1/144
 4543112267931,HG 1/144 メガ・バズーカ・ランチャー（コンロイ機用）,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 4573102595461,HG 1/144 メッサーF01型,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
 ,HG 1/144 メッサーF01型［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HG,1/144
@@ -1914,20 +1914,20 @@ jan,title,maker,series,grade,scale
 4573102662842,HG 1/144 ライジングフリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ライジングフリーダムガンダム ソリッドクリア,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ライジングフリーダムガンダム［リサーキュレーションカラー/ネオンイエロー］,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
-4573102671714,HG 1/144 ライトニングバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102671714,HG 1/144 ライトニングバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HG,1/144
 ,HG 1/144 ライトライナー,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102606556,HG 1/144 ラファエルガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 ラファエルガンダム クリアカラーVer.,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4902425069487,HG 1/144 リゲルグ（ユニコーンVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 4573102692528,HG 1/144 リック・ディアス,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 4573102692528,HG 1/144 リック・ディアス（クワトロ・バジーナ機）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
-4573102688682,HG 1/144 リック・ドム ガイア機/オルテガ機（GQ）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
+4573102688682,HG 1/144 リック・ドム ガイア機/オルテガ機（GQ）,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4573102579348,HG 1/144 リボーンズガンダム,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 4543112615664,HG 1/144 リボーンズガンダム（トランザムモード）グロスインジェクションVer.,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,HG 1/144 リーオー（フルウェポンセット）,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4549660257585,HG 1/144 リーオー（宇宙仕様）,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 リーオー（飛行ユニット仕様）,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
-,HG 1/144 リーベン・ヴォルフ（A.O.Z RE-BOOT版）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,HG 1/144 リーベン・ヴォルフ（A.O.Z RE-BOOT版）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 4543112204608,HG 1/144 レイダーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,HG 1/144 レオス,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 4543112531520,HG 1/144 レオン,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
@@ -1937,10 +1937,10 @@ jan,title,maker,series,grade,scale
 4573102557186,HG 1/144 レジェンドガンダム（OLD）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
 ,HG 1/144 レッドライダー,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4910124011188,HG 1/144 ロング・ライフル,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
-,HG 1/144 ロードアストレイΩ,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
+,HG 1/144 ロードアストレイΩ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 ヴァイエイト & メリクリウス,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
 ,HG 1/144 ヴァイエイト・シュイヴァン & メリクリウス・シュイヴァン,BANDAI SPIRITS,新機動戦記ガンダムW,HG,1/144
-4543112450746,HG 1/144 ヴェルデバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4543112450746,HG 1/144 ヴェルデバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,HG,1/144
 4543112943750,HG 1/144 宇宙用ジャハナム（クリム・ニック専用機）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4543112948489,HG 1/144 宇宙用ジャハナム（量産機）,BANDAI SPIRITS,ガンダム Gのレコンギスタ,HG,1/144
 4573102557254,HG 1/144 局地型ガンダム,BANDAI SPIRITS,機動戦士ガンダム THE ORIGIN,HG,1/144
@@ -1956,23 +1956,23 @@ jan,title,maker,series,grade,scale
 4573102638304,HG 1/144 百里,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102638311,HG 1/144 百錬,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
 4573102637963,HG 1/144 百錬（アミダ機）,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4573102657121,HG 1/144 神バーニングガンダム,BANDAI SPIRITS,,HG,1/144
+4573102657121,HG 1/144 神バーニングガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HG 1/144 緊急脱出ポッド[プリムローズ],BANDAI SPIRITS,機動武闘伝Gガンダム,HG,1/144
 4573102685698,HG 1/144 赤いガンダム,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
-,HG 1/144 赤い三巨星チームセット,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 赤い三巨星チームセット,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4573102685667,HG 1/144 軍警ザク,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4573102685933,HG 1/144 軽キャノン,BANDAI SPIRITS,機動戦士Gundam GQuuuuuuX,HG,1/144
 4573102638373,HG 1/144 辟邪,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4573102685018,HG 1/144 量産型ザク+ビッグ・ガン（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+4573102685018,HG 1/144 量産型ザク+ビッグ・ガン（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4543112836625,HG 1/144 量産型ザク+ビッグ・ガン（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4543112865335,HG 1/144 量産型ザク（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
-,HG 1/144 量産型リコ専用ザク,BANDAI SPIRITS,,HG,1/144
-,HG 1/144 量産型ルカ専用ザク,BANDAI SPIRITS,,HG,1/144
+,HG 1/144 量産型リコ専用ザク,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+,HG 1/144 量産型ルカ専用ザク,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,HG 1/144 鉄華団コンプリートセット,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,HG,1/144
-4549660156413,HG 1/144 陸戦型ガンダムS型（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HG,1/144
+4549660156413,HG 1/144 陸戦型ガンダムS型（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4543112599452,HG 1/144 陸戦型ガンダム（パラシュート・パック仕様）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HG,1/144
 4543112599452,HG 1/144 陸戦型ガンダム（市街地戦仕様）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HG,1/144
-4573102557575,HG 1/144 陸戦型ジム（スレイヴ・レイス隊仕様）（パラシュート・パック仕様）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HG,1/144
+4573102557575,HG 1/144 陸戦型ジム（スレイヴ・レイス隊仕様）（パラシュート・パック仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝,HG,1/144
 4543112851871,HG 1/144 高機動型ザク “サイコ・ザク”（ガンダムサンダーボルト版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 ,HG 1/144 高機動型ザク 地上用（ウォルド機）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
 ,HG 1/144 高機動型ザク 地上用（エグバ機）,BANDAI SPIRITS,機動戦士ガンダムMSV,HG,1/144
@@ -1984,14 +1984,14 @@ jan,title,maker,series,grade,scale
 4573102631381,HG 1/144 高機動型ザク“サイコ・ザク”（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,HG,1/144
 4543112594501,HG RX-78-2 ガンダム Ver.G30th「セブン-イレブンカラー」,BANDAI SPIRITS,機動戦士ガンダム,HG,
 4543112594501,HG RX-78-2ガンダムVer.G30th プレミアムゴールドVer.,BANDAI SPIRITS,機動戦士ガンダム,HG,
-,HG ガンダムTR-1［ヘイズル改］イカロス・ユニット装備（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,機動戦士Zガンダム,HG,
-,HG ガンダムベース限定 TOLRO-800 -トロハチ-,BANDAI SPIRITS,機動戦士ガンダム00,HG,
-,HG ガンダムベース限定 ドラケンE,BANDAI SPIRITS,,HG,
-,HG ガンダムベース限定 メッド,BANDAI SPIRITS,,HG,
+,HG ガンダムTR-1［ヘイズル改］イカロス・ユニット装備（ADVANCE OF Z ティターンズの旗のもとに）,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,
+,HG ガンダムベース限定 TOLRO-800 -トロハチ-,BANDAI SPIRITS,機動戦士ガンダムUC,HG,
+,HG ガンダムベース限定 ドラケンE,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,HG,
+,HG ガンダムベース限定 メッド,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,
 ,HG ガンダムベース限定 モビルドールメイ[ガンダムベースカラー],BANDAI SPIRITS,ガンダムビルドシリーズ,HG,
 4543112506641,HG グフイグナイテッド（イザーク・ジュール専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,
 4543112382566,HG グフイグナイテッド（量産機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,
-4543112340986,HG ジンハイマニューバ2型,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,
+4543112340986,HG ジンハイマニューバ2型,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,
 ,HG ダブルオークアンタ対応 GNソードⅣフルセイバーデザイナーズマーキングシール,BANDAI SPIRITS,機動戦士ガンダム00,HG,
 4549660303626,HG マシンライダー,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,
 4543112419095,HG ムラサメ（量産機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,
@@ -2008,22 +2008,22 @@ jan,title,maker,series,grade,scale
 4573102635235,HGAW 1/144 ガンダムエアマスター,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
 4573102591661,HGAW 1/144 ガンダムダブルエックス,BANDAI SPIRITS,機動新世紀ガンダムX,HG,1/144
 4573102557063,HGBD 1/144 GBN-ベースガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102553362,HGBD 1/144 インパルスガンダムアルク,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
-4573102553379,HGBD 1/144 インパルスガンダムランシエ,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HG,1/144
+4573102553362,HGBD 1/144 インパルスガンダムアルク,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+4573102553379,HGBD 1/144 インパルスガンダムランシエ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102592378,HGBD 1/144 ガンダムAGEIIマグナム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102555854,HGBD 1/144 ガンダムAGEIIマグナムSVver.,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4549660304524,HGBD 1/144 ガンダムアストレイノーネイム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,HG,1/144
+4549660304524,HGBD 1/144 ガンダムアストレイノーネイム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102555762,HGBD 1/144 ガンダムシャイニングブレイク,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4549660303565,HGBD 1/144 ガンダムジーエンアルトロン,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102595676,HGBD 1/144 ガンダムダブルオースカイ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-4573102553591,HGBD 1/144 ガンダムダブルオースカイHWS（トランザムインフィニティモード）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-4549660308362,HGBD 1/144 ガンダムダブルオースカイ（ハイヤーザンスカイフェイズ）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-,HGBD 1/144 ガンダムダブルオースカイ［ダイブイントゥディメンションクリア］,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102595676,HGBD 1/144 ガンダムダブルオースカイ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+4573102553591,HGBD 1/144 ガンダムダブルオースカイHWS（トランザムインフィニティモード）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+4549660308362,HGBD 1/144 ガンダムダブルオースカイ（ハイヤーザンスカイフェイズ）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
+,HGBD 1/144 ガンダムダブルオースカイ［ダイブイントゥディメンションクリア］,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102672186,HGBD 1/144 ガンダムダブルオーダイバー,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102595669,HGBD 1/144 ガンダムダブルオーダイバーエース,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBD 1/144 ガンダムベース限定 ガンダムダブルオーダイバー[トランザムクリア],BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102553416,HGBD 1/144 ガンダムラヴファントム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4549660257493,HGBD 1/144 セラヴィーガンダムシェヘラザード,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4549660257493,HGBD 1/144 セラヴィーガンダムシェヘラザード,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBD 1/144 ビルドガンマガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102582201,HGBD:R 1/144 ν-ジオンガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102595423,HGBD:R 1/144 アルスアースリィガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2035,7 +2035,7 @@ jan,title,maker,series,grade,scale
 4573102595430,HGBD:R 1/144 ガンダムイージスナイト,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102582034,HGBD:R 1/144 ガンダムジャスティスナイト,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102583055,HGBD:R 1/144 ガンダムゼルトザーム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102607584,HGBD:R 1/144 ガンダムダブルオースカイメビウス,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102607584,HGBD:R 1/144 ガンダムダブルオースカイメビウス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102589187,HGBD:R 1/144 ガンダムテルティウム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102612489,HGBD:R 1/144 コアガンダムII（G-3カラー）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102612496,HGBD:R 1/144 コアガンダムII（ティターンズカラー）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2043,7 +2043,7 @@ jan,title,maker,series,grade,scale
 4573102583017,HGBD:R 1/144 コアガンダム（リアルタイプカラー）&マーズフォーユニット,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102590022,HGBD:R 1/144 ジュピターヴガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102592231,HGBD:R 1/144 ユーラヴェンガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102607447,HGBD:R 1/144 リライジングガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+4573102607447,HGBD:R 1/144 リライジングガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBF 1/144 A-Zガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBF 1/144 Hi-νガンダムインフラックス,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102554383,HGBF 1/144 Hi-νガンダムヴレイブ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2059,10 +2059,10 @@ jan,title,maker,series,grade,scale
 4573102587862,HGBF 1/144 ガンダムX魔王,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102603722,HGBF 1/144 ガンダムアメイジングエクシア,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4543112948724,HGBF 1/144 ガンダムアメイジングレッドウォーリア,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102587916,HGBF 1/144 ガンダムエクシアダークマター,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102587916,HGBF 1/144 ガンダムエクシアダークマター,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102582522,HGBF 1/144 ガンダムシュバルツリッター,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4543112967039,HGBF 1/144 ガンダムジエンド,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102595645,HGBF 1/144 ガンダムダブルオーシアクアンタ,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102595645,HGBF 1/144 ガンダムダブルオーシアクアンタ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102587978,HGBF 1/144 ガンダムトライオン3,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBF 1/144 ガンダムドライオンIII（ドライ）,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102595638,HGBF 1/144 ガンダムフェニーチェリナーシタ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2072,7 +2072,7 @@ jan,title,maker,series,grade,scale
 4543112967183,HGBF 1/144 ガンダムレオパルド・ダ・ヴィンチ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4543112895103,HGBF 1/144 クロスボーンガンダム魔王,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102577207,HGBF 1/144 クロスボーン・ガンダムX1フルクロス TYPE.GBFT,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-4573102582539,HGBF 1/144 ケルディムガンダムサーガ TYPE.GBF,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
+4573102582539,HGBF 1/144 ケルディムガンダムサーガ TYPE.GBF,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4549660076056,HGBF 1/144 スクランブルガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102588029,HGBF 1/144 スターバーニングガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 ,HGBF 1/144 スタービルドストライクガンダム Ver.RGシステム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2083,7 +2083,7 @@ jan,title,maker,series,grade,scale
 ,HGBF 1/144 トライバーニングガンダム PPクリアVer.,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102554413,HGBF 1/144 トランジェントガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102554437,HGBF 1/144 トランジェントガンダムグレイシャー,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
-,HGBF 1/144 トールストライクガンダムグリッター,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
+,HGBF 1/144 トールストライクガンダムグリッター,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4543112851475,HGBF 1/144 ビルドガンダムMK-II,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102577184,HGBF 1/144 ビルドストライクガンダム フルパッケージ,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
 4573102603739,HGBF 1/144 ビルドバーニングガンダム,BANDAI SPIRITS,ガンダムビルドシリーズ,HG,1/144
@@ -2104,12 +2104,12 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 νガンダム［クリアカラー］初回生産限定パッケージ,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
 4573102591425,RG 1/144 ストライクルージュ+HG 1/144 I.W.S.P.,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,Realistic Model Series 1/144スケール HGシリーズ用 機動戦士ガンダム00 [ダブルオー] プトレマイオス コンテナ（RENEWAL EDITION）,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
-,Realistic Model Series 機動戦士Zガンダム 1/144 HG用 アーガマ カタパルトデッキ（40th Anniversary Edition）,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
+,Realistic Model Series 機動戦士Zガンダム 1/144 HG用 アーガマ カタパルトデッキ（40th Anniversary Edition）,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
 ,Realistic Model Series 機動戦士ガンダムSEED 1/144 HGシリーズ用 アークエンジェルカタパルトデッキ,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,Realistic Model Series 機動戦士ガンダムSEED（1/144HGシリーズ用）Gストラクチャー【GS04M】アークエンジェル艦橋（マテリアルカラーエディション）,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,Realistic Model Series 機動戦士ガンダムSEED（1/144HGシリーズ用）Gストラクチャー【GS04】アークエンジェル艦橋,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
 ,Realistic Model Series 機動戦士ガンダムSEED（1/144HGシリーズ用）Gストラクチャー【GS05】アークエンジェル格納庫,BANDAI SPIRITS,機動戦士ガンダムSEED,HG,1/144
-,Realistic Model Series 機動戦士ガンダムΖΖ（1/144 HGシリーズ用 ）ネェル・アーガマカタパルトデッキ,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
+,Realistic Model Series 機動戦士ガンダムΖΖ（1/144 HGシリーズ用 ）ネェル・アーガマカタパルトデッキ,BANDAI SPIRITS,機動戦士ガンダムZZ,HG,1/144
 ,Realistic Model Series 機動戦士ガンダム（1/144HGシリーズ用）Gストラクチャー【GS01】ジャブローに散る!,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,Realistic Model Series 機動戦士ガンダム（1/144HGシリーズ用）Gストラクチャー【GS01】ジャブローに散る!（マテリアルカラーエディション）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,Realistic Model Series 機動戦士ガンダム（1/144HGシリーズ用）Gストラクチャー【GS02】ニューヤーク市廃墟（マテリアルカラーエディション）,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
@@ -2125,7 +2125,7 @@ jan,title,maker,series,grade,scale
 4573102574893,ガンダムデカール No.28 1/144 HG ジオン軍MS用1,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 4573102574978,ガンダムデカール No.29 1/144 HG ジオン軍MS用2,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 4573102611390,ガンダムデカール No.30 1/144 UC 地球連邦軍MS用1,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
-,ガンダムデカール No.35 HG 1/144 アドバンス オブ ゼータ シリーズ用,BANDAI SPIRITS,機動戦士Zガンダム,HG,1/144
+,ガンダムデカール No.35 HG 1/144 アドバンス オブ ゼータ シリーズ用,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,HG,1/144
 ,ガンダムデカール No.37 HG 1/144 地球連邦軍MS2,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 4573102611406,ガンダムデカール No.38 HG 1/144 ジオン軍MS用3,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 4573102611413,ガンダムデカール No.39 HG 1/144 ジオン軍MS用4,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
@@ -2138,7 +2138,7 @@ jan,title,maker,series,grade,scale
 4543112667991,ガンダムデカール No.85 HG 1/144 シナンジュ用,BANDAI SPIRITS,機動戦士ガンダムUC,HG,1/144
 4543112668004,ガンダムデカール No.86 HG 1/144 ダブルオークアンタ用,BANDAI SPIRITS,機動戦士ガンダム00,HG,1/144
 ,ガンダムデカール ガンダムベース限定 HG 1/144 ユニバーサルセンチュリーエンブレムセット 1,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
-,ガンダムベース限定 HG 1/144 アザーセンチュリーズエンブレムセット1,BANDAI SPIRITS,,HG,1/144
+,ガンダムベース限定 HG 1/144 アザーセンチュリーズエンブレムセット1,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,HG,1/144
 ,ガンダムベース限定 ベストメカコレクション 1/144 RX-78-2 ガンダム（REVIVAL Ver.）［ガンダムベースカラー］,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 4573102575159,ガンダリウム合金モデル 1/144 RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,HG,1/144
 ,ソフビ 1/144 ダミーバルーン（νガンダム搭載型）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HG,1/144
@@ -2153,7 +2153,7 @@ jan,title,maker,series,grade,scale
 ,HGCE 1/144 ストライクフリーダムガンダム 光の翼DXエディション,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
 4573102591678,HGCE 1/144 ストライクルージュ,BANDAI SPIRITS,機動戦士ガンダムSEED,HGCE,1/144
 ,HGCE 1/144 ソードインパルスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
-4573102615466,HGCE 1/144 ダガーL,BANDAI SPIRITS,機動戦士ガンダムSEED,HGCE,1/144
+4573102615466,HGCE 1/144 ダガーL,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
 4573102577931,HGCE 1/144 デスティニーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
 4573102577931,HGCE 1/144 デスティニーガンダム（ハイネ専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
 4573102592415,HGCE 1/144 フォースインパルスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,HGCE,1/144
@@ -2255,7 +2255,7 @@ jan,title,maker,series,grade,scale
 4543112769497,HGUC 1/144 RX-93 νガンダム Ver.GFT,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HGUC,1/144
 4543112871237,HGUC 1/144 RX-93 νガンダム「セブン-イレブンカラー」,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HGUC,1/144
 4573102557162,HGUC 1/144 R・ジャジャ,BANDAI SPIRITS,機動戦士ガンダムZZ,HGUC,1/144
-4573102577511,HGUC 1/144 V2アサルトバスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,HGUC,1/144
+4573102577511,HGUC 1/144 V2アサルトバスターガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
 4573102582676,HGUC 1/144 V2ガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
 4543112944870,HGUC 1/144 V2ガンダム用拡張エフェクトユニット”光の翼”,BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
 4543112948748,HGUC 1/144 Vダッシュガンダム,BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
@@ -2272,7 +2272,7 @@ jan,title,maker,series,grade,scale
 4573102595690,HGUC 1/144 アッガイ,BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4543112851925,HGUC 1/144 アッガイ「セブン-イレブンカラー」,BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4573102607812,HGUC 1/144 アッシマー,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
-4573102607812,HGUC 1/144 アッシマー（グリーンダイバーズVer.）,BANDAI SPIRITS,ガンダムビルドシリーズ,HGUC,1/144
+4573102607812,HGUC 1/144 アッシマー（グリーンダイバーズVer.）,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102557438,HGUC 1/144 アンクシャ,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102574060,HGUC 1/144 イフリート,BANDAI SPIRITS,機動戦士ガンダム外伝,HGUC,1/144
 4573102574060,HGUC 1/144 イフリート・シュナイド,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
@@ -2384,13 +2384,13 @@ jan,title,maker,series,grade,scale
 4543112752086,HGUC 1/144 ジムII デザートカラーVer.,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102558824,HGUC 1/144 ジムIII,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102558824,HGUC 1/144 ジムIII（ユニコーンデザートカラーVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
-4549660027577,HGUC 1/144 ジムII・セミストライカー,BANDAI SPIRITS,ガンダムビルドシリーズ,HGUC,1/144
+4549660027577,HGUC 1/144 ジムII・セミストライカー,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102582669,HGUC 1/144 ジムII（エゥーゴカラーVer.）,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102574008,HGUC 1/144 ジム・カスタム,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,HGUC,1/144
 4573102618214,HGUC 1/144 ジム・キャノンII,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,HGUC,1/144
 4573102557292,HGUC 1/144 ジム・コマンド,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,HGUC,1/144
 4573102557292,HGUC 1/144 ジム・コマンド（宇宙仕様）,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,HGUC,1/144
-4573102607829,HGUC 1/144 ジム・ストライカー,BANDAI SPIRITS,ガンダムビルドシリーズ,HGUC,1/144
+4573102607829,HGUC 1/144 ジム・ストライカー,BANDAI SPIRITS,機動戦士ガンダム外伝,HGUC,1/144
 4573102592491,HGUC 1/144 ジム・スナイパー,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,HGUC,1/144
 4573102592491,HGUC 1/144 ジム・スナイパーII,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,HGUC,1/144
 ,HGUC 1/144 ジム・スナイパーII（ホワイト・ディンゴ隊仕様） (2012),BANDAI SPIRITS,機動戦士ガンダム外伝,HGUC,1/144
@@ -2486,13 +2486,13 @@ jan,title,maker,series,grade,scale
 4543112267931,HGUC 1/144 メガ・バズーカ・ランチャー,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102631442,HGUC 1/144 メタス,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102595461,HGUC 1/144 メッサーF01型 (2020),BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HGUC,1/144
-4573102558855,HGUC 1/144 メッサーラ,BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HGUC,1/144
+4573102558855,HGUC 1/144 メッサーラ,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 4573102587763,HGUC 1/144 ヤクト・ドーガ（ギュネイ・ガス専用機）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HGUC,1/144
 4573102587770,HGUC 1/144 ヤクト・ドーガ（クェス・エア専用機）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,HGUC,1/144
 4543112699046,HGUC 1/144 ユニコーンガンダム デストロイモード NT-DパールクリアVer.,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102557346,HGUC 1/144 ユニコーンガンダム デストロイモード チタニウムフィニッシュ,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4543112699039,HGUC 1/144 ユニコーンガンダム ユニコーンモード パールクリアVer.,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
-4543112934925,HGUC 1/144 ユニコーンガンダム1号機&2号機 Ver.GFT［ストライクス オダイバセット］,BANDAI SPIRITS,機動戦士ガンダムSEED,HGUC,1/144
+4543112934925,HGUC 1/144 ユニコーンガンダム1号機&2号機 Ver.GFT［ストライクス オダイバセット］,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102587800,HGUC 1/144 ユニコーンガンダム2号機 バンシィ・ノルン（デストロイモード）,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102587800,HGUC 1/144 ユニコーンガンダム2号機 バンシィ・ノルン（デストロイモード）グリーンフレーム チタニウムフィニッシュVer.,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
 4573102558831,HGUC 1/144 ユニコーンガンダム2号機 バンシィ・ノルン（ユニコーンモード）,BANDAI SPIRITS,機動戦士ガンダムUC,HGUC,1/144
@@ -2538,8 +2538,8 @@ jan,title,maker,series,grade,scale
 ,Realistic Model Series 1/144スケール HGUCシリーズ用 ホワイトベースカタパルトデッキ,BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4535123829543,Realistic Model Series 機動戦士Zガンダム 1/144 HGUC用 アーガマ カタパルトデッキ,BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,Realistic Model Series 機動戦士ガンダム 1/144 HGUC用 ホワイトベース カタパルトデッキ Renewal edition,BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
-,V2アサルトバスターガンダム (2023),BANDAI SPIRITS,機動戦士ガンダムSEED,HGUC,1/144
-,V2アサルトバスターガンダム クリアカラー&メッキVer. (2015),BANDAI SPIRITS,機動戦士ガンダムSEED,HGUC,1/144
+,V2アサルトバスターガンダム (2023),BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
+,V2アサルトバスターガンダム クリアカラー&メッキVer. (2015),BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
 4549660013075,Vダッシュガンダム クリアカラーVer. (2015),BANDAI SPIRITS,機動戦士Vガンダム,HGUC,1/144
 4543112603623,V作戦セット クリアカラーバージョン (2009),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 ,Ξガンダム 劇場公開記念パッケージ (2026),BANDAI SPIRITS,機動戦士ガンダム 閃光のハサウェイ,HGUC,1/144
@@ -2578,7 +2578,7 @@ jan,title,maker,series,grade,scale
 ,ガンダム チタニウムフィニッシュ仕様 (2020),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4573102578037,ガンダム ドラゴンズ バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4573102578082,ガンダム バファローズ バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
-,ガンダム ファイターズ バージョン (2019),BANDAI SPIRITS,ガンダムビルドシリーズ,HGUC,1/144
+,ガンダム ファイターズ バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 4573102578020,ガンダム ベイスターズ バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 ,ガンダム ホークス バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
 ,ガンダム マリーンズ バージョン (2019),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
@@ -2641,7 +2641,7 @@ jan,title,maker,series,grade,scale
 ,ゼータガンダム Ver. HIROKO MORIGUCHI (2021),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,ゼータガンダム エクストラフィニッシュバージョン (2005),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,ゼータガンダム クリアカラーバージョン (2010),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
-,ゼータガンダム ファイターズ バージョン (2019),BANDAI SPIRITS,ガンダムビルドシリーズ,HGUC,1/144
+,ゼータガンダム ファイターズ バージョン (2019),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,ゼータガンダム 劇場限定版クリアカラーバージョン (2006),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,ゼータガンダム（ブルーメッキバージョン） (2009),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,ゼータプラス（テスト機イメージカラー） (2014),BANDAI SPIRITS,ガンダム・センチネル,HGUC,1/144
@@ -2691,8 +2691,6 @@ jan,title,maker,series,grade,scale
 ,劇場版公開記念パッケージ デスティニーガンダムSpecII［クリアカラー］ (2024),BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HGUC,1/144
 ,劇場版公開記念パッケージ ライジングフリーダムガンダム［クリアカラー］ (2024),BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HGUC,1/144
 ,星街すいせいコラボガンプラセット（RX-78-2 ガンダム & ザクII ＆ コラボマーキングシール） (2026),BANDAI SPIRITS,機動戦士ガンダム,HGUC,1/144
-,機動戦士ガンダム0083 STARDUST MEMORY,BANDAI SPIRITS,機動戦士ガンダム00,HGUC,1/144
-,機動戦士ガンダムSEED FREEDOM,BANDAI SPIRITS,機動戦士ガンダムSEED FREEDOM,HGUC,1/144
 ,百式 バンダイミュージアム限定特別カラーバージョン (2004),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,百式 劇場限定版クリアカラーバージョン (2005),BANDAI SPIRITS,機動戦士Zガンダム,HGUC,1/144
 ,量産型ザク（セモベンテ隊仕様） (2004),BANDAI SPIRITS,機動戦士ガンダム MS IGLOO,HGUC,1/144
@@ -2708,11 +2706,11 @@ jan,title,maker,series,grade,scale
 ,MG 1/100 Concept-X 6-1-2 ターンX (2014),BANDAI SPIRITS,∀ガンダム,MG,1/100
 4573102567574,MG 1/100 Ex-Sガンダム/Sガンダム,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
 4573102567574,MG 1/100 Ex-Sガンダム/Sガンダム（タスクフォースα Ver.）,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
-4573102686084,MG 1/100 F80 ガンレイド,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102686084,MG 1/100 F80 ガンレイド,BANDAI SPIRITS,機動戦士ガンダムF90,MG,1/100
 4573102672643,MG 1/100 F90IIIY クラスターガンダム,BANDAI SPIRITS,機動戦士ガンダムF91,MG,1/100
 ,MG 1/100 F90IIIY クラスターガンダム用 ミッションパック Xタイプ,BANDAI SPIRITS,機動戦士ガンダムF91,MG,1/100
 4902425771670,MG 1/100 FA-010S フルアーマーZZガンダム,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
-4549660017776,MG 1/100 FA-78-2 ヘビー・ガンダム,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4549660017776,MG 1/100 FA-78-2 ヘビー・ガンダム,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4549660018896,MG 1/100 FA-93-ν2HWS Hi-νガンダム H.W.S. Ver.Ka メカニカルクリア,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4573102588807,MG 1/100 FAZZ Ver.Ka,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
 4543112785503,MG 1/100 GAT-X207 ブリッツガンダム ミラージュコロイド（クリアーVer.）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
@@ -2742,7 +2740,7 @@ jan,title,maker,series,grade,scale
 ,MG 1/100 MS-06F/Jザク2コーティングV,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112943088,MG 1/100 MS-06FS ガルマ・ザビ専用ザクII,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112590558,MG 1/100 MS-06J ザク Ver.2.0 ホワイトオーガー,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
-4543112590558,MG 1/100 MS-06J ザクII（重力戦線イメージカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4543112590558,MG 1/100 MS-06J ザクII（重力戦線イメージカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム MS IGLOO,MG,1/100
 4543112506818,MG 1/100 MS-06J 量産型ザク Ver.2.0,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4902425725741,MG 1/100 MS-06R ザクII（黒い三連星）,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4549660195801,MG 1/100 MS-06R-1 ブレニフ・オグス専用ザクII,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
@@ -2769,13 +2767,13 @@ jan,title,maker,series,grade,scale
 4902425612188,MG 1/100 MS-07B3 グフカスタム,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
 4573102615756,MG 1/100 MS-07B3 グフカスタム（重力戦線イメージカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
 4902425725765,MG 1/100 MS-09 ドム,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4902425725765,MG 1/100 MS-09 ドム（重力戦線イメージカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4902425725765,MG 1/100 MS-09 ドム（重力戦線イメージカラーVer.）,BANDAI SPIRITS,機動戦士ガンダム MS IGLOO,MG,1/100
 4543112956897,MG 1/100 MS-09R ドズル・ザビ専用リック・ドム,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4902425744407,MG 1/100 MS-09R リックドム,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112164025,MG 1/100 MS-09RS シャア専用リックドム,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4902425718828,MG 1/100 MS-14A ガトー専用ゲルググ コーティングバージョン,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4543112164087,MG 1/100 MS-14A ゲルググ（アナベル・ガトー専用機）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4549660229513,MG 1/100 MS-14B ユーマ・ライトニング専用高機動型ゲルググ,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4902425718828,MG 1/100 MS-14A ガトー専用ゲルググ コーティングバージョン,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,MG,1/100
+4543112164087,MG 1/100 MS-14A ゲルググ（アナベル・ガトー専用機）,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,MG,1/100
+4549660229513,MG 1/100 MS-14B ユーマ・ライトニング専用高機動型ゲルググ,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4573102698933,MG 1/100 MS-14C ゲルググキャノン（MSVカラー）,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4573102635075,MG 1/100 MS-18E ケンプファー,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
 4543112139320,MG 1/100 MSA-0011 Sガンダム,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
@@ -2840,17 +2838,17 @@ jan,title,maker,series,grade,scale
 4543112615374,MG 1/100 RX-78-3 G-3ガンダム Ver.2.0,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112321558,MG 1/100 RX-78-3 G-3ガンダム Ver.ONE YEAR WAR 0079,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102628374,MG 1/100 RX-78-4 ガンダム4号機,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
-4573102628381,MG 1/100 RX-78-5 ガンダム5号機,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4573102628381,MG 1/100 RX-78-5 ガンダム5号機,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4543112135544,MG 1/100 RX-78/C.A. キャスバル専用ガンダム,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102631459,MG 1/100 RX-79[G] ガンダムEz-8,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
 4573102638236,MG 1/100 RX-79[G] 陸戦型ガンダム,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
 4902425763712,MG 1/100 RX-79[G] 陸戦型ガンダム 森林用A,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
 4573102554543,MG 1/100 RX-93 νガンダム,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4543112865755,MG 1/100 RX-93 νガンダム（Ver.Ka）チタニウムフィニッシュ,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
-4573102671936,MG 1/100 RX78FRGMT GUNDAM,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102671936,MG 1/100 RX78FRGMT GUNDAM,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112909213,MG 1/100 Sガンダム ブースター・ユニット装着型,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
 4573102581167,MG 1/100 TR-1［ヘイズル2号機］アーリータイプ/ヘイズル予備機/ジム・クゥエル,BANDAI SPIRITS,ADVANCE OF Z ティターンズの旗のもとに,MG,1/100
-4573102555281,MG 1/100 V2アサルトバスターガンダム Ver.Ka,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4573102555281,MG 1/100 V2アサルトバスターガンダム Ver.Ka,BANDAI SPIRITS,機動戦士Vガンダム,MG,1/100
 4573102630483,MG 1/100 V2ガンダム Ver.Ka,BANDAI SPIRITS,機動戦士Vガンダム,MG,1/100
 4549660119586,MG 1/100 V2ガンダム Ver.Ka メカニカルクリア/ゴールドメッキVer.,BANDAI SPIRITS,機動戦士Vガンダム,MG,1/100
 4573102555298,MG 1/100 V2ガンダム Ver.Ka用 アサルトバスター拡張パーツ,BANDAI SPIRITS,機動戦士Vガンダム,MG,1/100
@@ -2871,13 +2869,13 @@ jan,title,maker,series,grade,scale
 4543112953063,MG 1/100 νガンダム Ver.Ka［メカニカルクリア］,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4573102615916,MG 1/100 νガンダム Ver.ka,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4543112523747,MG 1/100 νガンダム メタリックコーティングVer.,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
-,MG 1/100 アドヴァンスドジンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4549660212720,MG 1/100 アドヴァンスドジンクス（デボラ機）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4549660304494,MG 1/100 アナベル・ガトー専用ゲルググ Ver.2.0,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+,MG 1/100 アドヴァンスドジンクス,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4549660212720,MG 1/100 アドヴァンスドジンクス（デボラ機）,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4549660304494,MG 1/100 アナベル・ガトー専用ゲルググ Ver.2.0,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,MG,1/100
 4573102619709,MG 1/100 アルトロンガンダム EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
-4543112623768,MG 1/100 アームド・アーマーDE,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-,MG 1/100 アームド・アーマーDE サイコフレーム発動仕様,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4573102621559,MG 1/100 インパルスガンダムブランシュ,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
+4543112623768,MG 1/100 アームド・アーマーDE,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
+,MG 1/100 アームド・アーマーDE サイコフレーム発動仕様,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
+4573102621559,MG 1/100 インパルスガンダムブランシュ,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
 4573102641182,MG 1/100 インパルスガンダム（フルカラーメッキバージョン）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102630414,MG 1/100 インフィニットジャスティスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102629074,MG 1/100 イージスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
@@ -2886,7 +2884,7 @@ jan,title,maker,series,grade,scale
 4573102641298,MG 1/100 ウイングガンダム,BANDAI SPIRITS,新機動戦記ガンダムW,MG,1/100
 4573102635433,MG 1/100 ウイングガンダム EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102607607,MG 1/100 ウイングガンダム EW Ver.Ka,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
-4902425482880,MG 1/100 ウイングガンダム ゼロ（エンドレスワルツ版 パールミラーコーティングバージョン）,BANDAI SPIRITS,新機動戦記ガンダムW,MG,1/100
+4902425482880,MG 1/100 ウイングガンダム ゼロ（エンドレスワルツ版 パールミラーコーティングバージョン）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102635433,MG 1/100 ウイングガンダム プロトゼロ EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102607607,MG 1/100 ウイングガンダムゼロ EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4549660229537,MG 1/100 ウイングガンダムゼロ EW & ドライツバーク［スペシャルコーティング］,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
@@ -2895,8 +2893,8 @@ jan,title,maker,series,grade,scale
 4573102630490,MG 1/100 ウエポン&アーマーハンガー FOR フルアーマー・ガンダム Ver.Ka（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,MG,1/100
 4573102619198,MG 1/100 エクリプスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102649041,MG 1/100 エクリプスガンダム ライジン装備,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4573102657305,MG 1/100 エクリプスガンダム2号機,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4573102621986,MG 1/100 エクリプスガンダム用 マニューバストライカーパック,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+4573102657305,MG 1/100 エクリプスガンダム2号機,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4573102621986,MG 1/100 エクリプスガンダム用 マニューバストライカーパック,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102649058,MG 1/100 エクリプスガンダム用 ライジンストライカーパック,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102616135,MG 1/100 エールストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102615909,MG 1/100 エールストライクガンダム Ver.RM,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
@@ -2906,7 +2904,7 @@ jan,title,maker,series,grade,scale
 4543112836403,MG 1/100 エールストライクガンダム Ver.RM用 ランチャーストライカー/ソードストライカーパック,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4543112813497,MG 1/100 エールストライクガンダム Ver.RM［リサーキュレーションカラー/ネオンピンク］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,MG 1/100 エールストライクガンダムディアクティブモード,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4573102640819,MG 1/100 ガナーウィザード/スラッシュウィザード/ブレイズウィザードセット,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102640819,MG 1/100 ガナーウィザード/スラッシュウィザード/ブレイズウィザードセット,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102581846,MG 1/100 ガナーザクウォーリア（ルナマリア・ホーク専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4543112822604,MG 1/100 ガンダム Ver.2.0 リアルタイプカラー 超・大河原邦男展Ver.,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112928733,MG 1/100 ガンダム Ver.3.0 メカニカルクリア,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
@@ -2996,9 +2994,9 @@ jan,title,maker,series,grade,scale
 ,MG 1/100 ガンダムエクシア ソリッドクリアアナザー,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
 ,MG 1/100 ガンダムエクシア リペアII,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
 4573102618054,MG 1/100 ガンダムエクシア リペアIII,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4543112956903,MG 1/100 ガンダムエクシアダークマター,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4543112956903,MG 1/100 ガンダムエクシアダークマター,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4543112956903,MG 1/100 ガンダムエクシア（トランザムモード）グロスインジェクションVer.,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4573102639240,MG 1/100 ガンダムエクスインパルス,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
+4573102639240,MG 1/100 ガンダムエクスインパルス,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4573102630421,MG 1/100 ガンダムエピオン EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102630421,MG 1/100 ガンダムエピオン EW（シュトゥルム・ウント・ドラング装備）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102665362,MG 1/100 ガンダムエピオンEW［CROSS CONTRAST COLORS / CLEAR WHITE］,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
@@ -3007,9 +3005,9 @@ jan,title,maker,series,grade,scale
 4573102630438,MG 1/100 ガンダムサンドロックEW（アーマディロ装備）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4549660195795,MG 1/100 ガンダムサンドロック改 EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4543112128188,MG 1/100 ガンダムシュピーゲル,BANDAI SPIRITS,機動武闘伝Gガンダム,MG,1/100
-4573102669155,MG 1/100 ガンダムストームブリンガー,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4573102610355,MG 1/100 ガンダムストームブリンガー F.A.（フェイタル・アッシュ）/ジム・タービュレンス,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-,MG 1/100 ガンダムストームブリンガー P.F.,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102669155,MG 1/100 ガンダムストームブリンガー,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+4573102610355,MG 1/100 ガンダムストームブリンガー F.A.（フェイタル・アッシュ）/ジム・タービュレンス,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+,MG 1/100 ガンダムストームブリンガー P.F.,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4573102628466,MG 1/100 ガンダムダブルエックス,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
 4573102628411,MG 1/100 ガンダムデスサイズ EW（ルーセット装備）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102615886,MG 1/100 ガンダムデスサイズヘル EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
@@ -3025,25 +3023,25 @@ jan,title,maker,series,grade,scale
 4573102611185,MG 1/100 ガンダムバルバトス［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,MG,1/100
 4573102638205,MG 1/100 ガンダムバルバトス［リサーキュレーションカラー/ネオンブルー］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,MG,1/100
 4543112967190,MG 1/100 ガンダムフェニーチェリナーシタ,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
-4543112967190,MG 1/100 ガンダムフェニーチェリナーシタアルバ,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4549660186397,MG 1/100 ガンダムフェニーチェリナーシタ［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4543112967190,MG 1/100 ガンダムフェニーチェリナーシタアルバ,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+4549660186397,MG 1/100 ガンダムフェニーチェリナーシタ［クリアカラー］,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4573102630445,MG 1/100 ガンダムヘビーアームズ EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102630445,MG 1/100 ガンダムヘビーアームズ EW（イーゲル装備）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4549660116301,MG 1/100 ガンダムヘビーアームズ改 EW,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
-4573102605986,MG 1/100 ガンダムベース限定 FAZZ Ver.Ka[チタニウムフィニッシュ],BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
-4573102578549,MG 1/100 ガンダムベース限定 MS CAGE,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102605986,MG 1/100 ガンダムベース限定 FAZZ Ver.Ka[チタニウムフィニッシュ],BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
+4573102578549,MG 1/100 ガンダムベース限定 MS CAGE,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
 4549660283096,MG 1/100 ガンダムベース限定 MSN-04 サザビーVer.Ka［スペシャルコーティング］,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4573102589101,MG 1/100 ガンダムベース限定 RX-78-2 ガンダム Ver.3.0［ガンダムベースカラー］,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4549660186410,MG 1/100 ガンダムベース限定 RX-78-2 ガンダム Ver.3.0［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112631091,MG 1/100 ガンダムベース限定 RX-78-2 ガンダム Ver.3.0［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102614285,MG 1/100 ガンダムベース限定 RX-78-2ガンダム（パーフェクトガンダムVer.）［アニメカラー］,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
-4573102589903,MG 1/100 ガンダムベース限定 V2アサルトバスターガンダムVer.Ka［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4573102589903,MG 1/100 ガンダムベース限定 V2アサルトバスターガンダムVer.Ka［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士Vガンダム,MG,1/100
 4573102685384,MG 1/100 ガンダムベース限定 ウイングガンダムゼロ EW Ver.Ka［リサーキュレーションカラー/ネオンピンク］,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102616494,MG 1/100 ガンダムベース限定 ウイングガンダムゼロEW Ver.Ka [クリアカラー],BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102638182,MG 1/100 ガンダムベース限定 ウイングガンダムゼロEW Ver.Ka［チタニウムフィニッシュ］,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
-4573102634184,MG 1/100 ガンダムベース限定 エクリプスガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102634184,MG 1/100 ガンダムベース限定 エクリプスガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4549660186267,MG 1/100 ガンダムベース限定 エールストライクガンダムVer.RM［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4573102605672,MG 1/100 ガンダムベース限定 カタパルトベース,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102605672,MG 1/100 ガンダムベース限定 カタパルトベース,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
 ,MG 1/100 ガンダムベース限定 ガンダムAGE-1 ウェアシステムセット[クリアカラー],BANDAI SPIRITS,機動戦士ガンダムAGE,MG,1/100
 4573102634375,MG 1/100 ガンダムベース限定 ガンダムF90［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムF90,MG,1/100
 4573102685391,MG 1/100 ガンダムベース限定 ガンダムアストレイ レッドフレーム［リサーキュレーションカラー/ネオンピンク］,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
@@ -3056,7 +3054,7 @@ jan,title,maker,series,grade,scale
 4573102638137,MG 1/100 ガンダムベース限定 ガンダムバルバトス用 拡張パーツセット［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,MG,1/100
 4573102605665,MG 1/100 ガンダムベース限定 ガンダムバルバトス［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,MG,1/100
 4573102685254,MG 1/100 ガンダムベース限定 ガンダムヴァーチェ［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4549660277644,MG 1/100 ガンダムベース限定 クロスボーンガンダムX-1 フルクロス［エクストラフィニッシュ］,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
+4549660277644,MG 1/100 ガンダムベース限定 クロスボーンガンダムX-1 フルクロス［エクストラフィニッシュ］,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
 4573102613967,MG 1/100 ガンダムベース限定 ザクウォーリア（ライブコンサート Ver.）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102654106,MG 1/100 ガンダムベース限定 ザクキャノン（ZガンダムVer.）,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4549660222507,MG 1/100 ガンダムベース限定 シナンジュ［メカニカルクリア］,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
@@ -3073,28 +3071,28 @@ jan,title,maker,series,grade,scale
 ,MG 1/100 ガンダムリバティアストレイ レッドフレーム (2026),BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
 4573102617880,MG 1/100 ガンダムヴァーチェ,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
 4573102683533,MG 1/100 ガンダムヴィダール,BANDAI SPIRITS,機動戦士ガンダム 鉄血のオルフェンズ,MG,1/100
-4549660185147,MG 1/100 キャスバル専用ガンダム Ver.3.0,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4902425709512,MG 1/100 キャスバル専用ガンダム メタリックコーティングバージョン,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4549660185147,MG 1/100 キャスバル専用ガンダム Ver.3.0,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4902425709512,MG 1/100 キャスバル専用ガンダム メタリックコーティングバージョン,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102635082,MG 1/100 キュベレイ,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4543112613981,MG 1/100 キュベレイMk-II（エルピー・プル専用機）,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
 4573102631930,MG 1/100 キュベレイMk-II（プルツー専用機）,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
-4573102555120,MG 1/100 キュベレイダムド,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
-4573102605399,MG 1/100 キュベレイ・アンベリール,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
+4573102555120,MG 1/100 キュベレイダムド,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+4573102605399,MG 1/100 キュベレイ・アンベリール,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 ,MG 1/100 ギャン エクストラフィニッシュバージョン,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102554567,MG 1/100 ギラ・ドーガ,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
-4573102554567,MG 1/100 ギラ・ドーガ（フル・フロンタル専用機）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
+4573102554567,MG 1/100 ギラ・ドーガ（フル・フロンタル専用機）,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4573102554567,MG 1/100 ギラ・ドーガ（ユニコーンVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4573102554567,MG 1/100 ギラ・ドーガ（レズン・シュナイダー専用機）,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
 4573102641175,MG 1/100 クロスボーンガンダムX-1 Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
-4573102663733,MG 1/100 クロスボーンガンダムX-1フルクロス,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-4573102619723,MG 1/100 クロスボーンガンダムX2 Ver.Ka,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-4573102619730,MG 1/100 クロスボーンガンダムX3 Ver.Ka,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-4573102580269,MG 1/100 クロスボーン・ガンダムX0 Ver.Ka,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-4573102641175,MG 1/100 クロスボーン・ガンダムX1（パッチワーク）Ver.Ka,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-,MG 1/100 クロスボーン・ガンダムX2改 Ver.Ka,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
+4573102663733,MG 1/100 クロスボーンガンダムX-1フルクロス,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+4573102619723,MG 1/100 クロスボーンガンダムX2 Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+4573102619730,MG 1/100 クロスボーンガンダムX3 Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+4573102580269,MG 1/100 クロスボーン・ガンダムX0 Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+4573102641175,MG 1/100 クロスボーン・ガンダムX1（パッチワーク）Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+,MG 1/100 クロスボーン・ガンダムX2改 Ver.Ka,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
 ,MG 1/100 グフ Ver.2.0［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112341419,MG 1/100 グフ “ONE YEAR WAR 0079”設定カラーVer.,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-,MG 1/100 ケンプファー・シュヴェーア,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
+,MG 1/100 ケンプファー・シュヴェーア,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 ,MG 1/100 ゲルググ シャア・アズナブル大佐機 “ONE YEAR WAR 0079”設定カラーVer.,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102698933,MG 1/100 ゲルググキャノン,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4543112642523,MG 1/100 コア・ブースター Ver.ka,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
@@ -3127,36 +3125,36 @@ jan,title,maker,series,grade,scale
 ,MG 1/100 ジェスタ・キャノン［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4573102631480,MG 1/100 ジェスタ（シェザール隊仕様 B&C班装備）,BANDAI SPIRITS,機動戦士ガンダムNT,MG,1/100
 4573102640949,MG 1/100 ジオング,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-,MG 1/100 ジムII・セミストライカー,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+,MG 1/100 ジムII・セミストライカー,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4543112467348,MG 1/100 ジムスナイパー,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
-,MG 1/100 ジム・キャノン（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+,MG 1/100 ジム・キャノン（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝,MG,1/100
 ,MG 1/100 ジム・キャノン（北米戦線仕様）,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 ,MG 1/100 ジム・キャノン［レッド・ヘッド］（ジャブロー防衛隊仕様）,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4573102692306,MG 1/100 ジム・コマンド（コロニー戦仕様）,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
 4573102692306,MG 1/100 ジム・コマンド（宇宙戦仕様）,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
 4549660197683,MG 1/100 ジム・スナイパー カスタム,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4573102635129,MG 1/100 ジム・スナイパーII,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
-4573102635129,MG 1/100 ジム・スナイパーII（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,MG,1/100
-4573102635129,MG 1/100 ジム・スナイパーII（リド・ウォルフ機）,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
+4573102635129,MG 1/100 ジム・スナイパーII（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝,MG,1/100
+4573102635129,MG 1/100 ジム・スナイパーII（リド・ウォルフ機）,BANDAI SPIRITS,機動戦士ガンダム外伝,MG,1/100
 ,MG 1/100 ジム・スナイパーII［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
-,MG 1/100 ジム・ドミナンス,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-,MG 1/100 ジム・ドミナンス（フィリップ・ヒューズ機）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4902425718699,MG 1/100 ジム（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4902425718699,MG 1/100 ジム（寒冷地仕様）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+,MG 1/100 ジム・ドミナンス,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,MG,1/100
+,MG 1/100 ジム・ドミナンス（フィリップ・ヒューズ機）,BANDAI SPIRITS,機動戦士ガンダム外伝 THE BLUE DESTINY,MG,1/100
+4902425718699,MG 1/100 ジム（ホワイト・ディンゴ隊仕様）,BANDAI SPIRITS,機動戦士ガンダム外伝,MG,1/100
+4902425718699,MG 1/100 ジム（寒冷地仕様）,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,MG,1/100
 4573102631503,MG 1/100 ジャスティスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,MG 1/100 ジャスティスガンダム［CROSS CONTRAST COLORS / CLEAR GREEN］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,MG 1/100 ジャスティスガンダム［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,MG 1/100 ジャスティスガンダム［スペシャルコーティング］,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,MG 1/100 ジョニー・ライデン専用ゲルググ,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
-4573102630810,MG 1/100 ジンクス,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-,MG 1/100 ジンクスIII（アロウズ型）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-,MG 1/100 ジンクスIII（連邦カラー）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4573102630810,MG 1/100 ジンクス,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+,MG 1/100 ジンクスIII（アロウズ型）,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+,MG 1/100 ジンクスIII（連邦カラー）,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
 ,MG 1/100 ジングラディエイター,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-,MG 1/100 スタークジェガン,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
+,MG 1/100 スタークジェガン,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4549660079675,MG 1/100 スタービルドストライクガンダム（RGシステムVer.）,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
-4543112531452,MG 1/100 ストライクE+I.W.S.P.（ルカス・オドネル専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4543112531452,MG 1/100 ストライクE+I.W.S.P.（ルカス・オドネル専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
 4573102641274,MG 1/100 ストライクガンダム+I.W.S.P.,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4573102641281,MG 1/100 ストライクノワールガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4573102641281,MG 1/100 ストライクノワールガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,MG,1/100
 4573102616067,MG 1/100 ストライクフリーダムガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4543112568922,MG 1/100 ストライクフリーダムガンダム エクストラフィニッシュVer.,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 ,MG 1/100 ストライクフリーダムガンダム クリアカラーバージョン,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
@@ -3167,7 +3165,7 @@ jan,title,maker,series,grade,scale
 4573102591395,MG 1/100 スラッシュザクファントム（イザーク・ジュール専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4902425714202,MG 1/100 スーパーガンダム,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4573102635389,MG 1/100 ズゴック（ユニコーンカラーVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
-4543112055699,MG 1/100 ゼータプラステストカラー,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
+4543112055699,MG 1/100 ゼータプラステストカラー,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
 4543112077240,MG 1/100 ゼータプラス（ユニコーンVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
 4573102641182,MG 1/100 ソードインパルスガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102578556,MG 1/100 ターンエーガンダム/ターンX［ナノスキンイメージ］,BANDAI SPIRITS,∀ガンダム,MG,1/100
@@ -3187,8 +3185,8 @@ jan,title,maker,series,grade,scale
 4573102631510,MG 1/100 ダブルゼータガンダム Ver.Ka,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
 4549660232490,MG 1/100 ダブルゼータガンダム Ver.Ka用 強化型拡張パーツ,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
 4573102555694,MG 1/100 ダブルゼータガンダム Ver.Ka［クリアカラー］,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
-4543112806253,MG 1/100 ダブル・フィン・ファンネル拡張ユニット,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
-4573102609205,MG 1/100 テスタメントガンダム,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4543112806253,MG 1/100 ダブル・フィン・ファンネル拡張ユニット,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
+4573102609205,MG 1/100 テスタメントガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
 4543112864987,MG 1/100 デスティニーインパルスガンダムR（リジェネス）,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102615824,MG 1/100 デスティニーガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102630391,MG 1/100 デスティニーガンダム エクストリームブラストモード,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
@@ -3219,7 +3217,7 @@ jan,title,maker,series,grade,scale
 4543112179890,MG 1/100 ハイパーモード マスターガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,MG,1/100
 4573102629067,MG 1/100 バスターガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4543112779083,MG 1/100 バスターガンダム (2012),BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4543112769602,MG 1/100 バリュートパック,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4543112769602,MG 1/100 バリュートパック,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4573102657381,MG 1/100 パワード・ジム,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,MG,1/100
 4573102635662,MG 1/100 パーフェクトガンダム,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
 4543112256515,MG 1/100 パーフェクトジオング,BANDAI SPIRITS,機動戦士ガンダムMSV,MG,1/100
@@ -3256,10 +3254,10 @@ jan,title,maker,series,grade,scale
 4573102635426,MG 1/100 ボール Ver.Ka,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112453815,MG 1/100 ボール（シャークマウス仕様）,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4573102698810,MG 1/100 ボール（第08MS小隊版）,BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,MG,1/100
-4549660299769,MG 1/100 ポリポッドボール,BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
+4549660299769,MG 1/100 ポリポッドボール,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4573102638397,MG 1/100 マスターガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,MG,1/100
 4573102629180,MG 1/100 マラサイ（ユニコーンカラーVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
-4549660012665,MG 1/100 メガ・バズーカ・ランチャー,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4549660012665,MG 1/100 メガ・バズーカ・ランチャー,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4573102615473,MG 1/100 モビルジン,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102615473,MG 1/100 モビルジン（ミゲル・アイマン専用機）,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4543112620521,MG 1/100 ユニコーンガンダム HDカラー+MS CAGE,BANDAI SPIRITS,機動戦士ガンダムUC,MG,1/100
@@ -3293,7 +3291,7 @@ jan,title,maker,series,grade,scale
 4549660232483,MG 1/100 強化型ダブルゼータガンダム Ver.Ka,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,1/100
 4543112851840,MG 1/100 戦国アストレイ頑駄無,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 ,MG 1/100 新アストレイレッドフレーム（仮）,BANDAI SPIRITS,機動戦士ガンダムSEED ASTRAY,MG,1/100
-4573102616883,MG 1/100 新機動戦記ガンダムW EWシリーズ用拡張パーツセット（敗者たちの栄光仕様）,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+4573102616883,MG 1/100 新機動戦記ガンダムW EWシリーズ用拡張パーツセット（敗者たちの栄光仕様）,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,MG,1/100
 4573102672315,MG 1/100 武者ガンダムMk-II,BANDAI SPIRITS,SDガンダムシリーズ,MG,1/100
 4573102666819,MG 1/100 武者ガンダムMk-II 徳川家康 南蛮胴具足Ver.,BANDAI SPIRITS,SDガンダムシリーズ,MG,1/100
 4543112653086,MG 1/100 武者ガンダムMk-II 徳川家康Ver.,BANDAI SPIRITS,SDガンダムシリーズ,MG,1/100
@@ -3301,8 +3299,8 @@ jan,title,maker,series,grade,scale
 4549660222538,MG 1/100 百式 Ver.2.0［メカニカルクリア］,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 ,MG 1/100 百式 Ver.2.0［メカニカルコアメッキ］,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4543112341129,MG 1/100 百式+バリュートシステム,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
-4573102612540,MG 1/100 百式ライズカイン,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
-4573102556288,MG 1/100 百式壊,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
+4573102612540,MG 1/100 百式ライズカイン,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
+4573102556288,MG 1/100 百式壊,BANDAI SPIRITS,ガンダムビルドシリーズ,MG,1/100
 4549660040972,MG 1/100 百式改,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 4573102628404,MG 1/100 真武者頑駄無,BANDAI SPIRITS,SDガンダム BB戦士,MG,1/100
 4573102672292,MG 1/100 真武者頑駄無 戦国の陣,BANDAI SPIRITS,SDガンダム BB戦士,MG,1/100
@@ -3315,7 +3313,7 @@ jan,title,maker,series,grade,scale
 4573102630506,MG 1/100 高機動型ザク“サイコ・ザク” Ver.Ka（GUNDAM THUNDERBOLT版）,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,MG,1/100
 4573102630506,MG 1/100 高機動型ザク“サイコ・ザク”（GUNDAM THUNDERBOLT版）ラストセッションVer.,BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,MG,1/100
 4573102630506,MG 1/100 高機動型ザク”サイコ・ザク” Ver.Ka（GUNDAM THUNDERBOLT版）[ハーフメカニカルクリア],BANDAI SPIRITS,機動戦士ガンダム サンダーボルト,MG,1/100
-4543112052667,MG FA-010A FAZZ,BANDAI SPIRITS,機動戦士ガンダムZZ,MG,
+4543112052667,MG FA-010A FAZZ,BANDAI SPIRITS,ガンダム・センチネル,MG,
 4902425771687,MG MS-05B ザクI（ランバ・ラル専用機）,BANDAI SPIRITS,機動戦士ガンダム,MG,
 4543112033284,MG RGZ-91 リ・ガズィ,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,
 4573102590381,MG ガンダムF91,BANDAI SPIRITS,機動戦士ガンダムF91,MG,
@@ -3376,14 +3374,14 @@ jan,title,maker,series,grade,scale
 4543112341167,ガンダムデカール No.21 MG 1/100 ガンダムセンチネルシリーズ用,BANDAI SPIRITS,ガンダム・センチネル,MG,1/100
 ,ガンダムデカール No.22 MG 1/100 機動戦士Zガンダムシリーズ用,BANDAI SPIRITS,機動戦士Zガンダム,MG,1/100
 ,ガンダムデカール No.23 MG 1/100 機動戦士ガンダム 逆襲のシャアシリーズ用,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
-,ガンダムデカール No.24 MG 1/100 機動戦士ガンダム0083シリーズ用,BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
+,ガンダムデカール No.24 MG 1/100 機動戦士ガンダム0083シリーズ用,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,MG,1/100
 4543112450784,ガンダムデカール No.25 MG 1/100 ガンダムF91用,BANDAI SPIRITS,機動戦士ガンダムF91,MG,1/100
 4543112450791,ガンダムデカール No.26 MG 1/100 ギャン用,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
 4543112341211,ガンダムデカール No.3 MG 1/100 フリーダムガンダム用,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 4573102575227,ガンダムデカール No.31 MG 1/100 ストライクフリーダムガンダム用,BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 4573102621658,ガンダムデカール No.32 MG 1/100 Hi-νガンダム用,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,MG,1/100
-4543112490001,ガンダムデカール No.33 MG 1/100 クロスボーンガンダムX1 Ver.Ka 用,BANDAI SPIRITS,機動新世紀ガンダムX,MG,1/100
-4543112490018,ガンダムデカール No.34 MG 1/100 ストライクノワールガンダム用,BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4543112490001,ガンダムデカール No.33 MG 1/100 クロスボーンガンダムX1 Ver.Ka 用,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,MG,1/100
+4543112490018,ガンダムデカール No.34 MG 1/100 ストライクノワールガンダム用,BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,MG,1/100
 4543112341228,ガンダムデカール No.4 MG 1/100 ガンダム Ver.ONE YEAR WAR 0079用,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
 4543112602329,ガンダムデカール No.40 MG 1/100 ザク Ver.2.0 用,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
 4573102575036,ガンダムデカール No.41 MG 1/100 シャア専用ザク Ver.2.0/シャア専用ゲルググ Ver.2.0用,BANDAI SPIRITS,ガンプラ周辺グッズ/オプション,MG,1/100
@@ -3459,9 +3457,9 @@ jan,title,maker,series,grade,scale
 4543112227188,シャア専用ズゴック (2003),BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112128157,ジオング (2002),BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
 4543112581266,ジム Ver.2.0 (2009),BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
-4543112614179,ジンクス (2010),BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4543112614179,ジンクス (2010),BANDAI SPIRITS,機動戦士ガンダム00,MG,1/100
 4543112467287,ストライクガンダム+I.W.S.P. (2006),BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
-4543112489975,ストライクノワールガンダム (2007),BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
+4543112489975,ストライクノワールガンダム (2007),BANDAI SPIRITS,機動戦士ガンダムSEED C.E.73 STARGAZER,MG,1/100
 4573102633682,ストライクフリーダムガンダム (2006),BANDAI SPIRITS,機動戦士ガンダムSEED DESTINY,MG,1/100
 ,ストライクルージュ (2004),BANDAI SPIRITS,機動戦士ガンダムSEED,MG,1/100
 ,ズゴック (2003),BANDAI SPIRITS,機動戦士ガンダム,MG,1/100
@@ -3541,7 +3539,7 @@ jan,title,maker,series,grade,scale
 ,PG 1/60 RX-178 ガンダム Mk-II マルチコーティングバージョン,BANDAI SPIRITS,機動戦士Zガンダム,PG,1/60
 4573102631732,PG 1/60 RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,PG,1/60
 ,PG 1/60 RX-78-2 ガンダム+ウエポンズ アニメーションカラーバージョン,BANDAI SPIRITS,機動戦士ガンダム,PG,1/60
-4573102607652,PG 1/60 RX78-2 ガンダム（大河原邦男氏イラストイメージカラーバージョン）,BANDAI SPIRITS,機動新世紀ガンダムX,PG,1/60
+4573102607652,PG 1/60 RX78-2 ガンダム（大河原邦男氏イラストイメージカラーバージョン）,BANDAI SPIRITS,機動戦士ガンダム,PG,1/60
 4902425049700,PG 1/60 Zガンダム,BANDAI SPIRITS,機動戦士Zガンダム,PG,1/60
 4573102638250,PG 1/60 ウイングガンダムゼロカスタム,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,PG,1/60
 4902425482873,PG 1/60 ウイングガンダムゼロ（EW版）パールミラーコーティングVer.,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,PG,1/60
@@ -3578,7 +3576,7 @@ jan,title,maker,series,grade,scale
 ,PG 1/60 ユニコーンガンダム2号機 バンシィ・ノルン (2015),BANDAI SPIRITS,機動戦士ガンダムUC,PG,1/60
 ,PG 1/60 ユニコーンガンダム3号機 フェネクス用 ナラティブVer. 拡張セット,BANDAI SPIRITS,機動戦士ガンダムNT,PG,1/60
 ,PG 1/60 ユニコーンガンダム3号機 フェネクス（ナラティブVer.）,BANDAI SPIRITS,機動戦士ガンダムNT,PG,1/60
-,PG 1/60 拡張ユニット アームド・アーマーVN/BS,BANDAI SPIRITS,,PG,1/60
+,PG 1/60 拡張ユニット アームド・アーマーVN/BS,BANDAI SPIRITS,機動戦士ガンダムUC,PG,1/60
 4573102642318,PG RX-78ガンダムGP01/FB,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,PG,
 ,PG RX-78ガンダムGP01/Fb (2003),BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,PG,1/60
 4573102607652,PG UNLEASHED 1/60 RX-78-2 ガンダム,BANDAI SPIRITS,機動戦士ガンダム,PG,1/60
@@ -3586,7 +3584,7 @@ jan,title,maker,series,grade,scale
 4573102693617,PG UNLEASHED 1/60 νガンダム用 LEDユニット,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,PG,1/60
 4543112614155,ガンダムデカール No.77 PG 1/60 ダブルオーライザー1（ダブルオーガンダム）用,BANDAI SPIRITS,機動戦士ガンダム00,PG,1/60
 4543112614162,ガンダムデカール No.78 PG 1/60 ダブルオーライザー2（オーライザー）用,BANDAI SPIRITS,機動戦士ガンダム00,PG,1/60
-,RE/100 1/100 89式ベース・ジャバー,BANDAI SPIRITS,機動戦士ガンダム00,RE/100,1/100
+,RE/100 1/100 89式ベース・ジャバー,BANDAI SPIRITS,機動戦士ガンダムUC,RE/100,1/100
 ,RE/100 1/100 89式ベース・ジャバー（ユニコーンVer.）,BANDAI SPIRITS,機動戦士ガンダムUC,RE/100,1/100
 4573102720757,RE/100 1/100 AMX-107 バウ,BANDAI SPIRITS,機動戦士ガンダムZZ,RE/100,1/100
 ,RE/100 1/100 イフリート・シュナイド,BANDAI SPIRITS,機動戦士ガンダム外伝,RE/100,1/100
@@ -3596,14 +3594,14 @@ jan,title,maker,series,grade,scale
 ,RE/100 1/100 ガンイージ 陸戦タイプ,BANDAI SPIRITS,機動戦士Vガンダム,RE/100,1/100
 ,RE/100 1/100 ガンイージ 陸戦タイプ（ブルーバード隊仕様）,BANDAI SPIRITS,機動戦士Vガンダム,RE/100,1/100
 ,RE/100 1/100 ガンイージ・プロトタイプ（ロールアウトカラー）,BANDAI SPIRITS,機動戦士Vガンダム,RE/100,1/100
-4549660210610,RE/100 1/100 ガンキャノン・ディテクター,BANDAI SPIRITS,機動戦士ガンダム,RE/100,1/100
+4549660210610,RE/100 1/100 ガンキャノン・ディテクター,BANDAI SPIRITS,機動戦士Zガンダム,RE/100,1/100
 4549660210610,RE/100 1/100 ガンキャノン・ディテクター（Z-MSV Ver.）,BANDAI SPIRITS,機動戦士Zガンダム,RE/100,1/100
 ,RE/100 1/100 ガンダムMk-III 8号機,BANDAI SPIRITS,機動戦士Zガンダム,RE/100,1/100
-,RE/100 1/100 ガンダムリントヴルム,BANDAI SPIRITS,機動戦士ガンダム00,RE/100,1/100
-4573102667335,RE/100 1/100 ガンダム試作4号機 ガーベラ,BANDAI SPIRITS,機動戦士ガンダム00,RE/100,1/100
+,RE/100 1/100 ガンダムリントヴルム,BANDAI SPIRITS,ガンダムビルドシリーズ,RE/100,1/100
+4573102667335,RE/100 1/100 ガンダム試作4号機 ガーベラ,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,RE/100,1/100
 ,RE/100 1/100 ガンブラスター,BANDAI SPIRITS,機動戦士Vガンダム,RE/100,1/100
 4573102577917,RE/100 1/100 ザクII改,BANDAI SPIRITS,機動戦士ガンダム0080 ポケットの中の戦争,RE/100,1/100
-,RE/100 1/100 シャッコー,BANDAI SPIRITS,機動戦士ガンダム00,RE/100,1/100
+,RE/100 1/100 シャッコー,BANDAI SPIRITS,機動戦士Vガンダム,RE/100,1/100
 ,RE/100 1/100 デナン・ゲー,BANDAI SPIRITS,機動戦士ガンダムF91,RE/100,1/100
 4549660176145,RE/100 1/100 ハンマ・ハンマ,BANDAI SPIRITS,機動戦士ガンダムZZ,RE/100,1/100
 ,RE/100 1/100 バウ量産型,BANDAI SPIRITS,機動戦士ガンダムZZ,RE/100,1/100
@@ -3618,7 +3616,7 @@ jan,title,maker,series,grade,scale
 4543112920829,RE/100 MSN-04II ナイチンゲール,BANDAI SPIRITS,機動戦士ガンダム 逆襲のシャア,RE/100,
 4543112948625,RE/100 ガンダムMk-III,BANDAI SPIRITS,機動戦士Zガンダム,RE/100,
 4543112967022,RE/100 ディジェ,BANDAI SPIRITS,機動戦士Zガンダム,RE/100,
-,RE/100 リバウ,BANDAI SPIRITS,機動戦士ガンダムZZ,RE/100,
+,RE/100 リバウ,BANDAI SPIRITS,機動戦士ガンダムUC,RE/100,
 ,GUNPLA 40th メモリアルセット (2020),BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 G-3ガンダム Ver.2.0,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 4573102630841,RG 1/144 GAT-X105B/FP ビルドストライクガンダム フルパッケージ,BANDAI SPIRITS,ガンダムビルドシリーズ,RG,1/144
@@ -3646,7 +3644,7 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 MS-06R-2 ロバート・ギリアム専用ザクII,BANDAI SPIRITS,機動戦士ガンダムMSV,RG,1/144
 ,RG 1/144 MS-06S ザクII (2025),BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 MS-06S ザクII Ver.GFT,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
-,RG 1/144 MS-06S ザクII［初音ミクVer.］,BANDAI SPIRITS,,RG,1/144
+,RG 1/144 MS-06S ザクII［初音ミクVer.］,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 4573102615954,RG 1/144 MS-06S シャア専用ザク,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 4573102630919,RG 1/144 MSM-07 量産型ズゴック,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 4573102616012,RG 1/144 MSM-07S シャア専用ズゴック,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
@@ -3666,7 +3664,7 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 RX-78-2 ガンダム Ver.2.0 (2026),BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 RX-78-2 ガンダム Ver.2.0用武器セット,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 RX-78-2 ガンダム カラークリア,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
-4573102582058,RG 1/144 RX-78-2 ガンダム（チームブライトカスタム）,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
+4573102582058,RG 1/144 RX-78-2 ガンダム（チームブライトカスタム）,BANDAI SPIRITS,ガンダムビルドシリーズ,RG,1/144
 ,RG 1/144 RX-78-2ガンダム Ver.2.0 (2024),BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 RX-78-3 G-3ガンダム,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 4573102618245,RG 1/144 RX-78GP01 ガンダム試作1号機ゼフィランサス,BANDAI SPIRITS,機動戦士ガンダム0083 STARDUST MEMORY,RG,1/144
@@ -3706,7 +3704,7 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 ウイングガンダムゼロ EW & ドライツバーク［チタニウムフィニッシュ］,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,RG,1/144
 ,RG 1/144 ウイングガンダムゼロ EW -APEX LEGENDS(TM) ヴァルキリー Ver.- (2026),BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,RG,1/144
 ,RG 1/144 ウイングガンダムゼロ EW パールグロスVer.,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,RG,1/144
-,RG 1/144 ウイングガンダムゼロ EW用 拡張エフェクトユニット “セラフィムフェザー”,BANDAI SPIRITS,機動戦士ガンダム00,RG,1/144
+,RG 1/144 ウイングガンダムゼロ EW用 拡張エフェクトユニット “セラフィムフェザー”,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,RG,1/144
 ,RG 1/144 ウイングガンダムゼロEW用ドライツバーク,BANDAI SPIRITS,新機動戦記ガンダムW Endless Waltz,RG,1/144
 4573102616135,RG 1/144 エールストライクガンダム,BANDAI SPIRITS,機動戦士ガンダムSEED,RG,1/144
 ,RG 1/144 ガンダムMk-II RGリミテッドカラーVer.,BANDAI SPIRITS,機動戦士Zガンダム,RG,1/144
@@ -3783,10 +3781,10 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 ガンダムベース限定 ユニコーンガンダム［ゴールドコーティング］,BANDAI SPIRITS,機動戦士ガンダムUC,RG,1/144
 ,RG 1/144 キャスバル専用ガンダム,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 ギャビー・ハザード専用ザクII,BANDAI SPIRITS,機動戦士ガンダムMSV,RG,1/144
-4573102576170,RG 1/144 クロスボーン・ガンダムX1,BANDAI SPIRITS,機動新世紀ガンダムX,RG,1/144
+4573102576170,RG 1/144 クロスボーン・ガンダムX1,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
 ,RG 1/144 クロスボーン・ガンダムX1 (2019),BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
 ,RG 1/144 クロスボーン・ガンダムX1 (2021),BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
-,RG 1/144 クロスボーン・ガンダムX1［クリアカラー］,BANDAI SPIRITS,機動新世紀ガンダムX,RG,1/144
+,RG 1/144 クロスボーン・ガンダムX1［クリアカラー］,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
 ,RG 1/144 クロスボーン・ガンダムX1［チタニウムフィニッシュ］,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
 ,RG 1/144 クロスボーン・ガンダムX2,BANDAI SPIRITS,機動戦士クロスボーン・ガンダム,RG,1/144
 4573102582652,RG 1/144 ゴッドガンダム,BANDAI SPIRITS,機動武闘伝Gガンダム,RG,1/144
@@ -3861,7 +3859,7 @@ jan,title,maker,series,grade,scale
 ,RG 1/144 拡張ユニット アームド・アーマーVN/BS,BANDAI SPIRITS,機動戦士ガンダムUC,RG,1/144
 4573102610270,RG 1/144 機動戦士ガンダム ラストシューティング ジオングエフェクトセット,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
 ,RG 1/144 陸戦型ガンダム (2027),BANDAI SPIRITS,機動戦士ガンダム 第08MS小隊,RG,1/144
-4573102577344,RG 1/144 高機動型ザクII（チームモンストルカスタム）,BANDAI SPIRITS,機動戦士ガンダム,RG,1/144
+4573102577344,RG 1/144 高機動型ザクII（チームモンストルカスタム）,BANDAI SPIRITS,ガンダムビルドシリーズ,RG,1/144
 ,RG エヴァンゲリオン Mark.06 (2021),BANDAI SPIRITS,ヱヴァンゲリヲン新劇場版,RG,1/144
 ,RG エヴァンゲリオン専用拘束兼移動式射出台セット (2022),BANDAI SPIRITS,ヱヴァンゲリヲン新劇場版,RG,1/144
 ,RG エヴァンゲリオン用武器セット (2023),BANDAI SPIRITS,ヱヴァンゲリヲン新劇場版,RG,1/144

@@ -9,6 +9,11 @@ output_file = os.path.join(SCRIPT_DIR, "..", "gunpla_catalog_normalized.csv")
 
 # MAPPING DEFINITIONS
 series_map = [
+    # Narrative versions of Unicorn suits (must be before the Unicorn rules)
+    ("ナラティブVer", "機動戦士ガンダムNT"),
+    ("ナラティブ Ver", "機動戦士ガンダムNT"),
+    ("シェザール", "機動戦士ガンダムNT"),
+
     # Top Priority: Specific Series
     ("復讐のレクイエム", "機動戦士ガンダム 復讐のレクイエム"),
     ("レクイエム", "機動戦士ガンダム 復讐のレクイエム"),
@@ -164,6 +169,8 @@ build_keywords = [
     ("戦国アストレイ", "ガンダムビルドシリーズ"),
     ("ウイングガンダムフェニーチェ", "ガンダムビルドシリーズ"),
     ("ベアッガイ", "ガンダムビルドシリーズ"),
+    ("プチッガイ", "ガンダムビルドシリーズ"),
+    ("ヴァイスシナンジュ", "ガンダムビルドシリーズ"),
     ("モモカプル", "ガンダムビルドシリーズ"),
     ("ダイバーナミ", "ガンダムビルドシリーズ"),
     ("モビルドールサラ", "ガンダムビルドシリーズ"),
